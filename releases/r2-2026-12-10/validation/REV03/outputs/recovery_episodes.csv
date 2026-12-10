@@ -1,0 +1,1001 @@
+policy,seed,outage_end,status,recovery_s
+Baseline,1,130,recovered,0.30000000000000004
+Baseline,1,260,recovered,0.6000000000000001
+Baseline,2,130,recovered,0.30000000000000004
+Baseline,2,260,recovered,0.7000000000000001
+Baseline,3,130,recovered,0.2
+Baseline,3,260,recovered,0.30000000000000004
+Baseline,4,130,recovered,0.6000000000000001
+Baseline,4,260,recovered,0.30000000000000004
+Baseline,5,130,recovered,0.4
+Baseline,5,260,recovered,0.30000000000000004
+Baseline,6,130,recovered,0.5
+Baseline,6,260,recovered,0.4
+Baseline,7,130,recovered,0.4
+Baseline,7,260,recovered,0.30000000000000004
+Baseline,8,130,recovered,0.6000000000000001
+Baseline,8,260,recovered,0.30000000000000004
+Baseline,9,130,recovered,0.30000000000000004
+Baseline,9,260,recovered,0.2
+Baseline,10,130,recovered,0.30000000000000004
+Baseline,10,260,recovered,0.5
+Baseline,11,130,recovered,0.30000000000000004
+Baseline,11,260,recovered,0.4
+Baseline,12,130,recovered,0.30000000000000004
+Baseline,12,260,recovered,0.5
+Baseline,13,130,recovered,0.30000000000000004
+Baseline,13,260,recovered,0.30000000000000004
+Baseline,14,130,recovered,0.2
+Baseline,14,260,recovered,0.4
+Baseline,15,130,recovered,0.2
+Baseline,15,260,recovered,0.2
+Baseline,16,130,recovered,0.30000000000000004
+Baseline,16,260,recovered,0.2
+Baseline,17,130,recovered,0.2
+Baseline,17,260,recovered,0.30000000000000004
+Baseline,18,130,recovered,0.30000000000000004
+Baseline,18,260,recovered,0.30000000000000004
+Baseline,19,130,recovered,0.5
+Baseline,19,260,recovered,0.2
+Baseline,20,130,recovered,0.2
+Baseline,20,260,recovered,0.30000000000000004
+Baseline,21,130,recovered,0.30000000000000004
+Baseline,21,260,recovered,0.30000000000000004
+Baseline,22,130,recovered,0.30000000000000004
+Baseline,22,260,recovered,0.30000000000000004
+Baseline,23,130,recovered,0.30000000000000004
+Baseline,23,260,recovered,0.30000000000000004
+Baseline,24,130,recovered,0.4
+Baseline,24,260,recovered,0.7000000000000001
+Baseline,25,130,recovered,0.30000000000000004
+Baseline,25,260,recovered,0.4
+Baseline,26,130,recovered,0.4
+Baseline,26,260,recovered,0.30000000000000004
+Baseline,27,130,recovered,0.30000000000000004
+Baseline,27,260,recovered,0.30000000000000004
+Baseline,28,130,recovered,0.30000000000000004
+Baseline,28,260,recovered,0.30000000000000004
+Baseline,29,130,recovered,0.5
+Baseline,29,260,recovered,0.2
+Baseline,30,130,recovered,0.2
+Baseline,30,260,recovered,0.4
+Baseline,31,130,recovered,0.30000000000000004
+Baseline,31,260,recovered,0.30000000000000004
+Baseline,32,130,recovered,0.5
+Baseline,32,260,recovered,0.2
+Baseline,33,130,recovered,0.2
+Baseline,33,260,recovered,0.30000000000000004
+Baseline,34,130,recovered,0.30000000000000004
+Baseline,34,260,recovered,0.30000000000000004
+Baseline,35,130,recovered,0.5
+Baseline,35,260,recovered,0.2
+Baseline,36,130,recovered,0.30000000000000004
+Baseline,36,260,recovered,0.30000000000000004
+Baseline,37,130,recovered,0.30000000000000004
+Baseline,37,260,recovered,0.4
+Baseline,38,130,recovered,0.2
+Baseline,38,260,recovered,0.2
+Baseline,39,130,recovered,0.30000000000000004
+Baseline,39,260,recovered,0.2
+Baseline,40,130,recovered,0.6000000000000001
+Baseline,40,260,recovered,0.30000000000000004
+Baseline,41,130,recovered,0.30000000000000004
+Baseline,41,260,recovered,0.30000000000000004
+Baseline,42,130,recovered,0.5
+Baseline,42,260,recovered,0.7000000000000001
+Baseline,43,130,recovered,0.4
+Baseline,43,260,recovered,0.5
+Baseline,44,130,recovered,0.6000000000000001
+Baseline,44,260,recovered,0.30000000000000004
+Baseline,45,130,recovered,0.4
+Baseline,45,260,recovered,0.5
+Baseline,46,130,recovered,0.30000000000000004
+Baseline,46,260,recovered,0.4
+Baseline,47,130,recovered,0.30000000000000004
+Baseline,47,260,recovered,0.2
+Baseline,48,130,recovered,0.30000000000000004
+Baseline,48,260,recovered,0.2
+Baseline,49,130,recovered,0.30000000000000004
+Baseline,49,260,recovered,0.4
+Baseline,50,130,recovered,0.4
+Baseline,50,260,recovered,0.6000000000000001
+Baseline,51,130,recovered,0.30000000000000004
+Baseline,51,260,recovered,0.30000000000000004
+Baseline,52,130,recovered,0.4
+Baseline,52,260,recovered,0.30000000000000004
+Baseline,53,130,recovered,0.5
+Baseline,53,260,recovered,0.2
+Baseline,54,130,recovered,0.2
+Baseline,54,260,recovered,0.6000000000000001
+Baseline,55,130,recovered,0.4
+Baseline,55,260,recovered,0.30000000000000004
+Baseline,56,130,recovered,0.30000000000000004
+Baseline,56,260,recovered,0.4
+Baseline,57,130,recovered,0.5
+Baseline,57,260,recovered,0.2
+Baseline,58,130,recovered,0.2
+Baseline,58,260,recovered,0.30000000000000004
+Baseline,59,130,recovered,0.30000000000000004
+Baseline,59,260,recovered,0.30000000000000004
+Baseline,60,130,recovered,0.2
+Baseline,60,260,recovered,0.5
+Baseline,61,130,recovered,0.2
+Baseline,61,260,recovered,0.30000000000000004
+Baseline,62,130,recovered,0.30000000000000004
+Baseline,62,260,recovered,0.5
+Baseline,63,130,recovered,0.30000000000000004
+Baseline,63,260,recovered,0.30000000000000004
+Baseline,64,130,recovered,0.30000000000000004
+Baseline,64,260,recovered,0.30000000000000004
+Baseline,65,130,recovered,0.4
+Baseline,65,260,recovered,0.2
+Baseline,66,130,recovered,0.30000000000000004
+Baseline,66,260,recovered,0.2
+Baseline,67,130,recovered,0.30000000000000004
+Baseline,67,260,recovered,0.30000000000000004
+Baseline,68,130,recovered,0.30000000000000004
+Baseline,68,260,recovered,0.30000000000000004
+Baseline,69,130,recovered,0.6000000000000001
+Baseline,69,260,recovered,0.2
+Baseline,70,130,recovered,0.30000000000000004
+Baseline,70,260,recovered,0.30000000000000004
+Baseline,71,130,recovered,0.2
+Baseline,71,260,recovered,0.30000000000000004
+Baseline,72,130,recovered,0.4
+Baseline,72,260,recovered,0.4
+Baseline,73,130,recovered,0.2
+Baseline,73,260,recovered,0.4
+Baseline,74,130,recovered,0.4
+Baseline,74,260,recovered,0.30000000000000004
+Baseline,75,130,recovered,0.30000000000000004
+Baseline,75,260,recovered,0.30000000000000004
+Baseline,76,130,recovered,0.2
+Baseline,76,260,recovered,0.30000000000000004
+Baseline,77,130,recovered,0.2
+Baseline,77,260,recovered,0.5
+Baseline,78,130,recovered,0.5
+Baseline,78,260,recovered,0.30000000000000004
+Baseline,79,130,recovered,0.4
+Baseline,79,260,recovered,0.6000000000000001
+Baseline,80,130,recovered,0.2
+Baseline,80,260,recovered,0.5
+Baseline,81,130,recovered,0.2
+Baseline,81,260,recovered,0.6000000000000001
+Baseline,82,130,recovered,0.2
+Baseline,82,260,recovered,0.4
+Baseline,83,130,recovered,0.4
+Baseline,83,260,recovered,0.30000000000000004
+Baseline,84,130,recovered,0.30000000000000004
+Baseline,84,260,recovered,0.30000000000000004
+Baseline,85,130,recovered,0.4
+Baseline,85,260,recovered,0.2
+Baseline,86,130,recovered,0.2
+Baseline,86,260,recovered,0.6000000000000001
+Baseline,87,130,recovered,0.4
+Baseline,87,260,recovered,0.5
+Baseline,88,130,recovered,0.30000000000000004
+Baseline,88,260,recovered,0.30000000000000004
+Baseline,89,130,recovered,0.2
+Baseline,89,260,recovered,0.2
+Baseline,90,130,recovered,0.30000000000000004
+Baseline,90,260,recovered,0.30000000000000004
+Baseline,91,130,recovered,0.4
+Baseline,91,260,recovered,0.4
+Baseline,92,130,recovered,0.30000000000000004
+Baseline,92,260,recovered,0.2
+Baseline,93,130,recovered,0.4
+Baseline,93,260,recovered,0.30000000000000004
+Baseline,94,130,recovered,0.2
+Baseline,94,260,recovered,0.6000000000000001
+Baseline,95,130,recovered,0.30000000000000004
+Baseline,95,260,recovered,0.30000000000000004
+Baseline,96,130,recovered,0.30000000000000004
+Baseline,96,260,recovered,0.30000000000000004
+Baseline,97,130,recovered,0.2
+Baseline,97,260,recovered,0.4
+Baseline,98,130,recovered,0.4
+Baseline,98,260,recovered,0.30000000000000004
+Baseline,99,130,recovered,0.8
+Baseline,99,260,recovered,0.4
+Baseline,100,130,recovered,0.6000000000000001
+Baseline,100,260,recovered,0.2
+Freshness only,1,130,recovered,0.30000000000000004
+Freshness only,1,260,recovered,0.6000000000000001
+Freshness only,2,130,recovered,0.30000000000000004
+Freshness only,2,260,recovered,0.7000000000000001
+Freshness only,3,130,recovered,0.2
+Freshness only,3,260,recovered,0.30000000000000004
+Freshness only,4,130,recovered,0.6000000000000001
+Freshness only,4,260,recovered,0.30000000000000004
+Freshness only,5,130,recovered,0.4
+Freshness only,5,260,recovered,0.30000000000000004
+Freshness only,6,130,recovered,0.5
+Freshness only,6,260,recovered,0.4
+Freshness only,7,130,recovered,0.4
+Freshness only,7,260,recovered,0.30000000000000004
+Freshness only,8,130,recovered,0.6000000000000001
+Freshness only,8,260,recovered,0.30000000000000004
+Freshness only,9,130,recovered,0.30000000000000004
+Freshness only,9,260,recovered,0.2
+Freshness only,10,130,recovered,0.30000000000000004
+Freshness only,10,260,recovered,0.5
+Freshness only,11,130,recovered,0.30000000000000004
+Freshness only,11,260,recovered,0.4
+Freshness only,12,130,recovered,0.30000000000000004
+Freshness only,12,260,recovered,0.5
+Freshness only,13,130,recovered,0.30000000000000004
+Freshness only,13,260,recovered,0.30000000000000004
+Freshness only,14,130,recovered,0.2
+Freshness only,14,260,recovered,0.4
+Freshness only,15,130,recovered,0.2
+Freshness only,15,260,recovered,0.2
+Freshness only,16,130,recovered,0.30000000000000004
+Freshness only,16,260,recovered,0.2
+Freshness only,17,130,recovered,0.2
+Freshness only,17,260,recovered,0.30000000000000004
+Freshness only,18,130,recovered,0.30000000000000004
+Freshness only,18,260,recovered,0.30000000000000004
+Freshness only,19,130,recovered,0.5
+Freshness only,19,260,recovered,0.2
+Freshness only,20,130,recovered,0.2
+Freshness only,20,260,recovered,0.30000000000000004
+Freshness only,21,130,recovered,0.30000000000000004
+Freshness only,21,260,recovered,0.30000000000000004
+Freshness only,22,130,recovered,0.30000000000000004
+Freshness only,22,260,recovered,0.30000000000000004
+Freshness only,23,130,recovered,0.30000000000000004
+Freshness only,23,260,recovered,0.30000000000000004
+Freshness only,24,130,recovered,0.4
+Freshness only,24,260,recovered,0.7000000000000001
+Freshness only,25,130,recovered,0.30000000000000004
+Freshness only,25,260,recovered,0.4
+Freshness only,26,130,recovered,0.4
+Freshness only,26,260,recovered,0.30000000000000004
+Freshness only,27,130,recovered,0.30000000000000004
+Freshness only,27,260,recovered,0.30000000000000004
+Freshness only,28,130,recovered,0.30000000000000004
+Freshness only,28,260,recovered,0.30000000000000004
+Freshness only,29,130,recovered,0.5
+Freshness only,29,260,recovered,0.2
+Freshness only,30,130,not_observed,
+Freshness only,30,260,not_observed,
+Freshness only,31,130,recovered,0.30000000000000004
+Freshness only,31,260,recovered,0.30000000000000004
+Freshness only,32,130,recovered,0.5
+Freshness only,32,260,recovered,0.2
+Freshness only,33,130,recovered,0.2
+Freshness only,33,260,recovered,0.30000000000000004
+Freshness only,34,130,recovered,0.30000000000000004
+Freshness only,34,260,recovered,0.30000000000000004
+Freshness only,35,130,recovered,0.5
+Freshness only,35,260,recovered,0.2
+Freshness only,36,130,recovered,0.30000000000000004
+Freshness only,36,260,recovered,0.30000000000000004
+Freshness only,37,130,recovered,0.30000000000000004
+Freshness only,37,260,recovered,0.4
+Freshness only,38,130,recovered,0.2
+Freshness only,38,260,recovered,0.2
+Freshness only,39,130,recovered,0.30000000000000004
+Freshness only,39,260,recovered,0.2
+Freshness only,40,130,recovered,0.6000000000000001
+Freshness only,40,260,recovered,0.30000000000000004
+Freshness only,41,130,recovered,0.30000000000000004
+Freshness only,41,260,recovered,0.30000000000000004
+Freshness only,42,130,recovered,0.5
+Freshness only,42,260,recovered,0.7000000000000001
+Freshness only,43,130,recovered,0.4
+Freshness only,43,260,recovered,0.5
+Freshness only,44,130,recovered,0.6000000000000001
+Freshness only,44,260,recovered,0.30000000000000004
+Freshness only,45,130,recovered,0.4
+Freshness only,45,260,recovered,0.5
+Freshness only,46,130,recovered,0.30000000000000004
+Freshness only,46,260,recovered,0.4
+Freshness only,47,130,recovered,0.30000000000000004
+Freshness only,47,260,recovered,0.2
+Freshness only,48,130,recovered,0.30000000000000004
+Freshness only,48,260,recovered,0.2
+Freshness only,49,130,recovered,0.30000000000000004
+Freshness only,49,260,recovered,0.4
+Freshness only,50,130,recovered,0.4
+Freshness only,50,260,recovered,0.6000000000000001
+Freshness only,51,130,recovered,0.30000000000000004
+Freshness only,51,260,recovered,0.30000000000000004
+Freshness only,52,130,recovered,0.4
+Freshness only,52,260,recovered,0.30000000000000004
+Freshness only,53,130,recovered,0.5
+Freshness only,53,260,recovered,0.2
+Freshness only,54,130,recovered,0.2
+Freshness only,54,260,recovered,0.6000000000000001
+Freshness only,55,130,recovered,0.4
+Freshness only,55,260,recovered,0.30000000000000004
+Freshness only,56,130,recovered,0.30000000000000004
+Freshness only,56,260,recovered,0.4
+Freshness only,57,130,recovered,0.5
+Freshness only,57,260,recovered,0.2
+Freshness only,58,130,recovered,0.2
+Freshness only,58,260,recovered,0.30000000000000004
+Freshness only,59,130,recovered,0.30000000000000004
+Freshness only,59,260,recovered,0.30000000000000004
+Freshness only,60,130,recovered,0.2
+Freshness only,60,260,recovered,0.5
+Freshness only,61,130,recovered,0.2
+Freshness only,61,260,recovered,0.30000000000000004
+Freshness only,62,130,recovered,0.30000000000000004
+Freshness only,62,260,recovered,0.5
+Freshness only,63,130,recovered,0.30000000000000004
+Freshness only,63,260,recovered,0.30000000000000004
+Freshness only,64,130,recovered,0.30000000000000004
+Freshness only,64,260,recovered,0.30000000000000004
+Freshness only,65,130,recovered,0.4
+Freshness only,65,260,recovered,0.2
+Freshness only,66,130,recovered,0.30000000000000004
+Freshness only,66,260,recovered,0.2
+Freshness only,67,130,recovered,0.30000000000000004
+Freshness only,67,260,recovered,0.30000000000000004
+Freshness only,68,130,recovered,0.30000000000000004
+Freshness only,68,260,recovered,0.30000000000000004
+Freshness only,69,130,recovered,0.6000000000000001
+Freshness only,69,260,recovered,0.2
+Freshness only,70,130,recovered,0.30000000000000004
+Freshness only,70,260,recovered,0.30000000000000004
+Freshness only,71,130,recovered,0.2
+Freshness only,71,260,recovered,0.30000000000000004
+Freshness only,72,130,recovered,0.4
+Freshness only,72,260,recovered,0.4
+Freshness only,73,130,recovered,0.2
+Freshness only,73,260,recovered,0.4
+Freshness only,74,130,recovered,0.4
+Freshness only,74,260,recovered,0.30000000000000004
+Freshness only,75,130,recovered,0.30000000000000004
+Freshness only,75,260,recovered,0.30000000000000004
+Freshness only,76,130,recovered,0.2
+Freshness only,76,260,recovered,0.30000000000000004
+Freshness only,77,130,recovered,0.2
+Freshness only,77,260,recovered,0.5
+Freshness only,78,130,recovered,0.5
+Freshness only,78,260,recovered,0.30000000000000004
+Freshness only,79,130,recovered,0.4
+Freshness only,79,260,recovered,0.6000000000000001
+Freshness only,80,130,recovered,0.2
+Freshness only,80,260,recovered,0.5
+Freshness only,81,130,recovered,0.2
+Freshness only,81,260,recovered,0.6000000000000001
+Freshness only,82,130,recovered,0.2
+Freshness only,82,260,recovered,0.4
+Freshness only,83,130,not_observed,
+Freshness only,83,260,not_observed,
+Freshness only,84,130,recovered,0.30000000000000004
+Freshness only,84,260,recovered,0.30000000000000004
+Freshness only,85,130,recovered,0.4
+Freshness only,85,260,recovered,0.2
+Freshness only,86,130,recovered,0.2
+Freshness only,86,260,recovered,0.6000000000000001
+Freshness only,87,130,recovered,0.4
+Freshness only,87,260,recovered,0.5
+Freshness only,88,130,recovered,0.30000000000000004
+Freshness only,88,260,recovered,0.30000000000000004
+Freshness only,89,130,recovered,0.2
+Freshness only,89,260,recovered,0.2
+Freshness only,90,130,recovered,0.30000000000000004
+Freshness only,90,260,recovered,0.30000000000000004
+Freshness only,91,130,recovered,0.4
+Freshness only,91,260,recovered,0.4
+Freshness only,92,130,recovered,0.30000000000000004
+Freshness only,92,260,recovered,0.2
+Freshness only,93,130,recovered,0.4
+Freshness only,93,260,recovered,0.30000000000000004
+Freshness only,94,130,recovered,0.2
+Freshness only,94,260,recovered,0.6000000000000001
+Freshness only,95,130,recovered,0.30000000000000004
+Freshness only,95,260,recovered,0.30000000000000004
+Freshness only,96,130,recovered,0.30000000000000004
+Freshness only,96,260,recovered,0.30000000000000004
+Freshness only,97,130,recovered,0.2
+Freshness only,97,260,recovered,0.4
+Freshness only,98,130,recovered,0.4
+Freshness only,98,260,recovered,0.30000000000000004
+Freshness only,99,130,recovered,0.8
+Freshness only,99,260,recovered,0.4
+Freshness only,100,130,recovered,0.6000000000000001
+Freshness only,100,260,recovered,0.2
+Fallback only,1,130,recovered,0.30000000000000004
+Fallback only,1,260,recovered,0.6000000000000001
+Fallback only,2,130,recovered,0.30000000000000004
+Fallback only,2,260,recovered,0.7000000000000001
+Fallback only,3,130,recovered,0.2
+Fallback only,3,260,recovered,0.30000000000000004
+Fallback only,4,130,recovered,0.6000000000000001
+Fallback only,4,260,recovered,0.30000000000000004
+Fallback only,5,130,recovered,0.4
+Fallback only,5,260,recovered,0.30000000000000004
+Fallback only,6,130,recovered,0.5
+Fallback only,6,260,recovered,0.4
+Fallback only,7,130,recovered,0.4
+Fallback only,7,260,recovered,0.30000000000000004
+Fallback only,8,130,recovered,0.6000000000000001
+Fallback only,8,260,recovered,0.30000000000000004
+Fallback only,9,130,recovered,0.30000000000000004
+Fallback only,9,260,recovered,0.2
+Fallback only,10,130,recovered,0.30000000000000004
+Fallback only,10,260,recovered,0.5
+Fallback only,11,130,recovered,0.30000000000000004
+Fallback only,11,260,recovered,0.4
+Fallback only,12,130,recovered,0.30000000000000004
+Fallback only,12,260,recovered,0.5
+Fallback only,13,130,recovered,0.30000000000000004
+Fallback only,13,260,recovered,0.30000000000000004
+Fallback only,14,130,recovered,0.2
+Fallback only,14,260,recovered,0.4
+Fallback only,15,130,recovered,0.2
+Fallback only,15,260,recovered,0.2
+Fallback only,16,130,recovered,0.30000000000000004
+Fallback only,16,260,recovered,0.2
+Fallback only,17,130,recovered,0.2
+Fallback only,17,260,recovered,0.30000000000000004
+Fallback only,18,130,recovered,0.30000000000000004
+Fallback only,18,260,recovered,0.30000000000000004
+Fallback only,19,130,recovered,0.5
+Fallback only,19,260,recovered,0.2
+Fallback only,20,130,recovered,0.2
+Fallback only,20,260,recovered,0.30000000000000004
+Fallback only,21,130,recovered,0.30000000000000004
+Fallback only,21,260,recovered,0.30000000000000004
+Fallback only,22,130,recovered,0.30000000000000004
+Fallback only,22,260,recovered,0.30000000000000004
+Fallback only,23,130,recovered,0.30000000000000004
+Fallback only,23,260,recovered,0.30000000000000004
+Fallback only,24,130,recovered,0.4
+Fallback only,24,260,recovered,0.7000000000000001
+Fallback only,25,130,recovered,0.30000000000000004
+Fallback only,25,260,recovered,0.4
+Fallback only,26,130,recovered,0.4
+Fallback only,26,260,recovered,0.30000000000000004
+Fallback only,27,130,recovered,0.30000000000000004
+Fallback only,27,260,recovered,0.30000000000000004
+Fallback only,28,130,recovered,0.30000000000000004
+Fallback only,28,260,recovered,0.30000000000000004
+Fallback only,29,130,recovered,0.5
+Fallback only,29,260,recovered,0.2
+Fallback only,30,130,recovered,0.2
+Fallback only,30,260,recovered,0.4
+Fallback only,31,130,recovered,0.30000000000000004
+Fallback only,31,260,recovered,0.30000000000000004
+Fallback only,32,130,recovered,0.5
+Fallback only,32,260,recovered,0.2
+Fallback only,33,130,recovered,0.2
+Fallback only,33,260,recovered,0.30000000000000004
+Fallback only,34,130,recovered,0.30000000000000004
+Fallback only,34,260,recovered,0.30000000000000004
+Fallback only,35,130,recovered,0.5
+Fallback only,35,260,recovered,0.2
+Fallback only,36,130,recovered,0.30000000000000004
+Fallback only,36,260,recovered,0.30000000000000004
+Fallback only,37,130,recovered,0.30000000000000004
+Fallback only,37,260,recovered,0.4
+Fallback only,38,130,recovered,0.2
+Fallback only,38,260,recovered,0.2
+Fallback only,39,130,recovered,0.30000000000000004
+Fallback only,39,260,recovered,0.2
+Fallback only,40,130,recovered,0.6000000000000001
+Fallback only,40,260,recovered,0.30000000000000004
+Fallback only,41,130,recovered,0.30000000000000004
+Fallback only,41,260,recovered,0.30000000000000004
+Fallback only,42,130,recovered,0.5
+Fallback only,42,260,recovered,0.7000000000000001
+Fallback only,43,130,recovered,0.4
+Fallback only,43,260,recovered,0.5
+Fallback only,44,130,recovered,0.6000000000000001
+Fallback only,44,260,recovered,0.30000000000000004
+Fallback only,45,130,recovered,0.4
+Fallback only,45,260,recovered,0.5
+Fallback only,46,130,recovered,0.30000000000000004
+Fallback only,46,260,recovered,0.4
+Fallback only,47,130,recovered,0.30000000000000004
+Fallback only,47,260,recovered,0.2
+Fallback only,48,130,recovered,0.30000000000000004
+Fallback only,48,260,recovered,0.2
+Fallback only,49,130,recovered,0.30000000000000004
+Fallback only,49,260,recovered,0.4
+Fallback only,50,130,recovered,0.4
+Fallback only,50,260,recovered,0.6000000000000001
+Fallback only,51,130,recovered,0.30000000000000004
+Fallback only,51,260,recovered,0.30000000000000004
+Fallback only,52,130,recovered,0.4
+Fallback only,52,260,recovered,0.30000000000000004
+Fallback only,53,130,recovered,0.5
+Fallback only,53,260,recovered,0.2
+Fallback only,54,130,recovered,0.2
+Fallback only,54,260,recovered,0.6000000000000001
+Fallback only,55,130,recovered,0.4
+Fallback only,55,260,recovered,0.30000000000000004
+Fallback only,56,130,recovered,0.30000000000000004
+Fallback only,56,260,recovered,0.4
+Fallback only,57,130,recovered,0.5
+Fallback only,57,260,recovered,0.2
+Fallback only,58,130,recovered,0.2
+Fallback only,58,260,recovered,0.30000000000000004
+Fallback only,59,130,recovered,0.30000000000000004
+Fallback only,59,260,recovered,0.30000000000000004
+Fallback only,60,130,recovered,0.2
+Fallback only,60,260,recovered,0.5
+Fallback only,61,130,recovered,0.2
+Fallback only,61,260,recovered,0.30000000000000004
+Fallback only,62,130,recovered,0.30000000000000004
+Fallback only,62,260,recovered,0.5
+Fallback only,63,130,recovered,0.30000000000000004
+Fallback only,63,260,recovered,0.30000000000000004
+Fallback only,64,130,recovered,0.30000000000000004
+Fallback only,64,260,recovered,0.30000000000000004
+Fallback only,65,130,recovered,0.4
+Fallback only,65,260,recovered,0.2
+Fallback only,66,130,recovered,0.30000000000000004
+Fallback only,66,260,recovered,0.2
+Fallback only,67,130,recovered,0.30000000000000004
+Fallback only,67,260,recovered,0.30000000000000004
+Fallback only,68,130,recovered,0.30000000000000004
+Fallback only,68,260,recovered,0.30000000000000004
+Fallback only,69,130,recovered,0.6000000000000001
+Fallback only,69,260,recovered,0.2
+Fallback only,70,130,recovered,0.30000000000000004
+Fallback only,70,260,recovered,0.30000000000000004
+Fallback only,71,130,recovered,0.2
+Fallback only,71,260,recovered,0.30000000000000004
+Fallback only,72,130,recovered,0.4
+Fallback only,72,260,recovered,0.4
+Fallback only,73,130,recovered,0.2
+Fallback only,73,260,recovered,0.4
+Fallback only,74,130,recovered,0.4
+Fallback only,74,260,recovered,0.30000000000000004
+Fallback only,75,130,recovered,0.30000000000000004
+Fallback only,75,260,recovered,0.30000000000000004
+Fallback only,76,130,recovered,0.2
+Fallback only,76,260,recovered,0.30000000000000004
+Fallback only,77,130,recovered,0.2
+Fallback only,77,260,recovered,0.5
+Fallback only,78,130,recovered,0.5
+Fallback only,78,260,recovered,0.30000000000000004
+Fallback only,79,130,recovered,0.4
+Fallback only,79,260,recovered,0.6000000000000001
+Fallback only,80,130,recovered,0.2
+Fallback only,80,260,recovered,0.5
+Fallback only,81,130,recovered,0.2
+Fallback only,81,260,recovered,0.6000000000000001
+Fallback only,82,130,recovered,0.2
+Fallback only,82,260,recovered,0.4
+Fallback only,83,130,recovered,0.4
+Fallback only,83,260,recovered,0.30000000000000004
+Fallback only,84,130,recovered,0.30000000000000004
+Fallback only,84,260,recovered,0.30000000000000004
+Fallback only,85,130,recovered,0.4
+Fallback only,85,260,recovered,0.2
+Fallback only,86,130,recovered,0.2
+Fallback only,86,260,recovered,0.6000000000000001
+Fallback only,87,130,recovered,0.4
+Fallback only,87,260,recovered,0.5
+Fallback only,88,130,recovered,0.30000000000000004
+Fallback only,88,260,recovered,0.30000000000000004
+Fallback only,89,130,recovered,0.2
+Fallback only,89,260,recovered,0.2
+Fallback only,90,130,recovered,0.30000000000000004
+Fallback only,90,260,recovered,0.30000000000000004
+Fallback only,91,130,recovered,0.4
+Fallback only,91,260,recovered,0.4
+Fallback only,92,130,recovered,0.30000000000000004
+Fallback only,92,260,recovered,0.2
+Fallback only,93,130,recovered,0.4
+Fallback only,93,260,recovered,0.30000000000000004
+Fallback only,94,130,recovered,0.2
+Fallback only,94,260,recovered,0.6000000000000001
+Fallback only,95,130,recovered,0.30000000000000004
+Fallback only,95,260,recovered,0.30000000000000004
+Fallback only,96,130,recovered,0.30000000000000004
+Fallback only,96,260,recovered,0.30000000000000004
+Fallback only,97,130,recovered,0.2
+Fallback only,97,260,recovered,0.4
+Fallback only,98,130,recovered,0.4
+Fallback only,98,260,recovered,0.30000000000000004
+Fallback only,99,130,recovered,0.8
+Fallback only,99,260,recovered,0.4
+Fallback only,100,130,recovered,0.6000000000000001
+Fallback only,100,260,recovered,0.2
+Gate only,1,130,recovered,0.30000000000000004
+Gate only,1,260,recovered,0.6000000000000001
+Gate only,2,130,recovered,0.30000000000000004
+Gate only,2,260,recovered,0.7000000000000001
+Gate only,3,130,recovered,0.2
+Gate only,3,260,recovered,0.30000000000000004
+Gate only,4,130,recovered,0.6000000000000001
+Gate only,4,260,recovered,0.30000000000000004
+Gate only,5,130,recovered,0.4
+Gate only,5,260,recovered,0.30000000000000004
+Gate only,6,130,recovered,0.5
+Gate only,6,260,recovered,0.4
+Gate only,7,130,recovered,0.4
+Gate only,7,260,recovered,0.30000000000000004
+Gate only,8,130,recovered,0.6000000000000001
+Gate only,8,260,recovered,0.30000000000000004
+Gate only,9,130,recovered,0.30000000000000004
+Gate only,9,260,recovered,0.2
+Gate only,10,130,recovered,0.30000000000000004
+Gate only,10,260,recovered,0.5
+Gate only,11,130,recovered,0.30000000000000004
+Gate only,11,260,recovered,0.4
+Gate only,12,130,recovered,0.30000000000000004
+Gate only,12,260,recovered,0.5
+Gate only,13,130,recovered,0.30000000000000004
+Gate only,13,260,recovered,0.30000000000000004
+Gate only,14,130,recovered,0.2
+Gate only,14,260,recovered,0.4
+Gate only,15,130,recovered,0.2
+Gate only,15,260,recovered,0.2
+Gate only,16,130,recovered,0.30000000000000004
+Gate only,16,260,recovered,0.2
+Gate only,17,130,recovered,0.2
+Gate only,17,260,recovered,0.30000000000000004
+Gate only,18,130,recovered,0.30000000000000004
+Gate only,18,260,recovered,0.30000000000000004
+Gate only,19,130,recovered,0.5
+Gate only,19,260,recovered,0.2
+Gate only,20,130,recovered,0.2
+Gate only,20,260,recovered,0.30000000000000004
+Gate only,21,130,recovered,0.30000000000000004
+Gate only,21,260,recovered,0.30000000000000004
+Gate only,22,130,recovered,0.30000000000000004
+Gate only,22,260,recovered,0.30000000000000004
+Gate only,23,130,recovered,0.30000000000000004
+Gate only,23,260,recovered,0.30000000000000004
+Gate only,24,130,recovered,0.4
+Gate only,24,260,recovered,0.7000000000000001
+Gate only,25,130,recovered,0.30000000000000004
+Gate only,25,260,recovered,0.4
+Gate only,26,130,recovered,0.4
+Gate only,26,260,recovered,0.30000000000000004
+Gate only,27,130,recovered,0.30000000000000004
+Gate only,27,260,recovered,0.30000000000000004
+Gate only,28,130,recovered,0.30000000000000004
+Gate only,28,260,recovered,0.30000000000000004
+Gate only,29,130,recovered,0.5
+Gate only,29,260,recovered,0.2
+Gate only,30,130,recovered,0.2
+Gate only,30,260,recovered,0.4
+Gate only,31,130,recovered,0.30000000000000004
+Gate only,31,260,recovered,0.30000000000000004
+Gate only,32,130,recovered,0.5
+Gate only,32,260,recovered,0.2
+Gate only,33,130,recovered,0.2
+Gate only,33,260,recovered,0.30000000000000004
+Gate only,34,130,recovered,0.30000000000000004
+Gate only,34,260,recovered,0.30000000000000004
+Gate only,35,130,recovered,0.5
+Gate only,35,260,recovered,0.2
+Gate only,36,130,recovered,0.30000000000000004
+Gate only,36,260,recovered,0.30000000000000004
+Gate only,37,130,recovered,0.30000000000000004
+Gate only,37,260,recovered,0.4
+Gate only,38,130,recovered,0.2
+Gate only,38,260,recovered,0.2
+Gate only,39,130,recovered,0.30000000000000004
+Gate only,39,260,recovered,0.2
+Gate only,40,130,recovered,0.6000000000000001
+Gate only,40,260,recovered,0.30000000000000004
+Gate only,41,130,recovered,0.30000000000000004
+Gate only,41,260,recovered,0.30000000000000004
+Gate only,42,130,recovered,0.5
+Gate only,42,260,recovered,0.7000000000000001
+Gate only,43,130,recovered,0.4
+Gate only,43,260,recovered,0.5
+Gate only,44,130,recovered,0.6000000000000001
+Gate only,44,260,recovered,0.30000000000000004
+Gate only,45,130,recovered,0.4
+Gate only,45,260,recovered,0.5
+Gate only,46,130,recovered,0.30000000000000004
+Gate only,46,260,recovered,0.4
+Gate only,47,130,recovered,0.30000000000000004
+Gate only,47,260,recovered,0.2
+Gate only,48,130,recovered,0.30000000000000004
+Gate only,48,260,recovered,0.2
+Gate only,49,130,recovered,0.30000000000000004
+Gate only,49,260,recovered,0.4
+Gate only,50,130,recovered,0.4
+Gate only,50,260,recovered,0.6000000000000001
+Gate only,51,130,recovered,0.30000000000000004
+Gate only,51,260,recovered,0.30000000000000004
+Gate only,52,130,recovered,0.4
+Gate only,52,260,recovered,0.30000000000000004
+Gate only,53,130,recovered,0.5
+Gate only,53,260,recovered,0.2
+Gate only,54,130,recovered,0.2
+Gate only,54,260,recovered,0.6000000000000001
+Gate only,55,130,recovered,0.4
+Gate only,55,260,recovered,0.30000000000000004
+Gate only,56,130,recovered,0.30000000000000004
+Gate only,56,260,recovered,0.4
+Gate only,57,130,recovered,0.5
+Gate only,57,260,recovered,0.2
+Gate only,58,130,recovered,0.2
+Gate only,58,260,recovered,0.30000000000000004
+Gate only,59,130,recovered,0.30000000000000004
+Gate only,59,260,recovered,0.30000000000000004
+Gate only,60,130,recovered,0.2
+Gate only,60,260,recovered,0.5
+Gate only,61,130,recovered,0.2
+Gate only,61,260,recovered,0.30000000000000004
+Gate only,62,130,recovered,0.30000000000000004
+Gate only,62,260,recovered,0.5
+Gate only,63,130,recovered,0.30000000000000004
+Gate only,63,260,recovered,0.30000000000000004
+Gate only,64,130,recovered,0.30000000000000004
+Gate only,64,260,recovered,0.30000000000000004
+Gate only,65,130,recovered,0.4
+Gate only,65,260,recovered,0.2
+Gate only,66,130,recovered,0.30000000000000004
+Gate only,66,260,recovered,0.2
+Gate only,67,130,recovered,0.30000000000000004
+Gate only,67,260,recovered,0.30000000000000004
+Gate only,68,130,recovered,0.30000000000000004
+Gate only,68,260,recovered,0.30000000000000004
+Gate only,69,130,recovered,0.6000000000000001
+Gate only,69,260,recovered,0.2
+Gate only,70,130,recovered,0.30000000000000004
+Gate only,70,260,recovered,0.30000000000000004
+Gate only,71,130,recovered,0.2
+Gate only,71,260,recovered,0.30000000000000004
+Gate only,72,130,recovered,0.4
+Gate only,72,260,recovered,0.4
+Gate only,73,130,recovered,0.2
+Gate only,73,260,recovered,0.4
+Gate only,74,130,recovered,0.4
+Gate only,74,260,recovered,0.30000000000000004
+Gate only,75,130,recovered,0.30000000000000004
+Gate only,75,260,recovered,0.30000000000000004
+Gate only,76,130,recovered,0.2
+Gate only,76,260,recovered,0.30000000000000004
+Gate only,77,130,recovered,0.2
+Gate only,77,260,recovered,0.5
+Gate only,78,130,recovered,0.5
+Gate only,78,260,recovered,0.30000000000000004
+Gate only,79,130,recovered,0.4
+Gate only,79,260,recovered,0.6000000000000001
+Gate only,80,130,recovered,0.2
+Gate only,80,260,recovered,0.5
+Gate only,81,130,recovered,0.2
+Gate only,81,260,recovered,0.6000000000000001
+Gate only,82,130,recovered,0.2
+Gate only,82,260,recovered,0.4
+Gate only,83,130,recovered,0.4
+Gate only,83,260,recovered,0.30000000000000004
+Gate only,84,130,recovered,0.30000000000000004
+Gate only,84,260,recovered,0.30000000000000004
+Gate only,85,130,recovered,0.4
+Gate only,85,260,recovered,0.2
+Gate only,86,130,recovered,0.2
+Gate only,86,260,recovered,0.6000000000000001
+Gate only,87,130,recovered,0.4
+Gate only,87,260,recovered,0.5
+Gate only,88,130,recovered,0.30000000000000004
+Gate only,88,260,recovered,0.30000000000000004
+Gate only,89,130,recovered,0.2
+Gate only,89,260,recovered,0.2
+Gate only,90,130,recovered,0.30000000000000004
+Gate only,90,260,recovered,0.30000000000000004
+Gate only,91,130,recovered,0.4
+Gate only,91,260,recovered,0.4
+Gate only,92,130,recovered,0.30000000000000004
+Gate only,92,260,recovered,0.2
+Gate only,93,130,recovered,0.4
+Gate only,93,260,recovered,0.30000000000000004
+Gate only,94,130,recovered,0.2
+Gate only,94,260,recovered,0.6000000000000001
+Gate only,95,130,recovered,0.30000000000000004
+Gate only,95,260,recovered,0.30000000000000004
+Gate only,96,130,recovered,0.30000000000000004
+Gate only,96,260,recovered,0.30000000000000004
+Gate only,97,130,recovered,0.2
+Gate only,97,260,recovered,0.4
+Gate only,98,130,recovered,0.4
+Gate only,98,260,recovered,0.30000000000000004
+Gate only,99,130,recovered,0.8
+Gate only,99,260,recovered,0.4
+Gate only,100,130,recovered,0.6000000000000001
+Gate only,100,260,recovered,0.2
+Full,1,130,recovered,0.1
+Full,1,260,recovered,0.1
+Full,2,130,recovered,0.1
+Full,2,260,recovered,0.1
+Full,3,130,recovered,0.1
+Full,3,260,recovered,0.1
+Full,4,130,recovered,0.1
+Full,4,260,recovered,0.1
+Full,5,130,recovered,0.1
+Full,5,260,recovered,0.1
+Full,6,130,recovered,0.1
+Full,6,260,recovered,0.1
+Full,7,130,recovered,0.1
+Full,7,260,recovered,0.1
+Full,8,130,recovered,0.1
+Full,8,260,recovered,0.1
+Full,9,130,recovered,0.1
+Full,9,260,recovered,0.1
+Full,10,130,recovered,0.1
+Full,10,260,recovered,0.1
+Full,11,130,recovered,0.1
+Full,11,260,recovered,0.1
+Full,12,130,recovered,0.1
+Full,12,260,recovered,0.1
+Full,13,130,recovered,0.1
+Full,13,260,recovered,0.1
+Full,14,130,recovered,0.1
+Full,14,260,recovered,0.1
+Full,15,130,recovered,0.1
+Full,15,260,recovered,0.1
+Full,16,130,recovered,0.1
+Full,16,260,recovered,0.1
+Full,17,130,recovered,0.1
+Full,17,260,recovered,0.1
+Full,18,130,recovered,0.1
+Full,18,260,recovered,0.1
+Full,19,130,recovered,0.1
+Full,19,260,recovered,0.1
+Full,20,130,recovered,0.1
+Full,20,260,recovered,0.1
+Full,21,130,recovered,0.1
+Full,21,260,recovered,0.1
+Full,22,130,recovered,0.1
+Full,22,260,recovered,0.1
+Full,23,130,recovered,0.1
+Full,23,260,recovered,0.1
+Full,24,130,recovered,0.1
+Full,24,260,recovered,0.1
+Full,25,130,recovered,0.1
+Full,25,260,recovered,0.1
+Full,26,130,recovered,0.1
+Full,26,260,recovered,0.1
+Full,27,130,recovered,0.1
+Full,27,260,recovered,0.1
+Full,28,130,recovered,0.1
+Full,28,260,recovered,0.1
+Full,29,130,recovered,0.1
+Full,29,260,recovered,0.1
+Full,30,130,recovered,0.1
+Full,30,260,recovered,0.1
+Full,31,130,recovered,0.1
+Full,31,260,recovered,0.1
+Full,32,130,recovered,0.1
+Full,32,260,recovered,0.1
+Full,33,130,recovered,0.1
+Full,33,260,recovered,0.1
+Full,34,130,recovered,0.1
+Full,34,260,recovered,0.1
+Full,35,130,recovered,0.1
+Full,35,260,recovered,0.1
+Full,36,130,recovered,0.1
+Full,36,260,recovered,0.1
+Full,37,130,recovered,0.1
+Full,37,260,recovered,0.1
+Full,38,130,recovered,0.1
+Full,38,260,recovered,0.1
+Full,39,130,recovered,0.1
+Full,39,260,recovered,0.1
+Full,40,130,recovered,0.1
+Full,40,260,recovered,0.1
+Full,41,130,recovered,0.1
+Full,41,260,recovered,0.1
+Full,42,130,recovered,0.1
+Full,42,260,recovered,0.1
+Full,43,130,recovered,0.1
+Full,43,260,recovered,0.1
+Full,44,130,recovered,0.1
+Full,44,260,recovered,0.1
+Full,45,130,recovered,0.1
+Full,45,260,recovered,0.1
+Full,46,130,recovered,0.1
+Full,46,260,recovered,0.1
+Full,47,130,recovered,0.1
+Full,47,260,recovered,0.1
+Full,48,130,recovered,0.1
+Full,48,260,recovered,0.1
+Full,49,130,recovered,0.1
+Full,49,260,recovered,0.1
+Full,50,130,recovered,0.1
+Full,50,260,recovered,0.1
+Full,51,130,recovered,0.1
+Full,51,260,recovered,0.1
+Full,52,130,recovered,0.1
+Full,52,260,recovered,0.1
+Full,53,130,recovered,0.1
+Full,53,260,recovered,0.1
+Full,54,130,recovered,0.1
+Full,54,260,recovered,0.1
+Full,55,130,recovered,0.1
+Full,55,260,recovered,0.1
+Full,56,130,recovered,0.1
+Full,56,260,recovered,0.1
+Full,57,130,recovered,0.1
+Full,57,260,recovered,0.1
+Full,58,130,recovered,0.1
+Full,58,260,recovered,0.1
+Full,59,130,recovered,0.1
+Full,59,260,recovered,0.1
+Full,60,130,recovered,0.1
+Full,60,260,recovered,0.1
+Full,61,130,recovered,0.1
+Full,61,260,recovered,0.1
+Full,62,130,recovered,0.1
+Full,62,260,recovered,0.1
+Full,63,130,recovered,0.1
+Full,63,260,recovered,0.1
+Full,64,130,recovered,0.1
+Full,64,260,recovered,0.1
+Full,65,130,recovered,0.1
+Full,65,260,recovered,0.1
+Full,66,130,recovered,0.1
+Full,66,260,recovered,0.1
+Full,67,130,recovered,0.1
+Full,67,260,recovered,0.1
+Full,68,130,recovered,0.1
+Full,68,260,recovered,0.1
+Full,69,130,recovered,0.1
+Full,69,260,recovered,0.1
+Full,70,130,recovered,0.1
+Full,70,260,recovered,0.1
+Full,71,130,recovered,0.1
+Full,71,260,recovered,0.1
+Full,72,130,recovered,0.1
+Full,72,260,recovered,0.1
+Full,73,130,recovered,0.1
+Full,73,260,recovered,0.1
+Full,74,130,recovered,0.1
+Full,74,260,recovered,0.1
+Full,75,130,recovered,0.1
+Full,75,260,recovered,0.1
+Full,76,130,recovered,0.1
+Full,76,260,recovered,0.1
+Full,77,130,recovered,0.1
+Full,77,260,recovered,0.1
+Full,78,130,recovered,0.1
+Full,78,260,recovered,0.1
+Full,79,130,recovered,0.1
+Full,79,260,recovered,0.1
+Full,80,130,recovered,0.1
+Full,80,260,recovered,0.1
+Full,81,130,recovered,0.1
+Full,81,260,recovered,0.1
+Full,82,130,recovered,0.1
+Full,82,260,recovered,0.1
+Full,83,130,recovered,0.1
+Full,83,260,recovered,0.1
+Full,84,130,recovered,0.1
+Full,84,260,recovered,0.1
+Full,85,130,recovered,0.1
+Full,85,260,recovered,0.1
+Full,86,130,recovered,0.1
+Full,86,260,recovered,0.1
+Full,87,130,recovered,0.1
+Full,87,260,recovered,0.1
+Full,88,130,recovered,0.1
+Full,88,260,recovered,0.1
+Full,89,130,recovered,0.1
+Full,89,260,recovered,0.1
+Full,90,130,recovered,0.1
+Full,90,260,recovered,0.1
+Full,91,130,recovered,0.1
+Full,91,260,recovered,0.1
+Full,92,130,recovered,0.1
+Full,92,260,recovered,0.1
+Full,93,130,recovered,0.1
+Full,93,260,recovered,0.1
+Full,94,130,recovered,0.1
+Full,94,260,recovered,0.1
+Full,95,130,recovered,0.1
+Full,95,260,recovered,0.1
+Full,96,130,recovered,0.1
+Full,96,260,recovered,0.1
+Full,97,130,recovered,0.1
+Full,97,260,recovered,0.1
+Full,98,130,recovered,0.1
+Full,98,260,recovered,0.1
+Full,99,130,recovered,0.1
+Full,99,260,recovered,0.1
+Full,100,130,recovered,0.1
+Full,100,260,recovered,0.1

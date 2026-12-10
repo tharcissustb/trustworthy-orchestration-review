@@ -1,0 +1,20 @@
+stage,code,criterion,operational rule,disposition
+General inclusion,I1,Publication date,Published from 1 January 2021 through 30 April 2026.,Include when all criteria are satisfied
+General inclusion,I2,Publication type,"Substantive peer-reviewed article, conference paper, review, or eligible standard/guidance source.",Include
+General inclusion,I3,Topical scope,"Addresses intelligent-system coordination across at least one technical, physical, human, organizational, or governance interface.",Include
+General inclusion,I4,Evidence contribution,"Provides conceptual, implemented, evaluated, or governance evidence relevant to at least one review question.",Include
+Title/abstract,TA-E1,Date outside window,Publication occurred after 30 April 2026 or before 2021.,Exclude
+Title/abstract,TA-E2,Ineligible publication type,"Editorial, news item, abstract-only record, duplicate version, or other non-substantive item.",Exclude
+Title/abstract,TA-E3,Outside system scope,"No relevant intelligent, cyber-physical, socio-technical, or autonomous-system context.",Exclude
+Title/abstract,TA-E4,Component-only contribution,"Focuses on a component without an orchestration, interface, assurance, authority, recovery, provenance, or governance contribution.",Exclude
+Title/abstract,TA-E5,Insufficient relevance evidence,Title and available abstract do not support advancement under the inclusion rules.,Exclude
+Title/abstract,TA-I1,Known corpus study,Exact bibliographic match to an eligible study already represented in the reconciled corpus.,Advance for reconciliation
+Title/abstract,TA-I2,Interface identified,Title directly identifies a qualifying interface or coordination mechanism.,Advance
+Title/abstract,TA-I3,Assurance evidence identified,"Abstract links a qualifying interface to assurance, authority, recovery, provenance, governance, or evaluated behavior.",Advance
+Full text,FT-E2,Ineligible publication type,The full report confirms an ineligible or non-substantive publication type.,Exclude
+Full text,FT-E3,Outside review scope,The system or application context falls outside the review scope.,Exclude
+Full text,FT-E4,No interface contribution,The report is component-level and lacks a qualifying orchestration or interface contribution.,Exclude
+Full text,FT-E5,No relevant evidence,"No evidence concerning coordination, assurance, authority, recovery, provenance, or governance.",Exclude
+Full text,FT-E6,Duplicate representation,The report is already represented by another included publication and is not counted twice.,Exclude
+Full text,FT-E7,Insufficient direct contribution,"Broadly relevant, but insufficiently direct, traceable, or non-redundant for the analytical corpus.",Exclude
+Full text,NR,Report not retrieved,No full text was obtained after the documented retrieval attempts; this is reported separately from full-text exclusions.,Not retrieved

@@ -1,0 +1,55 @@
+bib_key,mechanism,coder1,coder2,consensus,coder1_location,coder2_location
+10.1145/3589335.3651246,P2,2,0,0,Abstract/Results or Conclusion; 3589335.3651246.txt,Full text
+10.1145/3589335.3651246,P5,2,3,3,Abstract/Results or Conclusion; 3589335.3651246.txt,"pp. 1–4, workflow disassembling, task manager and real-world demo"
+10.1145/3639477.3639740,P3,3,0,0,Abstract/Results or Conclusion; 3639477.3639740.txt,"pp. 1–12, Isaac Sim benchmark and falsification experiments"
+10.1145/3715275.3732020,P4,2,0,0,PDF p. 1; Abstract/Results or Conclusion; 3715275.3732020.txt,Full text
+10.1145/3715275.3732020,P6,2,1,1,PDF p. 1; Abstract/Results or Conclusion; 3715275.3732020.txt,"pp. 1–7, AI Act discussion of human oversight and lifecycle obligations"
+10.1145/3715275.3732020,P7,0,1,0,PDF p. 1; Abstract/Results or Conclusion; 3715275.3732020.txt,"pp. 3–7, robustness, risk management and lifecycle requirements"
+10.1145/3715275.3732020,P8,2,1,1,PDF p. 1; Abstract/Results or Conclusion; 3715275.3732020.txt,"pp. 1–11, cybersecurity/robustness requirements and adversarial threats"
+10.1145/3722573.3727831,P1,0,2,2,PDF p. 1; Abstract/Results or Conclusion; 3722573.3727831.txt,"pp. 2–4, data provenance chain and keyed container architecture; Fig. 1"
+10.1145/3722573.3727831,P2,3,0,0,PDF p. 1; Abstract/Results or Conclusion; 3722573.3727831.txt,Full text; architecture and deployment discussion
+10.1145/3722573.3727831,P5,1,3,3,PDF p. 1; Abstract/Results or Conclusion; 3722573.3727831.txt,"pp. 2–5, §2.2 Workflow Orchestration; Fig. 2; experiments"
+10.1145/3722573.3727831,P8,0,1,0,PDF p. 1; Abstract/Results or Conclusion; 3722573.3727831.txt,"p. 1 and §2.2, fault-tolerant execution claims"
+10.1145/3785669,P1,0,1,1,PDF p. 1; Abstract/Results or Conclusion; 3785669.txt,"pp. 2–7, interoperability and IoX integration discussion"
+10.1145/3785669,P2,2,1,1,PDF p. 1; Abstract/Results or Conclusion; 3785669.txt,"pp. 2–17, AGI-enabled communication/computation/storage orchestration"
+10.1145/3785669,P3,2,0,0,PDF p. 1; Abstract/Results or Conclusion; 3785669.txt,Full text; smart-home case and technology sections checked
+10.1145/3785669,P4,2,0,0,PDF p. 1; Abstract/Results or Conclusion; 3785669.txt,Full text
+10.1145/3785669,P5,1,0,0,PDF p. 1; Abstract/Results or Conclusion; 3785669.txt,Full text
+10.1145/3785669,P8,2,0,0,PDF p. 1; Abstract/Results or Conclusion; 3785669.txt,Full text; security/privacy sections checked
+10_1007_s00170_026_17723_4,P3,3,2,2,PDF pp. 1,Abstract; §4 implementation on legacy CNC; §6 synchronization conclusions
+10_1016_j_artmed_2025_103346,P1,3,0,0,"PDF pp. 1, 2",Abstract and strategic LHS framework discussion
+10_1016_j_artmed_2025_103346,P5,3,0,0,"PDF pp. 1, 2",Abstract and practical-step discussion
+10_1016_j_artmed_2025_103346,P6,3,1,1,"PDF pp. 1, 2","Abstract; stakeholder collaboration, shared decision-making and human-in-the-loop safety discussion"
+10_1016_j_artmed_2025_103346,P7,3,1,0,"PDF pp. 1, 2",Abstract; continuous monitoring/recalibration and governance discussion
+10_1016_j_artmed_2025_103346,P8,3,1,0,"PDF pp. 1, 2",Abstract; drift/bias mitigation and system-resilience discussion
+10_1016_j_cie_2023_109839,P1,3,2,0,PDF pp. 1,Abstract; prototype architecture/data integration and interoperability implementation
+10_1016_j_cie_2023_109839,P6,3,2,2,PDF pp. 1,Abstract; station-manager warning/decision loop and stakeholder interaction
+10_1016_j_cie_2023_109839,P7,3,2,2,PDF pp. 1,"Abstract; early warnings, corrective-solution evaluation and intelligent gate management"
+10_1016_j_jii_2025_100962,P3,3,1,1,PDF pp. 1,Abstract and ontology/use-case descriptions of DT and Human Digital Twin constructs
+10_1016_j_jii_2025_100962,P5,0,1,0,PDF pp. 1,Abstract; dynamic task-flow and sliding-work-sharing ontology
+10_1016_j_jii_2025_100962,P6,3,2,2,PDF pp. 1,Abstract; Sliding Work Sharing ontology and construction/manufacturing use cases
+10_1109_bigdata66926_2025_11402340,P1,0,3,3,"PDF pp. 1, 8",Abstract; accountability architectural tactic; proof-of-concept comparative case study
+10_1109_bigdata66926_2025_11402340,P2,3,0,0,"PDF pp. 1, 8",Abstract and case-study description
+10_1109_bigdata66926_2025_11402340,P7,3,0,0,"PDF pp. 1, 8",Abstract and case-study description
+10_1109_jiot_2026_3651363,P1,0,3,3,"PDF pp. 1, 4",Abstract; framework/system design; experimental evaluation
+10_1109_jiot_2026_3651363,P7,3,0,0,"PDF pp. 1, 4",Abstract and framework description
+10_1109_tdsc_2023_3264697,P1,0,3,3,"PDF pp. 1, 3",Abstract; protocol/system construction; security and performance evaluation
+11003158,P1,2,3,3,Abstract/Results or Conclusion; Cyber-Physical_Real-Time_Digital_Simulation_for_Cybersecurity_Analysis_in_Microgrids.txt,"pp. 2–7, Interface Layer/data-exchange interface and synchronization schemes; evaluation sections"
+11003158,P7,1,0,0,Abstract/Results or Conclusion; Cyber-Physical_Real-Time_Digital_Simulation_for_Cybersecurity_Analysis_in_Microgrids.txt,Full text; control and cybersecurity experiments checked
+11004836,P1,0,1,1,PDF p. 1; Abstract/Results or Conclusion; Federated_Learning_for_Cyber_Physical_Systems_A_Comprehensive_Survey.txt,"pp. 5–16, FL architecture/workflows; pp. 29–31, deployment/security discussion"
+11004836,P2,2,1,1,PDF p. 1; Abstract/Results or Conclusion; Federated_Learning_for_Cyber_Physical_Systems_A_Comprehensive_Survey.txt,"pp. 6–17, hierarchical/client-edge-cloud FL discussion"
+11004836,P3,2,0,0,PDF p. 1; Abstract/Results or Conclusion; Federated_Learning_for_Cyber_Physical_Systems_A_Comprehensive_Survey.txt,"Full text; DT references checked, especially p. 12 and bibliography"
+11004836,P4,2,1,1,PDF p. 1; Abstract/Results or Conclusion; Federated_Learning_for_Cyber_Physical_Systems_A_Comprehensive_Survey.txt,"pp. 6–31, FL concepts, aggregation, security and applications"
+11004836,P6,2,0,0,PDF p. 1; Abstract/Results or Conclusion; Federated_Learning_for_Cyber_Physical_Systems_A_Comprehensive_Survey.txt,Full text; human/UI/oversight mentions checked
+11004836,P7,2,0,0,PDF p. 1; Abstract/Results or Conclusion; Federated_Learning_for_Cyber_Physical_Systems_A_Comprehensive_Survey.txt,Full text; safety/certification and deployment sections checked
+11004836,P8,2,1,0,PDF p. 1; Abstract/Results or Conclusion; Federated_Learning_for_Cyber_Physical_Systems_A_Comprehensive_Survey.txt,"pp. 29–31, poisoning/Byzantine attacks and robust aggregation countermeasures"
+AbouAli2025,P1,0,1,1,PDF p. 1; Abstract/Results or Conclusion; s10462-025-11422-4.txt,sections on coordination protocols and hybrid agent architectures
+AbouAli2025,P2,2,1,1,PDF p. 1; Abstract/Results or Conclusion; s10462-025-11422-4.txt,future-infrastructure discussion of decentralized and hybrid cloud–edge agent systems
+AbouAli2025,P4,2,0,0,PDF p. 1; Abstract/Results or Conclusion; s10462-025-11422-4.txt,Full text
+AbouAli2025,P5,0,1,1,PDF p. 1; Abstract/Results or Conclusion; s10462-025-11422-4.txt,"sections on role-based workflows, orchestrators and multi-agent coordination"
+AbouAli2025,P6,2,1,1,PDF p. 1; Abstract/Results or Conclusion; s10462-025-11422-4.txt,human–AI interface/oversight and autonomy discussion
+AbouAli2025,P7,2,1,1,PDF p. 1; Abstract/Results or Conclusion; s10462-025-11422-4.txt,safety/governance discussion including constraints and policy enforcement
+AbouAli2025,P8,2,1,1,PDF p. 1; Abstract/Results or Conclusion; s10462-025-11422-4.txt,coordination/safety sections discussing fault-tolerant interactions and adversarial robustness
+G202551,P4,0,1,1,PDF p. 1; Abstract/Results or Conclusion; TSP_CMES_57788.txt,enabling-technology sections covering distributed/federated learning
+G202551,P5,2,0,0,PDF p. 1; Abstract/Results or Conclusion; TSP_CMES_57788.txt,Full text; architecture/application sections checked
+G202551,P7,1,0,0,PDF p. 1; Abstract/Results or Conclusion; TSP_CMES_57788.txt,Full text; control/safety sections checked

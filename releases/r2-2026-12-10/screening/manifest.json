@@ -1,0 +1,17 @@
+{
+  "source": "TRUSTWORTHY_ORCHESTRATION_REVIEW_EVIDENCE_WORKBOOK(5).xlsx",
+  "sha256": "c700fb1f490d9d59bc020449d1f3bddf8d2434603d323a35a181d9d69106d74d",
+  "seed": 20261209,
+  "counts": {
+    "Exclude": 12281,
+    "Uncertain": 1559,
+    "Advance": 757
+  },
+  "sample_missing_abstract": {
+    "Exclude": 126,
+    "Uncertain": 17
+  },
+  "sample_missing_doi": {
+    "Uncertain": 1
+  }
+}

@@ -1,0 +1,257 @@
+blind_id,bib_key,mechanism,archived_code,AI_candidate_code,evidence_origin,source_location
+B01,Wang2024_Agents,P1,0,0,Neither,PDF pp. 7–9; tool use; pp. 12–13
+B01,Wang2024_Agents,P2,2,0,Neither,PDF pp. 2–20; §§2–5
+B01,Wang2024_Agents,P3,2,2,Secondary,PDF p. 7; planning with feedback
+B01,Wang2024_Agents,P4,2,0,Neither,PDF p. 12; capability acquisition; p. 18
+B01,Wang2024_Agents,P5,0,2,Secondary,"PDF pp. 7, 15–16; feedback planning and applications"
+B01,Wang2024_Agents,P6,0,2,Secondary,PDF p. 8; human feedback
+B01,Wang2024_Agents,P7,0,0,Neither,"PDF pp. 7–8, 12; feedback and self-verification"
+B01,Wang2024_Agents,P8,2,0,Neither,PDF pp. 2–20; §§2–5
+B02,doi:10.1177/00187208221116952,P1,0,0,Neither,"PDF pp. 3–17; methods, results and discussion"
+B02,doi:10.1177/00187208221116952,P2,0,0,Neither,"PDF pp. 3–17; methods, results and discussion"
+B02,doi:10.1177/00187208221116952,P3,0,0,Neither,"PDF pp. 3–17; methods, results and discussion"
+B02,doi:10.1177/00187208221116952,P4,0,0,Neither,"PDF pp. 3–17; methods, results and discussion"
+B02,doi:10.1177/00187208221116952,P5,0,0,Neither,"PDF pp. 3–17; methods, results and discussion"
+B02,doi:10.1177/00187208221116952,P6,0,3,Primary,"PDF pp. 3–8, 14–17; experimental manipulation, measures and discussion"
+B02,doi:10.1177/00187208221116952,P7,0,0,Neither,"PDF pp. 3–17; methods, results and discussion"
+B02,doi:10.1177/00187208221116952,P8,0,0,Neither,"PDF pp. 3–17; methods, results and discussion"
+B03,10_1109_tnse_2021_3050781,P1,0,2,Primary,"PDF pp. 4–6; learning contract, signature verification"
+B03,10_1109_tnse_2021_3050781,P2,0,0,Neither,"PDF pp. 3–11; framework, protocols, experiments"
+B03,10_1109_tnse_2021_3050781,P3,0,0,Neither,"PDF pp. 3–11; framework, protocols, experiments"
+B03,10_1109_tnse_2021_3050781,P4,3,3,Primary,"PDF pp. 4–6, 9–11; §§3–5; experimental figures"
+B03,10_1109_tnse_2021_3050781,P5,0,2,Primary,"PDF pp. 4–6, 9; learning contract and training protocol"
+B03,10_1109_tnse_2021_3050781,P6,0,0,Neither,"PDF pp. 3–11; framework, protocols, experiments"
+B03,10_1109_tnse_2021_3050781,P7,0,2,Primary,"PDF pp. 4–6, 9; learning contract and verification"
+B03,10_1109_tnse_2021_3050781,P8,3,2,Primary,"PDF pp. 4–8, 11; committee rotation and security analysis"
+B04,10_1016_j_apenergy_2025_125597,P1,3,3,Primary,"PDF pp. 5–8, 10–12; §4; semantic signatures and model generation"
+B04,10_1016_j_apenergy_2025_125597,P2,0,0,Neither,PDF pp. 4–14; §§4–6; hospital case
+B04,10_1016_j_apenergy_2025_125597,P3,3,3,Primary,PDF pp. 8–14; §§5–6; hospital measurement and simulation
+B04,10_1016_j_apenergy_2025_125597,P4,0,0,Neither,PDF pp. 4–14; §§4–6; hospital case
+B04,10_1016_j_apenergy_2025_125597,P5,0,2,Primary,PDF pp. 4–9; generation and calibration pipeline
+B04,10_1016_j_apenergy_2025_125597,P6,0,0,Neither,PDF pp. 4–14; §§4–6; hospital case
+B04,10_1016_j_apenergy_2025_125597,P7,0,0,Neither,PDF pp. 4–14; §§4–6; hospital case
+B04,10_1016_j_apenergy_2025_125597,P8,0,0,Neither,PDF pp. 4–14; §§4–6; hospital case
+B05,11071350,P1,0,0,Neither,"PDF pp. 2–9; attack formulation, simulations, conclusion"
+B05,11071350,P2,0,0,Neither,"PDF pp. 2–9; attack formulation, simulations, conclusion"
+B05,11071350,P3,0,0,Neither,PDF pp. 5–9; simulation setting and results
+B05,11071350,P4,0,0,Neither,"PDF pp. 2–9; attack formulation, simulations, conclusion"
+B05,11071350,P5,0,0,Neither,"PDF pp. 2–9; attack formulation, simulations, conclusion"
+B05,11071350,P6,0,0,Neither,"PDF pp. 2–9; attack formulation, simulations, conclusion"
+B05,11071350,P7,0,0,Neither,"PDF pp. 2–9; attack formulation, simulations, conclusion"
+B05,11071350,P8,0,1,Primary,PDF p. 2; mitigation discussion
+B06,QU2024139,P1,0,0,Neither,PDF pp. 2–5; meta-model and mapping; Figs. 2–3
+B06,QU2024139,P2,0,0,Neither,PDF pp. 2–5; Figs. 2–3 and conclusion
+B06,QU2024139,P3,3,0,Neither,PDF pp. 2–5; Figs. 2–3 and conclusion
+B06,QU2024139,P4,0,0,Neither,PDF pp. 2–5; Figs. 2–3 and conclusion
+B06,QU2024139,P5,2,0,Neither,PDF pp. 2–5; Figs. 2–3 and conclusion
+B06,QU2024139,P6,0,0,Neither,PDF pp. 2–5; Figs. 2–3 and conclusion
+B06,QU2024139,P7,0,0,Neither,PDF pp. 2–5; Figs. 2–3 and conclusion
+B06,QU2024139,P8,0,0,Neither,PDF pp. 2–5; Figs. 2–3 and conclusion
+B07,10_1109_jiot_2024_3434660,P1,0,0,Neither,PDF pp. 4–12; §§IV–VII; algorithms and evaluation
+B07,10_1109_jiot_2024_3434660,P2,0,0,Neither,PDF pp. 4–12; §§IV–VII; algorithms and evaluation
+B07,10_1109_jiot_2024_3434660,P3,0,0,Neither,PDF pp. 4–12; §§IV–VII; algorithms and evaluation
+B07,10_1109_jiot_2024_3434660,P4,3,3,Primary,"PDF pp. 5–12; Fig. 3, Algorithms 1–3; experimental results"
+B07,10_1109_jiot_2024_3434660,P5,0,0,Neither,PDF pp. 4–12; §§IV–VII; algorithms and evaluation
+B07,10_1109_jiot_2024_3434660,P6,0,0,Neither,PDF pp. 4–12; §§IV–VII; algorithms and evaluation
+B07,10_1109_jiot_2024_3434660,P7,0,3,Primary,PDF pp. 6–11; Algorithms 1–3 and experimental results
+B07,10_1109_jiot_2024_3434660,P8,3,3,Primary,PDF pp. 5–12; security analysis and experiments
+B08,WAR20251837,P1,0,0,Neither,"PDF pp. 4–7; methodology, evaluation, conclusion"
+B08,WAR20251837,P2,0,0,Neither,"PDF pp. 4–7; methodology, evaluation, conclusion"
+B08,WAR20251837,P3,0,0,Neither,"PDF pp. 4–7; methodology, evaluation, conclusion"
+B08,WAR20251837,P4,3,3,Primary,PDF pp. 4–7; HFL/VFL diagrams and comparison
+B08,WAR20251837,P5,0,0,Neither,"PDF pp. 4–7; methodology, evaluation, conclusion"
+B08,WAR20251837,P6,0,0,Neither,"PDF pp. 4–7; methodology, evaluation, conclusion"
+B08,WAR20251837,P7,0,0,Neither,PDF pp. 4–7; methods and conclusion
+B08,WAR20251837,P8,0,0,Neither,PDF pp. 4–7; evaluation
+B09,10.3233/AIS-210492,P1,0,0,Neither,PDF pp. 19–20; §5.1.4 and paradigm synthesis
+B09,10.3233/AIS-210492,P2,2,0,Neither,"PDF pp. 16–28; §5, comparison and conclusions"
+B09,10.3233/AIS-210492,P3,2,0,Neither,PDF p. 28; future research
+B09,10.3233/AIS-210492,P4,0,0,Neither,"PDF pp. 16–28; §5, comparison and conclusions"
+B09,10.3233/AIS-210492,P5,0,0,Neither,"PDF pp. 16–28; §5, comparison and conclusions"
+B09,10.3233/AIS-210492,P6,0,1,Secondary,"PDF p. 13, selected primary studies; p. 19, §5.1.5"
+B09,10.3233/AIS-210492,P7,0,0,Neither,"PDF pp. 16–28; §5, comparison and conclusions"
+B09,10.3233/AIS-210492,P8,0,0,Neither,"PDF pp. 16–28; §5, comparison and conclusions"
+B10,10285426,P1,0,0,Neither,PDF pp. 2–13; component roles and surveyed methods
+B10,10285426,P2,2,3,Secondary,PDF p. 9; task and resource allocation
+B10,10285426,P3,2,3,Secondary,"PDF pp. 3, 9; digital twins and data-driven control"
+B10,10285426,P4,0,0,Neither,PDF p. 9; task and resource allocation
+B10,10285426,P5,0,1,Secondary,PDF pp. 8–9; scheduling methods
+B10,10285426,P6,0,1,Secondary,PDF p. 3; Users and Human Experts
+B10,10285426,P7,0,0,Neither,PDF pp. 2–13; component roles and surveyed methods
+B10,10285426,P8,0,1,Secondary,"PDF pp. 5, 9; reliability and disturbance-responsive scheduling"
+B11,10.1145/3639057,P1,0,2,Primary,"PDF pp. 6–9, 13–15; API and registration"
+B11,10.1145/3639057,P2,2,3,Primary,"PDF pp. 3, 6–8, 15–26; MEC architecture and experiments"
+B11,10.1145/3639057,P3,0,0,Neither,PDF pp. 3–29; system design and indoor/outdoor evaluation
+B11,10.1145/3639057,P4,0,0,Neither,PDF pp. 3–29; system design and indoor/outdoor evaluation
+B11,10.1145/3639057,P5,0,2,Primary,"PDF pp. 6–15; EdgeKeeper, RSock and R-Drive"
+B11,10.1145/3639057,P6,0,0,Neither,PDF pp. 3–29; system design and indoor/outdoor evaluation
+B11,10.1145/3639057,P7,0,2,Primary,PDF p. 10; §3.3.2 Directory Service and Access Control
+B11,10.1145/3639057,P8,2,3,Primary,PDF pp. 17–29; experiments and conclusion
+B12,10_1109_tase_2025_3620556,P1,0,0,Neither,"PDF pp. 2–15; control architecture, assurance and experiments"
+B12,10_1109_tase_2025_3620556,P2,3,3,Primary,"PDF pp. 2–6, 10–15; Figs. 2–3, 7; §VI"
+B12,10_1109_tase_2025_3620556,P3,0,3,Primary,PDF pp. 10–15; §VI; Fig. 7
+B12,10_1109_tase_2025_3620556,P4,0,0,Neither,"PDF pp. 2–15; control architecture, assurance and experiments"
+B12,10_1109_tase_2025_3620556,P5,3,2,Primary,"PDF pp. 3–6, 10–15; cloud-edge-end cooperation"
+B12,10_1109_tase_2025_3620556,P6,0,0,Neither,"PDF pp. 2–15; control architecture, assurance and experiments"
+B12,10_1109_tase_2025_3620556,P7,3,3,Primary,PDF pp. 7–15; §§V–VI
+B12,10_1109_tase_2025_3620556,P8,0,2,Primary,"PDF pp. 4–5, 8–10; Eq. (48), packet-loss proof; pp. 10–14, testbed"
+B13,10_1109_istas65609_2025_11269624,P1,3,0,Neither,"PDF pp. 3–8; §III, discussion and conclusion"
+B13,10_1109_istas65609_2025_11269624,P2,0,2,Secondary,"PDF pp. 5, 7; resource coordination and training"
+B13,10_1109_istas65609_2025_11269624,P3,0,2,Secondary,"PDF pp. 5–7; §§III.B, III.D"
+B13,10_1109_istas65609_2025_11269624,P4,0,0,Neither,PDF pp. 5–6; multi-agent MDPs and emerging directions
+B13,10_1109_istas65609_2025_11269624,P5,3,2,Secondary,PDF p. 5; §III.B.1
+B13,10_1109_istas65609_2025_11269624,P6,3,3,Secondary,"PDF pp. 3–4, 6; §§III.A, III.C"
+B13,10_1109_istas65609_2025_11269624,P7,0,0,Neither,"PDF pp. 3–8; §III, discussion and conclusion"
+B13,10_1109_istas65609_2025_11269624,P8,3,2,Secondary,PDF pp. 5–6; task reassignment and opportunistic networks
+B14,HOSSEINIBAMAKAN2025971,P1,0,1,Primary,PDF pp. 5–7; framework
+B14,HOSSEINIBAMAKAN2025971,P2,2,0,Neither,"PDF pp. 5–7; Fig. 1, framework and conclusion"
+B14,HOSSEINIBAMAKAN2025971,P3,2,1,Primary,PDF pp. 6–7; cyber layer
+B14,HOSSEINIBAMAKAN2025971,P4,2,0,Neither,"PDF pp. 5–7; Fig. 1, framework and conclusion"
+B14,HOSSEINIBAMAKAN2025971,P5,0,1,Primary,PDF p. 7; system coordination
+B14,HOSSEINIBAMAKAN2025971,P6,2,1,Primary,PDF pp. 5–7; societal governance and decision layer
+B14,HOSSEINIBAMAKAN2025971,P7,0,1,Primary,PDF p. 6; autonomous decision layer
+B14,HOSSEINIBAMAKAN2025971,P8,0,0,Neither,PDF pp. 5–7; framework and conclusion
+B15,10339726,P1,0,0,Neither,"PDF pp. 3–9; architecture, simulation and conclusion"
+B15,10339726,P2,3,3,Primary,PDF pp. 5–9; architecture and performance comparison
+B15,10339726,P3,3,0,Neither,PDF pp. 5–9; simulation
+B15,10339726,P4,0,0,Neither,"PDF pp. 3–9; architecture, simulation and conclusion"
+B15,10339726,P5,0,2,Primary,PDF pp. 5–8; distributed virtual-universe computation
+B15,10339726,P6,0,0,Neither,"PDF pp. 3–9; architecture, simulation and conclusion"
+B15,10339726,P7,0,0,Neither,"PDF pp. 3–9; architecture, simulation and conclusion"
+B15,10339726,P8,0,0,Neither,"PDF pp. 3–9; architecture, simulation and conclusion"
+B16,10339793,P1,0,0,Neither,"PDF pp. 3–13; syndrome model, control mechanism and conclusion"
+B16,10339793,P2,0,0,Neither,"PDF pp. 3–13; syndrome model, control mechanism and conclusion"
+B16,10339793,P3,0,0,Neither,"PDF pp. 3–13; syndrome model, control mechanism and conclusion"
+B16,10339793,P4,0,0,Neither,"PDF pp. 3–13; syndrome model, control mechanism and conclusion"
+B16,10339793,P5,0,0,Neither,"PDF pp. 3–13; syndrome model, control mechanism and conclusion"
+B16,10339793,P6,0,0,Neither,"PDF pp. 3–13; syndrome model, control mechanism and conclusion"
+B16,10339793,P7,0,0,Neither,PDF pp. 10–13; entropy-based control
+B16,10339793,P8,1,0,Neither,PDF pp. 10–13; recovery model
+B17,10599093,P1,0,0,Neither,"PDF pp. 2–8; method, experiments and conclusion"
+B17,10599093,P2,0,0,Neither,"PDF pp. 2–8; method, experiments and conclusion"
+B17,10599093,P3,0,0,Neither,PDF pp. 7–8; CARLA/VOC evaluation
+B17,10599093,P4,0,0,Neither,"PDF pp. 2–8; method, experiments and conclusion"
+B17,10599093,P5,0,0,Neither,"PDF pp. 2–8; method, experiments and conclusion"
+B17,10599093,P6,0,0,Neither,"PDF pp. 2–8; method, experiments and conclusion"
+B17,10599093,P7,0,0,Neither,PDF pp. 7–8; results and conclusion
+B17,10599093,P8,0,0,Neither,PDF pp. 7–8; results and conclusion
+B18,10.1145/3524844.3528057,P1,0,2,Primary,PDF pp. 7–9; controlled interfaces and architecture
+B18,10.1145/3524844.3528057,P2,0,0,Neither,"PDF pp. 7–11; automation pyramid, runtime adaptation and OT device"
+B18,10.1145/3524844.3528057,P3,2,3,Primary,"PDF pp. 6, 9–11; shadow A/B testing and platform evaluation"
+B18,10.1145/3524844.3528057,P4,0,0,Neither,"PDF pp. 5–11; design patterns, implementation and evaluation"
+B18,10.1145/3524844.3528057,P5,0,3,Primary,PDF pp. 9–11; switching implementation and evaluation
+B18,10.1145/3524844.3528057,P6,0,0,Neither,"PDF pp. 5–11; design patterns, implementation and evaluation"
+B18,10.1145/3524844.3528057,P7,0,2,Primary,PDF pp. 9–11; monitoring and switching
+B18,10.1145/3524844.3528057,P8,0,2,Primary,PDF p. 9; rollback design and implementation
+B19,10.3389/fphy.2025.1613499,P1,0,0,Neither,"PDF pp. 2–8; model, experiments and conclusion"
+B19,10.3389/fphy.2025.1613499,P2,0,0,Neither,"PDF pp. 2–8; model, experiments and conclusion"
+B19,10.3389/fphy.2025.1613499,P3,0,0,Neither,"PDF pp. 2–8; model, experiments and conclusion"
+B19,10.3389/fphy.2025.1613499,P4,0,3,Primary,"PDF pp. 4–5; Fig. 2, §§3.1–3.3; pp. 6–7, Table 2"
+B19,10.3389/fphy.2025.1613499,P5,0,3,Primary,"PDF p. 4; §3.1; p. 7, §4.6 and Fig. 4, §4.7"
+B19,10.3389/fphy.2025.1613499,P6,0,0,Neither,"PDF pp. 2–8; model, experiments and conclusion"
+B19,10.3389/fphy.2025.1613499,P7,0,0,Neither,PDF pp. 4–7; consistency constraints
+B19,10.3389/fphy.2025.1613499,P8,0,0,Neither,"PDF pp. 2–8; model, experiments and conclusion"
+B20,10129123,P1,0,0,Neither,PDF pp. 4–11; model and case studies
+B20,10129123,P2,0,0,Neither,PDF pp. 4–11; model and case studies
+B20,10129123,P3,0,0,Neither,"PDF pp. 7–11; Figs. 4–7, Table III, case studies"
+B20,10129123,P4,0,0,Neither,PDF pp. 4–11; model and case studies
+B20,10129123,P5,0,0,Neither,PDF pp. 4–11; model and case studies
+B20,10129123,P6,0,0,Neither,PDF pp. 4–11; model and case studies
+B20,10129123,P7,0,0,Neither,PDF pp. 4–11; model and case studies
+B20,10129123,P8,0,0,Neither,PDF pp. 7–11; case studies
+B21,10_1186_s10033_024_01148_9,P1,0,2,Primary,"PDF pp. 5–6, 15–19; equipment access and data layer"
+B21,10_1186_s10033_024_01148_9,P2,0,0,Neither,PDF pp. 5–21; framework and case implementation
+B21,10_1186_s10033_024_01148_9,P3,3,3,Primary,"PDF pp. 10–14, 15–21; disturbance evaluation and satellite assembly case"
+B21,10_1186_s10033_024_01148_9,P4,0,0,Neither,PDF pp. 5–21; framework and case implementation
+B21,10_1186_s10033_024_01148_9,P5,0,3,Primary,"PDF pp. 12–15, 19–21; synchronization and case application"
+B21,10_1186_s10033_024_01148_9,P6,0,1,Primary,"PDF pp. 9, 19–21; shop-floor HMI and task completion"
+B21,10_1186_s10033_024_01148_9,P7,0,2,Primary,PDF pp. 16–21; disturbance detection and feasibility checks
+B21,10_1186_s10033_024_01148_9,P8,0,2,Primary,"PDF pp. 10–14, 19–21; synchronization after disturbances"
+B22,10_1109_powercon60995_2024_10870554,P1,3,3,Primary,"PDF pp. 2–5; GOOSE dataset mapping, Figs. 1–4, 7"
+B22,10_1109_powercon60995_2024_10870554,P2,0,0,Neither,PDF pp. 2–5; §§II–V
+B22,10_1109_powercon60995_2024_10870554,P3,0,3,Primary,PDF pp. 3–5; HIL setup and test results
+B22,10_1109_powercon60995_2024_10870554,P4,0,0,Neither,PDF pp. 2–5; §§II–V
+B22,10_1109_powercon60995_2024_10870554,P5,0,2,Primary,PDF pp. 3–5; message exchange and relay trip sequence
+B22,10_1109_powercon60995_2024_10870554,P6,0,0,Neither,PDF pp. 2–5; §§II–V
+B22,10_1109_powercon60995_2024_10870554,P7,0,3,Primary,PDF pp. 3–5; protection logical nodes and fault trial
+B22,10_1109_powercon60995_2024_10870554,P8,3,3,Primary,PDF pp. 4–5; fault test
+B23,10.1145/3467470,P1,0,0,Neither,"PDF pp. 3–23; experiments, results and limitations"
+B23,10.1145/3467470,P2,0,0,Neither,"PDF pp. 3–23; experiments, results and limitations"
+B23,10.1145/3467470,P3,0,0,Neither,"PDF pp. 3–23; experiments, results and limitations"
+B23,10.1145/3467470,P4,0,0,Neither,"PDF pp. 3–23; experiments, results and limitations"
+B23,10.1145/3467470,P5,0,0,Neither,"PDF pp. 3–23; experiments, results and limitations"
+B23,10.1145/3467470,P6,0,0,Neither,"PDF pp. 3–23; experiments, results and limitations"
+B23,10.1145/3467470,P7,0,0,Neither,PDF pp. 12–23; experimental comparison
+B23,10.1145/3467470,P8,0,0,Neither,PDF pp. 12–23; results and limitations
+B24,10255287,P1,0,0,Neither,"PDF pp. 6–13; monitoring, loss reduction and recovery"
+B24,10255287,P2,2,0,Neither,"PDF pp. 6–13; monitoring, loss reduction and recovery"
+B24,10255287,P3,2,1,Secondary,PDF p. 11; research directions
+B24,10255287,P4,0,0,Neither,"PDF pp. 6–13; monitoring, loss reduction and recovery"
+B24,10255287,P5,0,0,Neither,"PDF pp. 6–13; monitoring, loss reduction and recovery"
+B24,10255287,P6,0,0,Neither,"PDF pp. 6–13; monitoring, loss reduction and recovery"
+B24,10255287,P7,0,1,Secondary,"PDF pp. 8–9; §IV-B, Fig. 4"
+B24,10255287,P8,0,1,Secondary,"PDF pp. 6, 10–13; §IV-C and recovery"
+B25,10.1145/3594638,P1,0,0,Neither,"PDF pp. 4–23; hybrid models, algorithm and ACC case"
+B25,10.1145/3594638,P2,0,0,Neither,"PDF pp. 4–23; hybrid models, algorithm and ACC case"
+B25,10.1145/3594638,P3,0,3,Primary,PDF pp. 19–23; adaptive cruise control case
+B25,10.1145/3594638,P4,0,0,Neither,"PDF pp. 4–23; hybrid models, algorithm and ACC case"
+B25,10.1145/3594638,P5,0,2,Primary,"PDF pp. 4–7, 17–22; hybrid modes and algorithm"
+B25,10.1145/3594638,P6,0,0,Neither,"PDF pp. 4–23; hybrid models, algorithm and ACC case"
+B25,10.1145/3594638,P7,0,3,Primary,PDF pp. 17–22; Algorithm 1 and ACC case
+B25,10.1145/3594638,P8,3,3,Primary,PDF pp. 19–23; case study and conclusion
+B26,10_1016_j_iot_2025_101627,P1,0,2,Primary,PDF pp. 5–8; DSR graph and communication
+B26,10_1016_j_iot_2025_101627,P2,0,0,Neither,"PDF pp. 12–13, 21–22; CARLA instances and working memory"
+B26,10_1016_j_iot_2025_101627,P3,3,3,Primary,"PDF pp. 12–22; §§5.1–5.3, Figs. 19–21"
+B26,10_1016_j_iot_2025_101627,P4,0,0,Neither,PDF pp. 3–22; architecture and simulations/vehicle experiment
+B26,10_1016_j_iot_2025_101627,P5,0,2,Primary,"PDF pp. 12–13, 21–22; monitor and worker coordination"
+B26,10_1016_j_iot_2025_101627,P6,0,0,Neither,PDF pp. 3–22; architecture and simulations/vehicle experiment
+B26,10_1016_j_iot_2025_101627,P7,3,3,Primary,PDF pp. 19–22; §5.3; Figs. 19–21
+B26,10_1016_j_iot_2025_101627,P8,0,0,Neither,"PDF pp. 12, 14–22; collision prediction and vehicle trials"
+B27,10_1016_j_rcim_2023_102608,P1,0,0,Neither,PDF pp. 4–5; ROS communication framework
+B27,10_1016_j_rcim_2023_102608,P2,0,0,Neither,"PDF pp. 4–12; §§3, 5 and conclusion"
+B27,10_1016_j_rcim_2023_102608,P3,3,3,Primary,"PDF pp. 4–10; §§3.2–3.4, 5.1–5.3; Tables 2–3"
+B27,10_1016_j_rcim_2023_102608,P4,0,0,Neither,"PDF pp. 4–12; §§3, 5 and conclusion"
+B27,10_1016_j_rcim_2023_102608,P5,0,2,Primary,"PDF pp. 4–5, 10–11; data transfer and decision rules"
+B27,10_1016_j_rcim_2023_102608,P6,3,0,Neither,PDF pp. 10–11; safety intervention
+B27,10_1016_j_rcim_2023_102608,P7,3,3,Primary,PDF pp. 10–11; Fig. 11 and safety evaluation
+B27,10_1016_j_rcim_2023_102608,P8,0,0,Neither,"PDF pp. 8, 10–11; physical demonstration and discussion"
+B28,9860057,P1,0,1,Secondary,PDF p. 4; AAS reference architecture
+B28,9860057,P2,2,1,Secondary,"PDF pp. 7, 9; computing paradigms"
+B28,9860057,P3,2,1,Secondary,PDF p. 9; advanced control and twin-based frameworks
+B28,9860057,P4,0,0,Neither,PDF pp. 3–10; reference architectures and recent developments
+B28,9860057,P5,0,1,Secondary,PDF pp. 3–4; hierarchical service-oriented architecture
+B28,9860057,P6,0,0,Neither,PDF pp. 3–10; reference architectures and recent developments
+B28,9860057,P7,0,1,Secondary,PDF p. 6; attack–defense decision-making
+B28,9860057,P8,0,1,Secondary,PDF p. 6; resilience discussion
+B29,10_1109_icnc68183_2026_11416915,P1,0,2,Primary,PDF pp. 2–3; policy APIs and intent translation
+B29,10_1109_icnc68183_2026_11416915,P2,3,3,Primary,PDF pp. 2–4; Algorithm 1 and ablation
+B29,10_1109_icnc68183_2026_11416915,P3,0,0,Neither,"PDF pp. 2–5; architecture, algorithms and experimental results"
+B29,10_1109_icnc68183_2026_11416915,P4,0,0,Neither,PDF pp. 2–5; Algorithms 1–2 and conclusion
+B29,10_1109_icnc68183_2026_11416915,P5,3,3,Primary,PDF pp. 2–5; Algorithms 1–2 and ablation
+B29,10_1109_icnc68183_2026_11416915,P6,0,0,Neither,"PDF pp. 2–5; architecture, algorithms and experimental results"
+B29,10_1109_icnc68183_2026_11416915,P7,3,3,Primary,PDF pp. 2–5; Algorithm 2 and experimental results
+B29,10_1109_icnc68183_2026_11416915,P8,3,3,Primary,PDF pp. 4–5; ablation and discussion
+B30,9664383,P1,3,2,Primary,"PDF pp. 6–8; §5.2, wrappers and catalog"
+B30,9664383,P2,0,0,Neither,PDF pp. 3–13; §§4–6 and conclusion
+B30,9664383,P3,0,0,Neither,PDF pp. 3–13; §§4–6 and conclusion
+B30,9664383,P4,0,0,Neither,PDF pp. 3–13; §§4–6 and conclusion
+B30,9664383,P5,3,3,Primary,PDF pp. 4–12; §§4–6; feasibility/scalability evaluation
+B30,9664383,P6,0,0,Neither,"PDF pp. 7, 13; human resource discussion"
+B30,9664383,P7,2,2,Primary,PDF pp. 7–8; capability proxy
+B30,9664383,P8,0,0,Neither,PDF pp. 3–13; §§4–6 and conclusion
+B31,Wang2024,P1,0,0,Neither,"PDF pp. 6–27; §§3–5, applications and conclusion"
+B31,Wang2024,P2,2,0,Neither,"PDF pp. 6–27; §§3–5, applications and conclusion"
+B31,Wang2024,P3,2,3,Secondary,PDF pp. 13–14; §5.1 and Fig. 12
+B31,Wang2024,P4,2,0,Neither,"PDF pp. 6–27; §§3–5, applications and conclusion"
+B31,Wang2024,P5,0,1,Secondary,PDF pp. 23–24; Fig. 23 parallel enterprise
+B31,Wang2024,P6,0,1,Secondary,PDF p. 11; parallel testing
+B31,Wang2024,P7,0,0,Neither,"PDF pp. 11, 18–20; parallel control, sensing and testing"
+B31,Wang2024,P8,0,0,Neither,"PDF pp. 6–27; §§3–5, applications and conclusion"
+B32,VODYAHO2024350,P1,0,1,Primary,PDF pp. 5–7; ontology and competency transitions
+B32,VODYAHO2024350,P2,0,1,Primary,"PDF pp. 2–3, 7; computing continuum and observed asset"
+B32,VODYAHO2024350,P3,2,2,Secondary,PDF pp. 3–7; reference architecture and conclusion
+B32,VODYAHO2024350,P4,0,0,Neither,"PDF pp. 2–7; architecture, models and conclusion"
+B32,VODYAHO2024350,P5,1,1,Primary,PDF pp. 3–7; decision-support and competency models
+B32,VODYAHO2024350,P6,0,0,Neither,"PDF pp. 2–7; architecture, models and conclusion"
+B32,VODYAHO2024350,P7,0,1,Primary,"PDF pp. 3, 6–7; monitoring and if–then rules"
+B32,VODYAHO2024350,P8,0,0,Neither,"PDF pp. 2–7; architecture, models and conclusion"

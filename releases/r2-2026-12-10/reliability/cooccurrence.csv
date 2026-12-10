@@ -1,0 +1,13 @@
+scenario,combination,support
+coder1_substitution,P2+P7,12
+coder1_substitution,P3+P7,13
+coder1_substitution,P5+P8,11
+coder1_substitution,P6+P1+P7,4
+coder2_substitution,P2+P7,9
+coder2_substitution,P3+P7,10
+coder2_substitution,P5+P8,10
+coder2_substitution,P6+P1+P7,4
+consensus,P2+P7,9
+consensus,P3+P7,10
+consensus,P5+P8,9
+consensus,P6+P1+P7,3
