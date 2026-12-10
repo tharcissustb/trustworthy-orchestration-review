@@ -4,11 +4,11 @@ This repository contains the public evidence and reproducibility package for an
 integrative review of trustworthy orchestration across cyber, physical, social,
 human-authority, and governance interfaces.
 
-## R2 reproducibility companion (staged candidate)
+## R2 reproducibility companion
 
 The 120-publication analytical sample is unchanged. The new versioned companion is at `releases/r2-2026-12-10/`. It separates the 478 full-text exclusions from 46 eligible reports, of which 10 are cross-route rediscoveries and 36 new inclusions. The earlier count of 488 combined exclusions and rediscoveries. The original workbook and validation files are preserved as historical artifacts; current manuscript simulation outcomes are in the companion. The sample is a purposively curated non-probability convenience sample. Coding reconstruction and alternative-code analyses are conditional; the 500-record audit has no validated missed-eligibility rate. The unified mobility model is a bounded illustration, not field safety evidence. Full bibliographic metadata are retained separately from the cleaned presentation bibliography.
 
-This release is staged pending coauthor and rights review, DOI confirmation and final archive synchronization. Update this status and link the verified version DOI before publishing.
+The R2 evidence companion is identified by the version DOI [10.5281/zenodo.25037222](https://doi.org/10.5281/zenodo.25037222); the concept DOI is [10.5281/zenodo.23201429](https://doi.org/10.5281/zenodo.23201429). The version DOI was reserved during preparation; confirm public resolution and author/rights approval before journal submission.
 
 ## Historical baseline release scope
 

@@ -11,6 +11,7 @@ authors:
     given-names: Huansheng
 repository-code: "https://github.com/tharcissustb/trustworthy-orchestration-review"
 version: "r2-2026-12-10"
+doi: "10.5281/zenodo.25037222"
 keywords:
   - trustworthy orchestration
   - CPST

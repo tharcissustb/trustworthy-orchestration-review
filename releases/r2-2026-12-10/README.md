@@ -1,6 +1,6 @@
 # Trustworthy orchestration — R2 reproducibility companion
 
-**Supervisor-review release candidate: r2-2026-12-10. Not yet deposited or public.** This companion is linked to the approved REV-08C scientific manuscript, rebuilt with the approved cleaned bibliography by the PDF hashes in `release_manifest.json`. The original 120-publication evidence workbook is a historical input, not silently recoded. It remains at the baseline repository path specified in the manifest. Its exact SHA-256 is required for regeneration. The previously reported Zenodo DOI is retained as a baseline identifier; resolution and version identity must be verified by an author before publication. No new DOI has been fabricated.
+**Version: r2-2026-12-10.** This companion identifies the R2 evidence supporting the revised article. The Zenodo concept DOI is `10.5281/zenodo.23201429`; historical October version DOI is `10.5281/zenodo.23201430`; R2 version DOI is `10.5281/zenodo.25037222` (reserved in the Zenodo draft when this package was prepared). Check the DOI resolver for actual publication status. The approved manuscript with synchronized availability identifiers and its supplementary document are identified by their hashes in `release_manifest.json`. The original 120-publication workbook is preserved as the historical analytical input and must match its recorded SHA-256. It is intended to accompany this ZIP as a separate file in the same Zenodo version.
 
 ## Selection reconciliation
 
@@ -21,4 +21,4 @@ Python 3.10+; `python -m pip install -r validation/REV03/requirements.txt` for t
 
 ## Release conditions
 
-Publish as a new versioned release, not a force-push over the historical snapshot. Obtain author confirmation of coding provenance, AI acknowledgment, rights and permissions; verify Zenodo baseline and mint a new version DOI where applicable; update final manuscript availability wording if necessary and recompile both documents. Do not publish internal reviewer correspondence or raw source material in this public companion. Do not submit the raw evidence package in the main-manuscript upload slot.
+Publish as a new versioned release, not a force-push over the historical snapshot. Obtain author confirmation of coding provenance, AI acknowledgment, rights and permissions; confirm the reserved version DOI resolves to this exact deposited companion and the unchanged workbook before journal submission. Do not publish internal reviewer correspondence or raw source material in this public companion. Do not submit the raw evidence package in the main-manuscript upload slot.
