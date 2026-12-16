@@ -1,0 +1,59 @@
+{
+  "historical_repository_commit": "aa8d80fc28d8c9f49e72df75f67f92c292d24802",
+  "historical_workbook_sha256": "c700fb1f490d9d59bc020449d1f3bddf8d2434603d323a35a181d9d69106d74d",
+  "records": [
+    {
+      "historical_path": "reliability/candidate_codes.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/candidate_codes.csv"
+    },
+    {
+      "historical_path": "reliability/candidate_sample_mapping.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/candidate_sample_mapping.csv"
+    },
+    {
+      "historical_path": "reliability/adjudication_codes_and_locations.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/adjudication_codes_and_locations.csv"
+    },
+    {
+      "historical_path": "reliability/reliability.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/reliability.csv"
+    },
+    {
+      "historical_path": "reliability/cooccurrence.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/cooccurrence.csv"
+    },
+    {
+      "historical_path": "reliability/maturity_sensitivity.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/maturity_sensitivity.csv"
+    },
+    {
+      "historical_path": "reliability/confusion_matrices.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/confusion_matrices.csv"
+    },
+    {
+      "historical_path": "screening/provisional_reconciliation.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/screening/provisional_reconciliation.csv"
+    },
+    {
+      "historical_path": "screening/sample_ids.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/screening/sample_ids.csv"
+    },
+    {
+      "historical_path": "screening/manifest.json",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/screening/manifest.json"
+    },
+    {
+      "historical_path": "screening/criteria.csv",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/screening/criteria.csv"
+    },
+    {
+      "historical_path": "screening/sample.py",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/screening/sample.py"
+    },
+    {
+      "historical_path": "reliability/analyze.py",
+      "url": "https://github.com/tharcissustb/trustworthy-orchestration-review/blob/aa8d80fc28d8c9f49e72df75f67f92c292d24802/releases/r2-2026-12-10/reliability/analyze.py"
+    }
+  ],
+  "note": "Numeric candidate and screening classifications were transcribed from the pinned historical records; screening sample membership was regenerated from the frozen retrieval frame. Historical mechanism pairs were reconstructed from the archived disagreement register and final evidence map, not recovered as complete independent matrices. Earlier S12/S14 diagnostic summaries are retained separately from the cumulative scenario; original detailed S14 assessment instruments were not available in the current local materials."
+}

@@ -1,0 +1,290 @@
+study_id,bib_key,evidence_type,category,archived_score
+S001,10.1145/3711906,Narrative review,I1,2
+S001,10.1145/3711906,Narrative review,I2,2
+S001,10.1145/3711906,Narrative review,I3,2
+S001,10.1145/3711906,Narrative review,P3,2
+S003,10285426,Narrative review,I1,2
+S003,10285426,Narrative review,I2,2
+S003,10285426,Narrative review,I3,2
+S003,10285426,Narrative review,I4,1
+S003,10285426,Narrative review,P2,2
+S003,10285426,Narrative review,P3,2
+S004,9325147,Narrative review,I1,2
+S004,9325147,Narrative review,I2,2
+S004,9325147,Narrative review,I3,2
+S004,9325147,Narrative review,P4,2
+S004,9325147,Narrative review,P5,1
+S005,9540102,Narrative review,I1,2
+S005,9540102,Narrative review,I2,1
+S005,9540102,Narrative review,I3,2
+S005,9540102,Narrative review,I4,2
+S005,9540102,Narrative review,P3,2
+S005,9540102,Narrative review,P4,2
+S007,VODYAHO2024350,Conceptual/framework,I1,1
+S007,VODYAHO2024350,Conceptual/framework,I2,1
+S007,VODYAHO2024350,Conceptual/framework,I3,1
+S007,VODYAHO2024350,Conceptual/framework,I4,1
+S007,VODYAHO2024350,Conceptual/framework,P3,2
+S007,VODYAHO2024350,Conceptual/framework,P5,1
+S014,10.1145/3524844.3528057,Conceptual/framework,I1,2
+S014,10.1145/3524844.3528057,Conceptual/framework,I2,2
+S014,10.1145/3524844.3528057,Conceptual/framework,I3,2
+S014,10.1145/3524844.3528057,Conceptual/framework,I4,2
+S014,10.1145/3524844.3528057,Conceptual/framework,P3,2
+S015,10.1145/3539662,Conceptual/framework,I1,2
+S015,10.1145/3539662,Conceptual/framework,I2,2
+S015,10.1145/3539662,Conceptual/framework,I3,2
+S015,10.1145/3539662,Conceptual/framework,I4,2
+S015,10.1145/3539662,Conceptual/framework,P2,2
+S015,10.1145/3539662,Conceptual/framework,P3,2
+S015,10.1145/3539662,Conceptual/framework,P4,2
+S015,10.1145/3539662,Conceptual/framework,P8,2
+S017,11175202,Narrative review,I1,2
+S017,11175202,Narrative review,I2,2
+S017,11175202,Narrative review,I3,2
+S017,11175202,Narrative review,P8,2
+S018,10.3233/AIS-210492,Conceptual/framework,I1,2
+S018,10.3233/AIS-210492,Conceptual/framework,I2,2
+S018,10.3233/AIS-210492,Conceptual/framework,I3,2
+S018,10.3233/AIS-210492,Conceptual/framework,I4,2
+S018,10.3233/AIS-210492,Conceptual/framework,P2,2
+S018,10.3233/AIS-210492,Conceptual/framework,P3,2
+S019,9757168,Systematic review,I1,2
+S019,9757168,Systematic review,I2,1
+S019,9757168,Systematic review,I3,2
+S019,9757168,Systematic review,I4,2
+S019,9757168,Systematic review,P2,2
+S019,9757168,Systematic review,P8,2
+S020,s23177391,Narrative review,I1,2
+S020,s23177391,Narrative review,I2,2
+S020,s23177391,Narrative review,I3,2
+S020,s23177391,Narrative review,I4,2
+S020,s23177391,Narrative review,P2,2
+S020,s23177391,Narrative review,P3,2
+S020,s23177391,Narrative review,P4,2
+S022,Wang2024,Narrative review,I1,2
+S022,Wang2024,Narrative review,I2,2
+S022,Wang2024,Narrative review,I3,1
+S022,Wang2024,Narrative review,I4,2
+S022,Wang2024,Narrative review,P2,2
+S022,Wang2024,Narrative review,P3,2
+S022,Wang2024,Narrative review,P4,2
+S023,9860057,Narrative review,I1,2
+S023,9860057,Narrative review,I2,2
+S023,9860057,Narrative review,I3,2
+S023,9860057,Narrative review,P2,2
+S023,9860057,Narrative review,P3,2
+S027,11004836,Narrative review,I1,2
+S027,11004836,Narrative review,I2,2
+S027,11004836,Narrative review,I3,2
+S027,11004836,Narrative review,I4,2
+S027,11004836,Narrative review,P1,1
+S027,11004836,Narrative review,P2,1
+S027,11004836,Narrative review,P4,1
+S028,11039635,Narrative review,I1,2
+S028,11039635,Narrative review,I2,2
+S028,11039635,Narrative review,I3,2
+S028,11039635,Narrative review,I4,1
+S028,11039635,Narrative review,P2,2
+S028,11039635,Narrative review,P4,2
+S028,11039635,Narrative review,P5,1
+S028,11039635,Narrative review,P8,2
+S029,Wang2024_Agents,Systematic review,I1,2
+S029,Wang2024_Agents,Systematic review,I2,2
+S029,Wang2024_Agents,Systematic review,I3,2
+S029,Wang2024_Agents,Systematic review,I4,1
+S029,Wang2024_Agents,Systematic review,P2,2
+S029,Wang2024_Agents,Systematic review,P3,2
+S029,Wang2024_Agents,Systematic review,P4,2
+S029,Wang2024_Agents,Systematic review,P8,2
+S030,10.1145/3555803,Conceptual/framework,I1,2
+S030,10.1145/3555803,Conceptual/framework,I2,2
+S030,10.1145/3555803,Conceptual/framework,I3,2
+S030,10.1145/3555803,Conceptual/framework,I4,2
+S030,10.1145/3555803,Conceptual/framework,P4,2
+S030,10.1145/3555803,Conceptual/framework,P8,2
+S032,10.1145/3715275.3732020,Conceptual/framework,I1,2
+S032,10.1145/3715275.3732020,Conceptual/framework,I2,2
+S032,10.1145/3715275.3732020,Conceptual/framework,I3,2
+S032,10.1145/3715275.3732020,Conceptual/framework,I4,2
+S032,10.1145/3715275.3732020,Conceptual/framework,P6,1
+S032,10.1145/3715275.3732020,Conceptual/framework,P8,1
+S033,10.1145/3597512.3600207,Systematic review,I3,1
+S033,10.1145/3597512.3600207,Systematic review,I4,2
+S033,10.1145/3597512.3600207,Systematic review,P4,1
+S033,10.1145/3597512.3600207,Systematic review,P6,1
+S035,10.1145/3721437,Conceptual/framework,I1,2
+S035,10.1145/3721437,Conceptual/framework,I2,2
+S035,10.1145/3721437,Conceptual/framework,I3,2
+S035,10.1145/3721437,Conceptual/framework,I4,1
+S035,10.1145/3721437,Conceptual/framework,P2,2
+S035,10.1145/3721437,Conceptual/framework,P3,2
+S035,10.1145/3721437,Conceptual/framework,P4,2
+S035,10.1145/3721437,Conceptual/framework,P7,2
+S037,9873840,Conceptual/framework,I1,2
+S037,9873840,Conceptual/framework,I2,1
+S037,9873840,Conceptual/framework,I3,1
+S037,9873840,Conceptual/framework,I4,1
+S042,10764687,Conceptual/framework,I1,2
+S042,10764687,Conceptual/framework,I2,2
+S042,10764687,Conceptual/framework,I3,2
+S042,10764687,Conceptual/framework,I4,1
+S042,10764687,Conceptual/framework,P2,2
+S042,10764687,Conceptual/framework,P3,2
+S043,10339793,Conceptual/framework,I4,1
+S043,10339793,Conceptual/framework,P8,1
+S044,10.1145/3785669,Narrative review,I1,2
+S044,10.1145/3785669,Narrative review,I2,2
+S044,10.1145/3785669,Narrative review,I3,2
+S044,10.1145/3785669,Narrative review,I4,1
+S044,10.1145/3785669,Narrative review,P1,1
+S044,10.1145/3785669,Narrative review,P2,1
+S045,11320251,Systematic review,I1,1
+S045,11320251,Systematic review,I2,1
+S045,11320251,Systematic review,I3,1
+S045,11320251,Systematic review,I4,1
+S045,11320251,Systematic review,P1,1
+S045,11320251,Systematic review,P2,1
+S045,11320251,Systematic review,P4,1
+S045,11320251,Systematic review,P6,1
+S045,11320251,Systematic review,P7,1
+S045,11320251,Systematic review,P8,1
+S049,10.1145/3639057,Conceptual/framework,I1,2
+S049,10.1145/3639057,Conceptual/framework,I2,2
+S049,10.1145/3639057,Conceptual/framework,I3,1
+S049,10.1145/3639057,Conceptual/framework,I4,1
+S049,10.1145/3639057,Conceptual/framework,P2,2
+S049,10.1145/3639057,Conceptual/framework,P8,2
+S052,9403939,Narrative review,I1,2
+S052,9403939,Narrative review,I2,2
+S052,9403939,Narrative review,I3,2
+S052,9403939,Narrative review,I4,1
+S052,9403939,Narrative review,P2,2
+S054,11072925,Conceptual/framework,I1,1
+S054,11072925,Conceptual/framework,I2,2
+S054,11072925,Conceptual/framework,I3,2
+S054,11072925,Conceptual/framework,P2,2
+S054,11072925,Conceptual/framework,P3,2
+S056,10461710,Narrative review,I1,2
+S056,10461710,Narrative review,I2,1
+S056,10461710,Narrative review,I3,1
+S056,10461710,Narrative review,I4,2
+S056,10461710,Narrative review,P4,2
+S057,10092715,Conceptual/framework,I1,2
+S057,10092715,Conceptual/framework,I2,2
+S057,10092715,Conceptual/framework,I3,1
+S057,10092715,Conceptual/framework,P2,2
+S057,10092715,Conceptual/framework,P3,2
+S058,G202551,Systematic review,I1,1
+S058,G202551,Systematic review,I2,1
+S058,G202551,Systematic review,I3,1
+S058,G202551,Systematic review,P1,1
+S058,G202551,Systematic review,P2,1
+S058,G202551,Systematic review,P3,1
+S058,G202551,Systematic review,P4,1
+S058,G202551,Systematic review,P8,1
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,I1,2
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,I2,2
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,I3,2
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,I4,2
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,P2,2
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,P3,2
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,P4,2
+S059,HOSSEINIBAMAKAN2025971,Conceptual/framework,P6,2
+S062,AbouAli2025,Systematic review,I1,2
+S062,AbouAli2025,Systematic review,I2,2
+S062,AbouAli2025,Systematic review,I3,2
+S062,AbouAli2025,Systematic review,I4,2
+S062,AbouAli2025,Systematic review,P1,1
+S062,AbouAli2025,Systematic review,P2,1
+S062,AbouAli2025,Systematic review,P5,1
+S062,AbouAli2025,Systematic review,P6,1
+S062,AbouAli2025,Systematic review,P7,1
+S062,AbouAli2025,Systematic review,P8,1
+S063,11262045,Conceptual/framework,I1,2
+S063,11262045,Conceptual/framework,I2,2
+S063,11262045,Conceptual/framework,I3,2
+S063,11262045,Conceptual/framework,I4,1
+S063,11262045,Conceptual/framework,P2,2
+S063,11262045,Conceptual/framework,P4,2
+S063,11262045,Conceptual/framework,P5,1
+S064,11237089,Conceptual/framework,I1,2
+S064,11237089,Conceptual/framework,I2,1
+S064,11237089,Conceptual/framework,I3,2
+S064,11237089,Conceptual/framework,P1,3
+S064,11237089,Conceptual/framework,P2,3
+S064,11237089,Conceptual/framework,P3,3
+S064,11237089,Conceptual/framework,P4,3
+S064,11237089,Conceptual/framework,P5,1
+S064,11237089,Conceptual/framework,P7,3
+S064,11237089,Conceptual/framework,P8,3
+S065,WANG2024102321,Narrative review,I1,2
+S065,WANG2024102321,Narrative review,I2,1
+S065,WANG2024102321,Narrative review,I3,1
+S065,WANG2024102321,Narrative review,I4,1
+S065,WANG2024102321,Narrative review,P2,2
+S065,WANG2024102321,Narrative review,P3,2
+S065,WANG2024102321,Narrative review,P4,2
+S066,10.1145/3589335.3651246,Conceptual/framework,I1,2
+S066,10.1145/3589335.3651246,Conceptual/framework,I2,1
+S066,10.1145/3589335.3651246,Conceptual/framework,I3,1
+S066,10.1145/3589335.3651246,Conceptual/framework,P5,3
+S070,10876185,Systematic review,I1,2
+S070,10876185,Systematic review,I2,2
+S070,10876185,Systematic review,I3,1
+S070,10876185,Systematic review,I4,2
+S070,10876185,Systematic review,P2,2
+S070,10876185,Systematic review,P3,2
+S070,10876185,Systematic review,P4,2
+S072,10.1145/3527451,Conceptual/framework,I1,1
+S072,10.1145/3527451,Conceptual/framework,I2,1
+S072,10.1145/3527451,Conceptual/framework,I3,2
+S072,10.1145/3527451,Conceptual/framework,I4,1
+S072,10.1145/3527451,Conceptual/framework,P8,2
+S073,10.1145/3639571,Conceptual/framework,I1,2
+S073,10.1145/3639571,Conceptual/framework,I2,2
+S073,10.1145/3639571,Conceptual/framework,I3,2
+S073,10.1145/3639571,Conceptual/framework,P8,2
+S074,10192063,Conceptual/framework,I1,1
+S074,10192063,Conceptual/framework,I2,1
+S074,10192063,Conceptual/framework,I3,2
+S076,10255287,Systematic review,I1,2
+S076,10255287,Systematic review,I2,2
+S076,10255287,Systematic review,I3,2
+S076,10255287,Systematic review,I4,1
+S076,10255287,Systematic review,P2,2
+S076,10255287,Systematic review,P3,2
+S077,ALALI2022466,Systematic review,I1,2
+S077,ALALI2022466,Systematic review,I2,2
+S077,ALALI2022466,Systematic review,I3,2
+S077,ALALI2022466,Systematic review,I4,2
+S080,9520259,Conceptual/framework,I1,2
+S080,9520259,Conceptual/framework,I2,2
+S080,9520259,Conceptual/framework,I3,2
+S080,9520259,Conceptual/framework,I4,2
+S080,9520259,Conceptual/framework,P2,2
+S080,9520259,Conceptual/framework,P6,2
+S080,9520259,Conceptual/framework,P8,2
+S081,11071350,Conceptual/framework,I1,2
+S081,11071350,Conceptual/framework,I2,1
+S081,11071350,Conceptual/framework,I3,1
+S081,11071350,Conceptual/framework,I4,1
+S082,s23104710,Narrative review,I1,2
+S082,s23104710,Narrative review,I2,2
+S082,s23104710,Narrative review,I3,2
+S082,s23104710,Narrative review,P2,2
+S083,10424976,Systematic review,I1,1
+S083,10424976,Systematic review,I2,1
+S083,10424976,Systematic review,I3,1
+S083,10424976,Systematic review,I4,2
+S083,10424976,Systematic review,P1,1
+S083,10424976,Systematic review,P2,1
+S083,10424976,Systematic review,P3,1
+S083,10424976,Systematic review,P6,1
+S083,10424976,Systematic review,P7,1
+S093,10_1109_istas65609_2025_11269624,Systematic review,I1,2
+S093,10_1109_istas65609_2025_11269624,Systematic review,I4,2
+S093,10_1109_istas65609_2025_11269624,Systematic review,P1,3
+S093,10_1109_istas65609_2025_11269624,Systematic review,P5,3
+S093,10_1109_istas65609_2025_11269624,Systematic review,P6,3
+S093,10_1109_istas65609_2025_11269624,Systematic review,P8,3

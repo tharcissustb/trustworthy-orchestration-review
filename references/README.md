@@ -1,0 +1,3 @@
+# References and source traceability
+
+`references.bib` is the bibliography used by the submitted article and supplement. `citation_crosswalk.csv` links 120 study IDs and primary archived keys to current citation keys. `source_register.csv` identifies 142 cited publications. `citation_evidence.csv` contains 349 citation-key associations (302 main, 47 supplement) with initial source-scope assessment, locator, rationale and revised disposition. These are source-traceability records, not independent validation of every claim. Publisher PDFs and long source excerpts are not distributed. Use DOI identifiers and authorized source access to inspect underlying publications.

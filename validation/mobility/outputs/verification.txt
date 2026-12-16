@@ -1,0 +1,2 @@
+PASS: 149615 active nominal steps, 500 seed records, 1000 recovery episodes, 3000 sensitivity runs; archived Table IX means reproduced.
+PASS: all 40 archived Table X means reproduced; freshness-only contact in 100/100 legacy runs.

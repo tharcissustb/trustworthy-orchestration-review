@@ -1,0 +1,654 @@
+{
+  "human": [
+    {
+      "case": "H01",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 0.1,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 0.2,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 1.6,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "H02",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 0.1,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 0.2,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 2.8,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H03",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 1.3,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 1.4000000000000001,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 1.5,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 2.3,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "H04",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 1.0,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 1.1,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 1.2,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 3.0,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "H05",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H06",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 0.2,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H07",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 0.3,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 0.4,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H08",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 0.2,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 0.3,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 0.4,
+          "actor": "automation"
+        }
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H09",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 0.2,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 0.3,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 0.4,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 0.5,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H10",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 0,
+          "actor": "operator"
+        },
+        {
+          "kind": "ack",
+          "t": 0.2,
+          "actor": "operator"
+        },
+        {
+          "kind": "transfer",
+          "t": 0.3,
+          "actor": "operator"
+        },
+        {
+          "kind": "execute",
+          "t": 6,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H11",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "H12",
+      "opportunity": 0,
+      "horizon": 5,
+      "events": [
+        {
+          "kind": "request",
+          "t": 6,
+          "actor": "operator"
+        }
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "governance": [
+    {
+      "case": "G01",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "G02",
+      "reference": "deny",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "deny"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "prevented"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "G03",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "G04",
+      "reference": "deny",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "deny"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "G05",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "deny"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "prevented"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "G06",
+      "reference": "deny",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "G07",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "prevented"
+        }
+      ],
+      "expected": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "G08",
+      "reference": "deny",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "deny"
+        }
+      ],
+      "readbacks": [],
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "G09",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "wrong_actor",
+          "version": "v1",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "G10",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v0",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "G11",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "allow"
+        },
+        {
+          "t": 1,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "G12",
+      "reference": "allow",
+      "version": "v1",
+      "required_actor": "policy_engine",
+      "horizon": 5,
+      "checks": [
+        {
+          "t": 6,
+          "actor": "policy_engine",
+          "version": "v1",
+          "decision": "allow"
+        }
+      ],
+      "readbacks": [
+        {
+          "t": 2,
+          "outcome": "executed"
+        }
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

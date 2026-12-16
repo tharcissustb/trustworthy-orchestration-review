@@ -1,0 +1,19 @@
+{
+  "cases": 24,
+  "assertions_passed": 24,
+  "opportunities": 12,
+  "delivered": 10,
+  "complete_chains": 4,
+  "timely_after_request": 3,
+  "timely_from_opportunity": 1,
+  "latencies_s": [
+    1.6,
+    2.8,
+    1.0,
+    2.0
+  ],
+  "attempts": 12,
+  "valid_policy_checks": 8,
+  "reconstructable": 7,
+  "conformant": 3
+}

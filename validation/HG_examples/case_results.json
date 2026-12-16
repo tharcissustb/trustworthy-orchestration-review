@@ -1,0 +1,350 @@
+[
+  {
+    "case": "H01",
+    "expected": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "actual": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "latency": 1.6
+  },
+  {
+    "case": "H02",
+    "expected": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "latency": 2.8
+  },
+  {
+    "case": "H03",
+    "expected": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "latency": 1.0
+  },
+  {
+    "case": "H04",
+    "expected": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "latency": 2.0
+  },
+  {
+    "case": "H05",
+    "expected": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "H06",
+    "expected": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "H07",
+    "expected": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "H08",
+    "expected": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "H09",
+    "expected": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "H10",
+    "expected": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "H11",
+    "expected": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "H12",
+    "expected": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "latency": null
+  },
+  {
+    "case": "G01",
+    "expected": [
+      1,
+      1,
+      1
+    ],
+    "actual": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "case": "G02",
+    "expected": [
+      1,
+      1,
+      1
+    ],
+    "actual": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "case": "G03",
+    "expected": [
+      1,
+      1,
+      1
+    ],
+    "actual": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "case": "G04",
+    "expected": [
+      1,
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "case": "G05",
+    "expected": [
+      1,
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "case": "G06",
+    "expected": [
+      1,
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "case": "G07",
+    "expected": [
+      1,
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "case": "G08",
+    "expected": [
+      1,
+      0,
+      0
+    ],
+    "actual": [
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "case": "G09",
+    "expected": [
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "case": "G10",
+    "expected": [
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "case": "G11",
+    "expected": [
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "case": "G12",
+    "expected": [
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      0,
+      0,
+      0
+    ]
+  }
+]

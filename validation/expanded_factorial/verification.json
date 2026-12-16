@@ -1,0 +1,16 @@
+{
+  "runs": 6400,
+  "behavioral_runs": 4800,
+  "diagnostic_runs": 1600,
+  "historical_fields_checked": 52500,
+  "historical_mismatches": 0,
+  "published_pairs_checked": 64,
+  "published_pairs_matched": 64,
+  "diagnostic_fields_checked": 25600,
+  "diagnostic_mismatches": 0,
+  "compound_full_minus_FL_pp": [
+    -0.22666666666666674,
+    -0.36333333333333334,
+    -0.10000000000000006
+  ]
+}

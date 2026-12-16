@@ -1,0 +1,14 @@
+Analysis,Archived,Conditional / diagnostic,Interpretation,Source
+H descriptor counts (0/1/2/3),54 / 27 / 10 / 29,45 / 36 / 11 / 28,26-study targeted reassessment; not validated replacements,S14-C
+G descriptor counts (0/1/2/3),52 / 9 / 51 / 8,41 / 16 / 41 / 22,Conditional substitution; G includes technical assurance,S14-C
+P1/P5/P7 targeted 8 studies,5 positives,17 candidate; 13 scope-refined; 11 strict,24 judgments; distinct from later reassessments,S12
+P1/P5/P7 later assessments,5 positives,13 A1; 8 A2,19/24 agreement; κ 0.595; not independent human reliability,S14-D
+Screening sample,"13,840 nonadvanced",500; 16 candidates; 56 candidate excluded; 428 unresolved,No screening miss rate,S2
+Candidate follow-up,16 candidates,15 potential direct; A364 contextual,Substantive nonredundancy unresolved for all 16,S14-E
+Synthetic event checks,Not in old workbook,24/24 assertions,Constructed fixtures; not effectiveness evidence,S10
+Delivery coverage,—,10/12,Opportunity denominator,S10
+Timely takeover after delivery,—,3/10,Request denominator,S10
+Timely end-to-end,—,1/12,Opportunity denominator,S10
+Policy-check coverage,—,8/12,Attempt denominator,S10
+Policy conformance,—,3/12,Correct decision and enforcement,S10
+Audit reconstruction,—,7/12,Valid check and readback,S10

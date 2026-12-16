@@ -1,0 +1,661 @@
+{
+  "mechanism_reliability": {
+    "All": {
+      "n": 128,
+      "exact": 0.578125,
+      "weighted_kappa": 0.393237122089961,
+      "weighted_interval": [
+        0.23241491085899513,
+        0.5468250342622202,
+        5000
+      ],
+      "binary_exact": 0.75,
+      "binary_kappa": 0.48059852903880296,
+      "binary_interval": [
+        0.31467510343149185,
+        0.6363636363636364,
+        5000
+      ],
+      "confusion_matrix": [
+        [
+          61,
+          8,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          0,
+          1
+        ],
+        [
+          10,
+          10,
+          0,
+          2
+        ],
+        [
+          7,
+          4,
+          5,
+          9
+        ]
+      ]
+    },
+    "P1": {
+      "n": 16,
+      "exact": 0.375,
+      "weighted_kappa": 0.20833333333333337,
+      "weighted_interval": [
+        -0.1428571428571428,
+        0.544041450777202,
+        5000
+      ],
+      "binary_exact": 0.5,
+      "binary_kappa": 0.11111111111111116,
+      "binary_interval": [
+        -0.25,
+        0.5,
+        5000
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "P2": {
+      "n": 16,
+      "exact": 0.625,
+      "weighted_kappa": 0.29032258064516125,
+      "weighted_interval": [
+        0.07692307692307687,
+        0.6190476190476191,
+        4998
+      ],
+      "binary_exact": 0.8125,
+      "binary_kappa": 0.6,
+      "binary_interval": [
+        0.19999999999999996,
+        1.0,
+        4998
+      ],
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "P3": {
+      "n": 16,
+      "exact": 0.6875,
+      "weighted_kappa": 0.5266272189349113,
+      "weighted_interval": [
+        0.17948717948717952,
+        0.8378378378378378,
+        5000
+      ],
+      "binary_exact": 0.8125,
+      "binary_kappa": 0.625,
+      "binary_interval": [
+        0.25,
+        1.0,
+        5000
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    "P4": {
+      "n": 16,
+      "exact": 0.6875,
+      "weighted_kappa": 0.5294117647058824,
+      "weighted_interval": [
+        -0.05660377358490565,
+        0.8518518518518519,
+        4999
+      ],
+      "binary_exact": 0.75,
+      "binary_kappa": 0.4285714285714286,
+      "binary_interval": [
+        -0.11111111111111116,
+        0.8620689655172413,
+        4999
+      ],
+      "confusion_matrix": [
+        [
+          9,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "P5": {
+      "n": 16,
+      "exact": 0.5625,
+      "weighted_kappa": 0.3529411764705882,
+      "weighted_interval": [
+        -0.11627906976744184,
+        0.6989247311827957,
+        4999
+      ],
+      "binary_exact": 0.6875,
+      "binary_kappa": 0.31034482758620685,
+      "binary_interval": [
+        -0.21739130434782616,
+        0.75,
+        4999
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "P6": {
+      "n": 16,
+      "exact": 0.625,
+      "weighted_kappa": 0.5223880597014925,
+      "weighted_interval": [
+        0.30000000000000004,
+        0.7241379310344828,
+        4999
+      ],
+      "binary_exact": 0.9375,
+      "binary_kappa": 0.8620689655172413,
+      "binary_interval": [
+        0.5555555555555556,
+        1.0,
+        4999
+      ],
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    "P7": {
+      "n": 16,
+      "exact": 0.4375,
+      "weighted_kappa": 0.17808219178082196,
+      "weighted_interval": [
+        -0.07692307692307687,
+        0.4434782608695652,
+        5000
+      ],
+      "binary_exact": 0.625,
+      "binary_kappa": 0.25,
+      "binary_interval": [
+        -0.17647058823529416,
+        0.7090909090909091,
+        5000
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "P8": {
+      "n": 16,
+      "exact": 0.625,
+      "weighted_kappa": 0.5897435897435898,
+      "weighted_interval": [
+        0.2666666666666667,
+        0.8461538461538461,
+        5000
+      ],
+      "binary_exact": 0.875,
+      "binary_kappa": 0.75,
+      "binary_interval": [
+        0.3548387096774194,
+        1.0,
+        5000
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "adjudication": {
+    "Coder 2": 47,
+    "Coder 1": 3,
+    "Neither": 4
+  },
+  "restricted_substitutions": {
+    "consensus": {
+      "All": {
+        "absent": 710,
+        "proposed": 44,
+        "implemented": 80,
+        "evaluated": 126,
+        "positive": 250
+      },
+      "P1": {
+        "absent": 97,
+        "proposed": 7,
+        "implemented": 3,
+        "evaluated": 13,
+        "positive": 23
+      },
+      "P2": {
+        "absent": 73,
+        "proposed": 6,
+        "implemented": 23,
+        "evaluated": 18,
+        "positive": 47
+      },
+      "P3": {
+        "absent": 75,
+        "proposed": 4,
+        "implemented": 20,
+        "evaluated": 21,
+        "positive": 45
+      },
+      "P4": {
+        "absent": 83,
+        "proposed": 4,
+        "implemented": 15,
+        "evaluated": 18,
+        "positive": 37
+      },
+      "P5": {
+        "absent": 98,
+        "proposed": 7,
+        "implemented": 1,
+        "evaluated": 14,
+        "positive": 22
+      },
+      "P6": {
+        "absent": 98,
+        "proposed": 8,
+        "implemented": 4,
+        "evaluated": 10,
+        "positive": 22
+      },
+      "P7": {
+        "absent": 100,
+        "proposed": 3,
+        "implemented": 4,
+        "evaluated": 13,
+        "positive": 20
+      },
+      "P8": {
+        "absent": 86,
+        "proposed": 5,
+        "implemented": 10,
+        "evaluated": 19,
+        "positive": 34
+      }
+    },
+    "coder1_substitution": {
+      "All": {
+        "absent": 695,
+        "proposed": 32,
+        "implemented": 97,
+        "evaluated": 136,
+        "positive": 265
+      },
+      "P1": {
+        "absent": 102,
+        "proposed": 4,
+        "implemented": 3,
+        "evaluated": 11,
+        "positive": 18
+      },
+      "P2": {
+        "absent": 70,
+        "proposed": 3,
+        "implemented": 27,
+        "evaluated": 20,
+        "positive": 50
+      },
+      "P3": {
+        "absent": 72,
+        "proposed": 3,
+        "implemented": 21,
+        "evaluated": 24,
+        "positive": 48
+      },
+      "P4": {
+        "absent": 81,
+        "proposed": 2,
+        "implemented": 19,
+        "evaluated": 18,
+        "positive": 39
+      },
+      "P5": {
+        "absent": 96,
+        "proposed": 8,
+        "implemented": 3,
+        "evaluated": 13,
+        "positive": 24
+      },
+      "P6": {
+        "absent": 97,
+        "proposed": 5,
+        "implemented": 5,
+        "evaluated": 13,
+        "positive": 23
+      },
+      "P7": {
+        "absent": 94,
+        "proposed": 4,
+        "implemented": 5,
+        "evaluated": 17,
+        "positive": 26
+      },
+      "P8": {
+        "absent": 83,
+        "proposed": 3,
+        "implemented": 14,
+        "evaluated": 20,
+        "positive": 37
+      }
+    },
+    "coder2_substitution": {
+      "All": {
+        "absent": 703,
+        "proposed": 50,
+        "implemented": 81,
+        "evaluated": 126,
+        "positive": 257
+      },
+      "P1": {
+        "absent": 96,
+        "proposed": 7,
+        "implemented": 4,
+        "evaluated": 13,
+        "positive": 24
+      },
+      "P2": {
+        "absent": 73,
+        "proposed": 6,
+        "implemented": 23,
+        "evaluated": 18,
+        "positive": 47
+      },
+      "P3": {
+        "absent": 75,
+        "proposed": 4,
+        "implemented": 20,
+        "evaluated": 21,
+        "positive": 45
+      },
+      "P4": {
+        "absent": 83,
+        "proposed": 4,
+        "implemented": 15,
+        "evaluated": 18,
+        "positive": 37
+      },
+      "P5": {
+        "absent": 97,
+        "proposed": 8,
+        "implemented": 1,
+        "evaluated": 14,
+        "positive": 23
+      },
+      "P6": {
+        "absent": 98,
+        "proposed": 8,
+        "implemented": 4,
+        "evaluated": 10,
+        "positive": 22
+      },
+      "P7": {
+        "absent": 98,
+        "proposed": 5,
+        "implemented": 4,
+        "evaluated": 13,
+        "positive": 22
+      },
+      "P8": {
+        "absent": 83,
+        "proposed": 8,
+        "implemented": 10,
+        "evaluated": 19,
+        "positive": 37
+      }
+    },
+    "32_study_candidate": {
+      "All": {
+        "absent": 670,
+        "proposed": 68,
+        "implemented": 88,
+        "evaluated": 134,
+        "positive": 290
+      },
+      "P1": {
+        "absent": 89,
+        "proposed": 10,
+        "implemented": 10,
+        "evaluated": 11,
+        "positive": 31
+      },
+      "P2": {
+        "absent": 76,
+        "proposed": 8,
+        "implemented": 16,
+        "evaluated": 20,
+        "positive": 44
+      },
+      "P3": {
+        "absent": 74,
+        "proposed": 7,
+        "implemented": 14,
+        "evaluated": 25,
+        "positive": 46
+      },
+      "P4": {
+        "absent": 85,
+        "proposed": 4,
+        "implemented": 12,
+        "evaluated": 19,
+        "positive": 35
+      },
+      "P5": {
+        "absent": 83,
+        "proposed": 11,
+        "implemented": 11,
+        "evaluated": 15,
+        "positive": 37
+      },
+      "P6": {
+        "absent": 93,
+        "proposed": 13,
+        "implemented": 4,
+        "evaluated": 10,
+        "positive": 27
+      },
+      "P7": {
+        "absent": 89,
+        "proposed": 7,
+        "implemented": 8,
+        "evaluated": 16,
+        "positive": 31
+      },
+      "P8": {
+        "absent": 81,
+        "proposed": 8,
+        "implemented": 13,
+        "evaluated": 18,
+        "positive": 39
+      }
+    }
+  },
+  "candidate_matches": 168,
+  "candidate_binary_matches": 184,
+  "scope": "Conditional historical reconstruction; 74 equal pairs inferred, no new independent human coding."
+}

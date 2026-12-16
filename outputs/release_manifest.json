@@ -1,82 +1,363 @@
 {
-  "status": "FROZEN",
-  "version": "1.0.0",
-  "corpus_size": 120,
+  "title": "Trustworthy Orchestration of Intelligent Systems: Evidence and Reproducibility Companion",
+  "version": "2.0.0",
+  "date": "2026-12-17",
+  "manuscript_id": "SMCA-26-05-2881.R1",
+  "availability": "Version-specific companion supplied for review; no new public DOI or repository publication is asserted.",
+  "historical_zenodo_concept_doi": "10.5281/zenodo.23201429",
+  "historical_workbook_sha256": "c700fb1f490d9d59bc020449d1f3bddf8d2434603d323a35a181d9d69106d74d",
+  "associated_documents": {
+    "clean_manuscript_sha256": "9715afb9ccf0b07884e1c12c09b796b445722435b9ad4e166e19f49ed5099412",
+    "supplementary_material_sha256": "832ccd43951edfb43da16a30cee22857c4b120f7149ed7af48914c3477b68fed",
+    "manuscript_source_sha256": "443dcaf5d3d3073c9e8df7dbb25cbc4c6e01f20c4ede98cbb039d80b70b08daf",
+    "supplement_source_sha256": "19ba3ee7e3649ffdf0a43f03e261e571cfab21b187b5d0d3ac41bd6335e87c8d",
+    "bibliography_sha256": "9f0c685ebd5f4afccee8a698b6894fb67e8d8ec91ddb034e1de369c52f5b8b84"
+  },
+  "checks": {
+    "unique_publications": 120,
+    "analytical_count_checks": 328,
+    "combination_checks": 8,
+    "conditional_changed_fields": 58,
+    "reporting_completeness_bands": {
+      "high": 115,
+      "moderate": 3,
+      "low": 2
+    },
+    "raw_occurrences": 20930,
+    "deduplicated_records": 14597,
+    "historical_reconstructed_pairs": 128,
+    "candidate_mechanism_judgments": 256,
+    "screening_sample": 500,
+    "canonical_mobility_trace_check": "passed",
+    "synthetic_assertions": 24,
+    "expanded_factorial_stored_verification": {
+      "runs": 6400,
+      "behavioral_runs": 4800,
+      "diagnostic_runs": 1600,
+      "historical_fields_checked": 52500,
+      "historical_mismatches": 0,
+      "published_pairs_checked": 64,
+      "published_pairs_matched": 64,
+      "diagnostic_fields_checked": 25600,
+      "diagnostic_mismatches": 0,
+      "compound_full_minus_FL_pp": [
+        -0.22666666666666674,
+        -0.36333333333333334,
+        -0.10000000000000006
+      ]
+    },
+    "expanded_factorial_packaging_check": "All seven frozen factorial output files match the preceding verified release byte-for-byte. Executable paths adapted to the directory structure. Full rerun in the relocated tree did not finish within the packaging execution limit."
+  },
   "files": [
     {
+      "path": "CITATION.cff",
+      "bytes": 604,
+      "sha256": "6029d36f80349798666363c5ba9588ede415b7e44298e56a593ea26421f93920"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1731,
+      "sha256": "e16a4e80cd7991cea75110b3e578e9a6757f30b3a2c5c5bbbbe1c33f29348636"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4732,
+      "sha256": "1ed898b727c71be669062b943e3cbadc2d2f5a811d5391b465b772c1fc1664e6"
+    },
+    {
+      "path": "code/verify_evidence.py",
+      "bytes": 3148,
+      "sha256": "6d3a784233a223e860bfa22b62c4d29134961055edf18805aaf48cbc0d147931"
+    },
+    {
+      "path": "code/verify_release.py",
+      "bytes": 859,
+      "sha256": "5002001315836d4c94bdd8e11f941bd560dd7b28a95c21cf7c9d0ada008f0f4e"
+    },
+    {
+      "path": "code/verify_reliability.py",
+      "bytes": 4443,
+      "sha256": "a3c554ce035c869b4fec9baed6df0c4bae021500d213bdd4bcfa4c3893e5d291"
+    },
+    {
+      "path": "code/verify_screening.py",
+      "bytes": 1380,
+      "sha256": "e99e7cd329b4953a4983d87625ddd62c159b24d73b41f93656bcd456c74cf468"
+    },
+    {
+      "path": "data/analytical_counts.csv",
+      "bytes": 3691,
+      "sha256": "e5c180e5e243d158f9186c5418da933c47b512a4f62e240c687567e73a3cd90c"
+    },
+    {
+      "path": "data/deduplicated_records.csv",
+      "bytes": 20688594,
+      "sha256": "bdfa6b7a74a37b5a165f8436761e64f556999d5a04ddbaaa734b35a06a91503e"
+    },
+    {
+      "path": "data/mechanism_combinations.csv",
+      "bytes": 455,
+      "sha256": "160ebd8d9b76fdfb8e3690c5802b7c28da1808f7f008a72e4a95a7521452309a"
+    },
+    {
+      "path": "data/raw_search_occurrences.csv",
+      "bytes": 6078381,
+      "sha256": "0d3f31967a8b5e36682869f0e71ed2da7ac56ab096748e009caec2d77440f121"
+    },
+    {
+      "path": "data/study_map.csv",
+      "bytes": 12896,
+      "sha256": "8fdc07f72dcfc0c4e0272732fa9d7728fa0602058224d83535f018fbb62756fe"
+    },
+    {
       "path": "outputs/TRUSTWORTHY_ORCHESTRATION_REVIEW_EVIDENCE_WORKBOOK.xlsx",
-      "bytes": 11257981,
-      "sha256": "133e72dc4965f2ee8a565fca5e458fd05f3ccf5426e352186d345d91f9cf9706"
+      "bytes": 354153,
+      "sha256": "b19a26ee3ae07074de7e27cec973ab69958824bd982aa3e0c28a630f3438a7fc"
     },
     {
-      "path": "data/title_abstract_screening.csv",
-      "bytes": 273506,
-      "sha256": "0144f4607f2a06bcf1ac2bcaf887caf9636dea191e925d151144938ca67d6777"
+      "path": "protocol/README.md",
+      "bytes": 4118,
+      "sha256": "87aa0399e7c6502bddd17f0061831d939a6f7dad24586fa6cd24fdfc1e5b2057"
     },
     {
-      "path": "data/full_text_screening.csv",
-      "bytes": 206544,
-      "sha256": "5cb20efbbf5c041e7557e0017f31235c9db497aebdd27438fda6804b29ac74a2"
+      "path": "protocol/additional_sensitivity_summary.csv",
+      "bytes": 1303,
+      "sha256": "5e7d2818257eab4139f5dd74029fa9a9e0908b3df69292545c35e7732492f348"
     },
     {
-      "path": "data/included_studies.csv",
-      "bytes": 66572,
-      "sha256": "2547c9a08a86d7b066ea776166129d54a6ff8db65f4ab829cc4b37cdc89904aa"
+      "path": "protocol/candidate_mechanism_codes.csv",
+      "bytes": 16474,
+      "sha256": "089a57d283cf132aa24aa5700c430db91845e147d6574a170dba745a9367dec4"
     },
     {
-      "path": "data/evidence_map.csv",
-      "bytes": 50438,
-      "sha256": "8532d97a01d93620e134c9333c65d5333e19d419bb5f200a7def614aeb98aa62"
+      "path": "protocol/diagnostic_candidate_assessments.csv",
+      "bytes": 155280,
+      "sha256": "9ab60fd8900a50e38469d308e67fe396d22764f8994eaa41e41d89a965d16d2b"
     },
     {
-      "path": "data/quality_appraisal.csv",
-      "bytes": 19215,
-      "sha256": "f9a52057590b9eb318a70b2d62cc0fce532c04e23c116efc0c03a231caf457b8"
+      "path": "protocol/mechanism_cooccurrence.csv",
+      "bytes": 471,
+      "sha256": "f4ada172be4515e0a84ce953e5f8ed61834c6afde7fa40b5aa504de92c5ad9dc"
+    },
+    {
+      "path": "protocol/paired_mechanism_codes.csv",
+      "bytes": 26935,
+      "sha256": "12c568ab46a606d5bca97f7f1819d6256049c1f4e46456e8c0c0455168b99b1d"
+    },
+    {
+      "path": "protocol/provenance.json",
+      "bytes": 4020,
+      "sha256": "d317117be026ec15c965a20138fc0f2ab4be85f344280f05ff6292cc36fdb9e2"
+    },
+    {
+      "path": "protocol/reliability_results.json",
+      "bytes": 11831,
+      "sha256": "a7d95ae86300535fd7fb2e2efcf168617c21350367695246c70f2f678bdc7a7f"
+    },
+    {
+      "path": "protocol/screening_audit.csv",
+      "bytes": 58117,
+      "sha256": "3108d5b0bf32dfbebc57a2f863ffba2e0cbb33aa847f46dbb19e429ff85123a3"
+    },
+    {
+      "path": "protocol/screening_followup.csv",
+      "bytes": 6132,
+      "sha256": "003d4a7fbfc7b22ed0b7d143e210e82099fab4fa22192c1ff2c78d4ca9f58c2e"
+    },
+    {
+      "path": "protocol/secondary_category_trace.csv",
+      "bytes": 12402,
+      "sha256": "2749cd8323359f6c481d8553a07517aaa6060f6183a8f8deb39849fb0b1e1494"
+    },
+    {
+      "path": "protocol/sensitivity_changes.csv",
+      "bytes": 13440,
+      "sha256": "37cbc60053fb863417af04ab1c8d884b5754a7c718ebd9160c64b3bed05007f4"
+    },
+    {
+      "path": "references/README.md",
+      "bytes": 674,
+      "sha256": "54db6529779ef61fade268a030a1911c0711af61961508a29910d40aa0d8e8b9"
+    },
+    {
+      "path": "references/citation_crosswalk.csv",
+      "bytes": 12352,
+      "sha256": "9d73eb2deb3f27e8a4ec1c82f96d27d4e3b0858d20e9384720938ee6687686b4"
+    },
+    {
+      "path": "references/citation_evidence.csv",
+      "bytes": 157816,
+      "sha256": "13a99dc57e3ca6f46dc715caaaf3714e59da631fdb680a2fd1196448f069f894"
     },
     {
       "path": "references/references.bib",
-      "bytes": 191490,
-      "sha256": "367dbdedf8b5931f8f988c5db0ee11ead9667cc0ecdf38fcf2ccb35d74ea3edc"
+      "bytes": 189123,
+      "sha256": "9f0c685ebd5f4afccee8a698b6894fb67e8d8ec91ddb034e1de369c52f5b8b84"
     },
     {
-      "path": "validation/config.json",
-      "bytes": 1052,
-      "sha256": "7ac9f12d2b83b2183e7b0ba3853834f6444f5e5dce55f5c50371652c1f46fb6f"
+      "path": "references/source_register.csv",
+      "bytes": 32494,
+      "sha256": "b6af0eb7f08f42e28dd1c6a1e50665d322ce3c7045c8a934c2835e88629102ba"
     },
     {
-      "path": "validation/simulate.py",
-      "bytes": 5533,
-      "sha256": "a4fc072c01865cc7b56d3a0c794a85efe55eb077d6583c6e0b4f43adedb146c3"
+      "path": "requirements.txt",
+      "bytes": 29,
+      "sha256": "7e7b4c990605a5f7fe85702bf01bae0a62800c1b9b6b73c5a882fa4d1eab4f53"
     },
     {
-      "path": "validation/verify.py",
-      "bytes": 1623,
-      "sha256": "8d31cbd1efd5645594bcbfad793d73825afd2b4b00662f2d927284c35d4e9acb"
+      "path": "validation/HG_examples/case_results.json",
+      "bytes": 3514,
+      "sha256": "61d127f8d07573c3ca67b0a382fecd0ddb13ec0339598bf4af2f70b0ea07472c"
     },
     {
-      "path": "validation/outputs/per_seed_results.csv",
-      "bytes": 10851,
-      "sha256": "cfbfb15b80fa9c95495c43258191e98e1195b5d6111ade4950d6ddf11526e7a3"
+      "path": "validation/HG_examples/fixtures.json",
+      "bytes": 11320,
+      "sha256": "98f7ab1b56015e80f408bb25173413f708a816d63c6b69ce250af33f20f0b9ce"
     },
     {
-      "path": "validation/outputs/per_step_trace.csv",
-      "bytes": 7366846,
-      "sha256": "f2adbcf9483c7c8ab18d5da6216159994e48221e1955b2697eeac440f7e33cd8"
+      "path": "validation/HG_examples/summary.json",
+      "bytes": 319,
+      "sha256": "c351c440809ba9a812decc151f7ee56a14686e9cb9e6c0d3c8e4035b8d4ed084"
     },
     {
-      "path": "validation/outputs/seeds.csv",
-      "bytes": 398,
-      "sha256": "28b98e0240a2cf694154a0eabedc861a8a89ee14e60ee26594a953e1c2d9a846"
+      "path": "validation/expanded_factorial/factorial_contrasts.csv",
+      "bytes": 8480,
+      "sha256": "93527e4ad1f54488e38e0d1d79972e4bf3dd9b6e190e65f2d6faea7376da3d50"
     },
     {
-      "path": "validation/outputs/summary.csv",
-      "bytes": 652,
-      "sha256": "f67d09100bc3ed06952aeefc8c855f21dee5d86c78c66cca99b1d81ecde10b19"
+      "path": "validation/expanded_factorial/published_table_comparison.csv",
+      "bytes": 2410,
+      "sha256": "59bafc2f94c81c8a00d821c2448ea0d997eb6afaa548f4043bb7e30ef1d34e22"
     },
     {
-      "path": "validation/outputs/summary.json",
-      "bytes": 1730,
-      "sha256": "502479fe869e929f5a0b1cb33a4a9537a921e6ce57bb81c4c9a8eca06cac5c6a"
+      "path": "validation/expanded_factorial/recovery_episodes.csv",
+      "bytes": 538159,
+      "sha256": "082ddb5aef0bd79137f91434c5568ab4993b08379b6fd7f9a6561ad26d0d2777"
+    },
+    {
+      "path": "validation/expanded_factorial/scenario_configurations.json",
+      "bytes": 9632,
+      "sha256": "81437d8937884fcbea503dd81068cf9c6921e0d78274fa96f1933a6e7c7ad843"
+    },
+    {
+      "path": "validation/expanded_factorial/seed_results.csv",
+      "bytes": 1224535,
+      "sha256": "b1d4d0fbf341db7ff8f895aba4c427502d51bff647a1340bb3764b3d9215879b"
+    },
+    {
+      "path": "validation/expanded_factorial/summary.csv",
+      "bytes": 15984,
+      "sha256": "ac1a7541e8d364a7c38655832c3fddfa8503ef89b7b4b1bd7f49bb4e7f5c6585"
+    },
+    {
+      "path": "validation/expanded_factorial/verification.json",
+      "bytes": 389,
+      "sha256": "15cabb079c9c9d9ba15a38b551b9980a5523c6ab7052c297191dcfaed52e6a6d"
+    },
+    {
+      "path": "validation/mobility/README.md",
+      "bytes": 6531,
+      "sha256": "a495227e1f8d093af0f9a21ed4a4c61a3530f7797b00cca753e3f17867492e25"
+    },
+    {
+      "path": "validation/mobility/config.json",
+      "bytes": 786,
+      "sha256": "532ef2bcaf54f1f6f7d90f1d52c4079aeb285ccd038c3c41a5a12d548001ae79"
+    },
+    {
+      "path": "validation/mobility/environment.txt",
+      "bytes": 62,
+      "sha256": "450039e0ff6229bdd6d61a9d64b7c49a17e1913551108ce6544e17cfb2162b75"
+    },
+    {
+      "path": "validation/mobility/outputs/legacy_primary_seed.csv",
+      "bytes": 31469,
+      "sha256": "c5846f7c86529c62539e52f5c8c76f518b128fa93b539aff50e4245b532b35b9"
+    },
+    {
+      "path": "validation/mobility/outputs/metric_only_bridge_seed.csv",
+      "bytes": 29888,
+      "sha256": "4d912df135a9b62ec040d358a88674fffbe7741074d0f8434b9981afed810dc9"
+    },
+    {
+      "path": "validation/mobility/outputs/nominal_seed.csv",
+      "bytes": 77391,
+      "sha256": "95afb365407500e34340e6f4b0c45a40d6d8f888533c8ea8f9fd1d761054171a"
+    },
+    {
+      "path": "validation/mobility/outputs/nominal_summary.csv",
+      "bytes": 1455,
+      "sha256": "1ddf89e9ab2380ebb4a1883740d7772658b0431869e096a73399b9635a3003dd"
+    },
+    {
+      "path": "validation/mobility/outputs/nominal_trace.csv.gz",
+      "bytes": 8325163,
+      "sha256": "dd7b0a13b38ecc6a1461097be88a67f19d8b9b076c6cdc68c81588cf090b5746"
+    },
+    {
+      "path": "validation/mobility/outputs/paired_full_minus_baseline.csv",
+      "bytes": 655,
+      "sha256": "face90de3896b4d528174699106e8fb8b5dd9d891ff07461c617a8adf64d0bcd"
+    },
+    {
+      "path": "validation/mobility/outputs/reconstructed_replay_seed.csv",
+      "bytes": 56589,
+      "sha256": "79fe29c6af9598ef0cd40799d7214305ea62cea05bfd639281bf534c6f8d768e"
+    },
+    {
+      "path": "validation/mobility/outputs/reconstructed_replay_summary.csv",
+      "bytes": 924,
+      "sha256": "b3f46c0e79df0c1afa7b4e09f53aec543f6d7587118b1389ea0f5f477eb02826"
+    },
+    {
+      "path": "validation/mobility/outputs/recovery_episodes.csv",
+      "bytes": 39138,
+      "sha256": "81613a98a1aaaac6b219457777fc8ff0494c66bd5dcd3e6a3576ca2bcafb7456"
+    },
+    {
+      "path": "validation/mobility/outputs/sensitivity_seed.csv",
+      "bytes": 502885,
+      "sha256": "12eb413fcb83d9d7367a7f5455759f91ba8e6ff4871861007f048b157dfd4fc5"
+    },
+    {
+      "path": "validation/mobility/outputs/sensitivity_summary.csv",
+      "bytes": 7021,
+      "sha256": "a87731b685c7e2f32c0562ceaf4f826b0bcc8cf9d3c14c167fd9bd414a527083"
+    },
+    {
+      "path": "validation/mobility/outputs/verification.txt",
+      "bytes": 231,
+      "sha256": "7fd4006850a8c783e17031ae8d9140f214c17f6026dcf455e4c99b8a72dbc3ab"
+    },
+    {
+      "path": "validation/mobility/replay_reconstructed.py",
+      "bytes": 2564,
+      "sha256": "2754a94c8826f8384fa38d58e8f6fb31c704733445ea679d337c6383c37b5af3"
+    },
+    {
+      "path": "validation/mobility/requirements.txt",
+      "bytes": 6,
+      "sha256": "e09f656c130b9c08b2c5ab7187c891295e449ed77febea2a6ceee9cc98ccb0fc"
+    },
+    {
+      "path": "validation/mobility/simulate.py",
+      "bytes": 9209,
+      "sha256": "789f05df70a75f0886654d7879ef25132bef07493bf7fb04045945b2d421ba57"
+    },
+    {
+      "path": "validation/mobility/verify.py",
+      "bytes": 4319,
+      "sha256": "05b485e065ab4bff667b490d89a04b692356a750683096e3df7a29493d3c7491"
+    },
+    {
+      "path": "validation/reconstruct_factorial.py",
+      "bytes": 5333,
+      "sha256": "cf18dd67ec89df155ca600fec17ca44e488f1b0b2120b1e3c92aada212f2eb4e"
+    },
+    {
+      "path": "validation/verify_hg_examples.py",
+      "bytes": 5088,
+      "sha256": "bdca606f7644970696e469622e71b4214cddc9b25055010b46ef5af7f4de102d"
     }
   ]
 }
