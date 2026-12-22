@@ -1,2 +1,2 @@
-PASS: 149615 active nominal steps, 500 seed records, 1000 recovery episodes, 3000 sensitivity runs; archived Table IX means reproduced.
-PASS: all 40 archived Table X means reproduced; freshness-only contact in 100/100 legacy runs.
+PASS: 149615 active nominal steps, 500 seed records, 1000 recovery episodes, 3000 sensitivity runs; historical primary-comparison means reproduced (legacy Table IX; distinct from revised Table VII).
+PASS: all 40 historical ablation means reproduced (legacy Table X; distinct from revised Table VIII); freshness-only contact in 100/100 legacy runs.

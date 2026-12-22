@@ -17,14 +17,14 @@ for row in r:
 assert n==328
 for row in read('data/mechanism_combinations.csv'):
  k=row['combination'].split('+'); a,b=[sum(all(int(x[v+'_'+p])>0 for p in k) for x in m) for v in ('archived','scenario')];assert (a,b)==(int(row['archived']),int(row['conditional']))
-w=load_workbook(R/'outputs/TRUSTWORTHY_ORCHESTRATION_REVIEW_EVIDENCE_WORKBOOK.xlsx',read_only=True,data_only=True)
-rows=list(w['Study_Map'].values);assert tuple(m[0])==rows[0];assert len(rows)==121
+w=load_workbook(R/'supplements/Supplement_A_Evidence_Workbook.xlsx',read_only=True,data_only=True)
+rows=list(w['Evidence Map'].values)[136:257];assert tuple(m[0])==rows[0];assert len(rows)==121
 for a,b in zip(m,rows[1:]):assert tuple(a.values())==tuple(str(x) if x is not None else '' for x in b)
-q=list(w['12_QUALITY_APPRAISAL'].values)[4:124];assert len(q)==120;assert all(sum(x[2:8])==x[8] and x[9]==('High' if x[8]>=9 else 'Moderate' if x[8]>=6 else 'Low') for x in q);assert collections.Counter(x[9] for x in q)=={'High':115,'Moderate':3,'Low':2}
-inc=list(w['09_INCLUDED_STUDIES'].values)[4:124];ev=list(w['11_EVIDENCE_MAP'].values)[4:124];assert len(inc)==len(ev)==120; assert {x[1] for x in inc}=={x[0] for x in ev}=={x[0] for x in q};by={x[0]:x for x in ev}
+q=list(w['Appraisal and Reliability'].values)[10:130];assert len(q)==120;assert all(sum(x[2:8])==x[8] and x[9]==('High' if x[8]>=9 else 'Moderate' if x[8]>=6 else 'Low') for x in q);assert collections.Counter(x[9] for x in q)=={'High':115,'Moderate':3,'Low':2}
+inc=list(w['Analytical Corpus'].values)[10:130];ev=list(w['Evidence Map'].values)[10:130];assert len(inc)==len(ev)==120; assert {x[1] for x in inc}=={x[0] for x in ev}=={x[0] for x in q};by={x[0]:x for x in ev}
 for x,y in zip(inc,m):
  assert x[0]==y['study_id'];assert x[10]==y['archived_type'];z=by[x[1]];assert tuple(str(v) for v in z[3:20])==tuple(y['archived_'+k] for k in fields if k!='type')
 assert len(read('data/raw_search_occurrences.csv'))==20930;dedup=read('data/deduplicated_records.csv');assert len(dedup)==len({x['candidate_id'] for x in dedup})==14597
-assert len(read('references/source_register.csv'))==142;assert len(read('references/citation_crosswalk.csv'))==120;assert collections.Counter(x['document'] for x in read('references/citation_evidence.csv'))=={'manuscript.tex':302,'supplement.tex':47}
+assert len(read('references/source_register.csv'))==141;assert len(read('references/citation_crosswalk.csv'))==120;assert collections.Counter(x['document'] for x in read('references/citation_evidence.csv'))=={'manuscript.tex':301,'supplement.tex':47}
 assert not any(c.data_type=='e' for s in w for row in s.iter_rows() for c in row)
 print('PASS: 120 study records; 328 distribution and 8 combination checks; 58 conditional changes; 115/3/2 appraisal bands; retrieval-frame and source counts; workbook/CSV agreement.')

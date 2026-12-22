@@ -40,11 +40,11 @@ for x in ss:
  if x['scenario']=='deadline_high':
   for k in x:
    if k not in ('scenario','deadline_rate'):assert x[k]==a[x['policy'],x['seed']][k]
-print(f'PASS: {len(t)} active nominal steps, 500 seed records, 1000 recovery episodes, 3000 sensitivity runs; archived Table IX means reproduced.')
+print(f'PASS: {len(t)} active nominal steps, 500 seed records, 1000 recovery episodes, 3000 sensitivity runs; historical primary-comparison means reproduced (legacy Table IX; distinct from revised Table VII).')
 
 replay=read('reconstructed_replay_summary.csv')
 expected=[(.0033333333333333,.5883333333333334,0,1.4062597979996183,12.928842666666654,.4320666666666666,.3315,0), (0,0,0,0,12.08288133333332,3.4562666666666666,.3315,0),(.0162333333333333,.2628666666666666,0,8.191562365402712,12.506121333333315,.9429333333333334,.3315,0),(.0001666666666666,.5883333333333334,.0033,1.4062597979996183,12.92840533333332,.4347999999999999,.3315,0),(0,0,0,7.500022365402672,11.875515333333317,2.297066666666667,.1,0)]
 for row,vals in zip(replay,expected):
  for k,v in zip(['violation_rate','stale_action_rate','blocked_rate','minimum_gap_m','mean_speed_mps','mean_jerk_mps3','recovery_s','nonrecovered'],vals):close(row[k],v)
 assert int(replay[1]['contact_runs'])==100
-print('PASS: all 40 archived Table X means reproduced; freshness-only contact in 100/100 legacy runs.')
+print('PASS: all 40 historical ablation means reproduced (legacy Table X; distinct from revised Table VIII); freshness-only contact in 100/100 legacy runs.')

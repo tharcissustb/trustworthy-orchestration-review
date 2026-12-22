@@ -1,0 +1,963 @@
+\documentclass[journal,onecolumn]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs,array,url,cite,graphicx,amsmath,amssymb,longtable,placeins,etoolbox}
+\AtBeginEnvironment{tabular}{\scriptsize}
+\usepackage[colorlinks,urlcolor=blue,linkcolor=blue,citecolor=blue,hypertexnames=false]{hyperref}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{S\arabic{section}}
+% Compact float spacing; table bodies use scriptsize.
+\setlength{\textfloatsep}{7pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.05}
+\setcounter{topnumber}{5}
+\setcounter{bottomnumber}{4}
+\setcounter{totalnumber}{6}
+\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\arraystretch}{0.94}
+\hypersetup{pdftitle={Supplement B: Extended Methods and Results},pdfauthor={Tharcisse Ndayipfukamiye, Jianguo Ding, Huansheng Ning}}
+\begin{document}
+\title{Supplement B: Extended Methods and Results}
+\author{Tharcisse Ndayipfukamiye, Jianguo Ding, and Huansheng Ning}
+\maketitle
+\noindent Supplement to \emph{Trustworthy Orchestration of Intelligent Systems: A Synthesis of Interfaces, Failures, Mechanisms, and Assurance}. Supporting methods, evidence summaries, computational results, and evaluation protocols are presented below; Supplement A (Evidence Workbook) and executable analyses are organized in a separate reproducibility companion. References are numbered independently.
+\section{Conceptual foundations}
+\begin{table}[!htbp]
+\caption{Complementary foundations for trustworthy CPST orchestration.}
+\label{tab:supplement_foundations}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{p{3.0cm}p{6.2cm}p{6.8cm}}
+\toprule
+\textbf{Research stream} &
+\textbf{Principal contribution} &
+\textbf{Complementary evidence required for this review} \\
+\midrule
+
+CPS and industrial CPS &
+Timing, control feasibility, safety, resilience, edge operation, and
+cyber--physical security
+\cite{9860057,10.1145/3539662,7924372,11175202,10816522,11003158} &
+Explicit treatment of thinking functions, human authority, organizational
+boundaries, and governance artifacts \\
+\addlinespace
+CPSS and CPST &
+Expansion of the system boundary to human, social, institutional, and thinking
+dimensions, including related socio-technical perspectives
+\cite{NING2016504,9757168,s23177391,QU2024139,10339793} &
+Operational interfaces, runtime evidence, perturbation procedures, and
+measurable assurance outcomes \\
+\addlinespace
+Human--AI teaming and XAI &
+Trust, reliance, explanation, collaboration, and meaningful human control
+\cite{9474953,SCHMUTZ2024101837,doi:10.5465/annals.2018.0057,
+BARREDOARRIETA202082,VandenBosch2025,Gonzalez2025,
+10.1145/3613905.3650853} & Connection of human authority to physical feasibility, safety gates, handoff performance, and override provenance \\
+\addlinespace
+Digital twins, edge--cloud systems, and federated learning &
+Simulation, distributed computation, low-latency operation, collaborative
+adaptation, and privacy-preserving distributed learning
+\cite{JONES202036,VODYAHO2024350,8736011,9403939,10143363,
+11004836,10614890,10818642,11072925} &
+Fidelity limits, synchronization error, drift, update provenance, degraded-mode
+behavior, and recovery evidence \\
+\addlinespace
+Trustworthy AI, governance, and standards &
+Principles, quality criteria, and guidance for safety, transparency, accountability,
+robustness, and risk management
+\cite{10.1145/3555803,OVIEDO2024100681,ai2023artificial,
+10.1145/3715275.3732020,GIUDICI2024121220,
+10.1145/3597512.3600207} &
+Translation of principles into inspectable controls and artifacts, including
+policy decisions, traces, provenance, incident records, and assurance cases \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.84\linewidth]
+    {figs/fig1_trustworthy_cpst_v2.pdf}
+    \caption{\textbf{From model capability to trustworthy CPST orchestration.} Trustworthy deployment requires coordination among interface contracts, runtime assurance, human authority, and recovery mechanisms across thinking, cyber, physical, and social system dimensions. System-level evidence extends component performance with feasibility, robustness, recoverability, traceability, and contestability.}
+    \label{fig:s1}
+\end{figure}
+\FloatBarrier
+\section{Selection and retrospective screening audit}
+\noindent\textit{Evidence navigation:} Supplement A, worksheets Search Strategy; Screening; Analytical Corpus.\par
+
+\begin{table}[!htbp]
+\centering
+\caption{Distribution of the \(N=120\) included publications by primary
+identification route and publication year.}
+\label{tab:s2}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{0.9}
+\begin{tabular}{lcccccccr}
+\toprule
+\textbf{Primary identification route} & \textbf{2021} & \textbf{2022} &
+\textbf{2023} & \textbf{2024} & \textbf{2025} & \textbf{2026$^{a}$} &
+\textbf{Total} & \textbf{\%} \\
+\midrule
+IEEE Xplore        & 0  & 1  & 0  & 7  & 11 & 2 & 21 & 17.5 \\
+Elsevier (OpenAlex) & 0  & 0  & 2  & 0  & 5  & 0 & 7  & 5.8  \\
+SpringerLink       & 0  & 0  & 1  & 2  & 1  & 4 & 8  & 6.7  \\
+Complementary route & 10 & 10 & 16 & 19 & 27 & 2 & 84 & 70.0 \\
+\midrule
+\textbf{Total} &
+\textbf{10} & \textbf{11} & \textbf{19} &
+\textbf{28} & \textbf{44} & \textbf{8} &
+\textbf{120} & \textbf{100.0} \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.1cm}
+\footnotesize
+\textit{Note}: Routes identify entry into the review, not every indexing source. Elsevier and ACM records were retrieved through publisher-filtered OpenAlex metadata; ACM contributed no additional unique inclusion. DOI and normalized-title reconciliation prevented double counting. \(^{a}\)1 January--30 April 2026.
+\end{table}
+
+Seven search streams used native IEEE Xplore and SpringerLink exports, and publisher-filtered OpenAlex metadata for ACM and Elsevier. SpringerLink streams S1/S3/S4/S5 reached the 1,000-record limit. Queries, cutoff decisions (including unresolved 2026 dates), and limits are archived. No open-access filter; Scopus and Web of Science were not searched separately. Standards, guidance, and contextual references are outside the coded corpus.
+\begin{table}[!htbp]\centering\caption{Archived retrieval counts by source before global deduplication.}\begin{tabular}{lrrr}\toprule Source & Raw occurrences & Retained within cutoff & Removed by date filter\\\midrule
+IEEE Xplore&4503&3401&1102\\SpringerLink&5800&4526&1274\\Elsevier (OpenAlex)&9366&7836&1530\\ACM (OpenAlex)&1261&1199&62\\\midrule Total&20930&16962&3968\\\bottomrule\end{tabular}\end{table}
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Selection and retrospective sampling}} \\
+\midrule
+Full-text selection & FT-E7: insufficient direct, traceable or nonredundant contribution. Of 757 advanced records, 228 excluded; 529 reports sought, five unavailable, 524 assessed, 478 excluded, 46 eligible. \\
+Corpus reconciliation & Ten eligible database publications overlap with the complementary pathway; the corpus comprises 84 complementary and 36 additional database-derived publications. \\
+Triage provenance & Computationally supported triage advanced 757 records to author-verified screening. Search and selection records are preserved; historical model/version, prompts and execution dates were not retained, precluding exact reproduction of triage decisions. \\
+Nonadvanced records & Of 14,597 unique records, 12,281 rule-excluded and 1,559 uncertain records did not undergo individual human screening at the original selection stage. \\
+Sampling and matching & Stratified random sample without replacement (seed 20261209); uncertain records oversampled. Provisional registers reconciled by identifier, title and DOI. \\
+Complementary pathway &
+Original integrative corpus recorded under citation
+searching (84 publications). Study identities, inclusion
+rationales, and evidence records are preserved; original
+citation seeds and discovery chains are unavailable.
+Historical selection cannot be independently reconstructed
+from the current register. \\
+
+\bottomrule
+\end{tabular}\par}
+
+\par\smallskip
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\noindent
+\begin{tabular}{
+@{}p{0.10\linewidth}
+p{0.23\linewidth}
+p{0.49\linewidth}
+rr@{}}
+\toprule
+\multicolumn{5}{@{}l@{}}{
+\textbf{Archived full-text exclusion reasons ($n=478$)}}\\
+\midrule
+\textbf{Code} &
+\textbf{Reason} &
+\textbf{Operational criterion} &
+\textbf{$n$} &
+\textbf{\%}\\
+\midrule
+FT-E3 &
+Outside review scope &
+System or application context outside the review scope. &
+30 & 6.3\\
+
+FT-E4 &
+No interface contribution &
+Component-level contribution without a qualifying
+orchestration interface. &
+61 & 12.8\\
+
+FT-E5 &
+No relevant evidence &
+No qualifying evidence concerning coordination,
+assurance, authority, recovery, provenance, or governance. &
+25 & 5.2\\
+
+FT-E6 &
+Duplicate representation &
+Contribution already represented by another included
+publication. &
+3 & 0.6\\
+
+FT-E7 &
+Insufficient direct contribution &
+Broad topical relevance without sufficiently direct,
+traceable, or nonredundant analytical contribution. &
+359 & 75.1\\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{Total}} &
+\textbf{478} & \textbf{100.0}\\
+\bottomrule
+\end{tabular}
+
+\par\smallskip
+\noindent\footnotesize
+\textit{Note}: Counts reproduce the archived exclusion
+decisions. FT-E7 combines directness, traceability,
+and nonredundancy; standardized decision notes do not
+permit reliable retrospective subdivision. Five unavailable
+reports and ten eligible cross-route rediscoveries are
+reported separately and are not included in the 478
+full-text exclusions.
+\par}
+\smallskip
+\begin{table}[!htbp]
+\centering\caption{Reconciled audit recommendations by stratum.}
+\begin{tabular}{lrrrr}\toprule
+Stratum & Population & Candidate eligible & Candidate excluded & Unresolved\\\midrule
+Rule-excluded (300 sampled)&12281&11&42&247\\
+Uncertain (200 sampled)&1559&5&14&181\\\midrule
+Total (500 sampled)&13840&16&56&428\\\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!htbp]\centering\caption{Record-level reconciliation of the two provisional assessment registers.}\begin{tabular}{lrrrr}\toprule Assessment A / B & Eligible candidate & Ineligible candidate & Unresolved & Total\\\midrule
+Eligible candidate&3&0&8&11\\Ineligible candidate&0&15&40&55\\Unresolved&5&1&428&434\\\midrule Total&8&16&476&500\\\bottomrule\end{tabular}\end{table}
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Interpretation of screening diagnostics}} \\
+\midrule
+Assessment basis & Computationally supported assessment used titles and selected abstracts or excerpts rather than comprehensive full texts or independent human screening. Neither register opposed an eligible recommendation with an ineligible recommendation; agreement predominantly reflects unresolved classifications. \\
+Missing evidence & 143 records lacked abstracts; three had placeholders. Missing evidence is not grounds for exclusion. \\
+Candidate status & 16 potential inclusions have no exact DOI or normalized-title match. Follow-up A2 classified 11 as eligible and five as ineligible; A1 remained unresolved. Final inclusion and nonredundancy are undetermined. \\
+Scope & The stratum-weighted candidate extrapolation is $12{,}281(11/300)+1{,}559(5/200)\approx489$ (3.54\%). This is not a confirmed eligibility, recall, precision or miss-rate estimate. Purposive non-probability corpus retained for integrative synthesis; criteria, sampling and reconciliation archived. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\section{Category retention and coding reliability}
+\noindent\textit{Evidence navigation:} Supplement A, worksheets Codebook; Evidence Map; Appraisal and Reliability.\par
+
+Retention requires operational definition, study-level traceability, support in at least two streams, and an interface/assurance relationship. Nine stream labels include Other. Archived codes are not chronological; counts do not estimate prevalence or saturation.
+
+\centering
+\par\smallskip
+{\scriptsize
+\noindent
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Descriptor or boundary} &
+\textbf{Exact agreement} &
+\textbf{Weighted $\kappa$}\\
+\midrule
+T: Thinking capability        & 16/16 & 1.000\\
+C: Coupling depth             & 13/16 & 0.830\\
+B: Boundary complexity        & 15/16 & 0.929\\
+H: Human authority            & 15/16 & 0.875\\
+G: Governance                 & 16/16 & 1.000\\
+I1: Tool--workflow            & 13/16 & 0.680\\
+I2: Edge--cloud               & 15/16 & 0.911\\
+I3: Plan--actuation           & 16/16 & 1.000\\
+I4: Automation--human         & 13/16 & 0.724\\
+\bottomrule
+\end{tabular}
+\par\smallskip \noindent\footnotesize
+\textit{Note}: Archived pre-adjudication reliability statistics from the 16-publication descriptor and boundary assessment. Agreement characterizes coding consistency rather than independent construct validity or source-level accuracy.
+\par}
+
+\begin{table}[!htbp]\centering\caption{Archived cross-stream category support.}\begin{tabular}{lrrr|lrr}\toprule
+Boundary & Any & Direct & Streams & Mechanism & Nonzero & Streams\\\midrule
+I1&96&84&9&P1&23&9\\I2&96&72&9&P2&47&8\\I3&98&68&9&P3&45&8\\I4&65&42&8&P4&37&9\\&&&&P5&22&8\\&&&&P6&22&6\\&&&&P7&20&7\\&&&&P8&34&9\\\bottomrule\end{tabular}\end{table}
+After calibration on five publications, descriptor and boundary agreement across 16 publications was 132/144 (91.7\%); linear-weighted $\kappa$ ranged from 0.680 to 1.000. A separate purposive mechanism sample comprised 16 publications and 128 pairs: 54 recorded disagreements and 74 equal pairs reconstructed from consensus assuming unchanged initial agreements. Raw independent matrices are unavailable. Linear-weighted $\kappa$ uses levels 0--3; binary presence combines 1--3. Whole-study bootstrap (5,000 draws, seed 20261207; undefined coefficients omitted) provides conditional percentile intervals, not population uncertainty.
+\begin{table}[!htbp]\centering\caption{Reconstructed agreement and conditional 95\% bootstrap intervals.}\scriptsize\begin{tabular}{lrrrr}\toprule Mechanism & Exact (\%) & Weighted $\kappa$ [interval] & Binary exact (\%) & Binary $\kappa$ [interval]\\\midrule
+All & 57.8 & 0.393 [0.232, 0.547] & 75.0 & 0.481 [0.315, 0.636] \\
+P1 & 37.5 & 0.208 [-0.143, 0.544] & 50.0 & 0.111 [-0.250, 0.500] \\
+P2 & 62.5 & 0.290 [0.077, 0.619] & 81.2 & 0.600 [0.200, 1.000] \\
+P3 & 68.8 & 0.527 [0.179, 0.838] & 81.2 & 0.625 [0.250, 1.000] \\
+P4 & 68.8 & 0.529 [-0.057, 0.852] & 75.0 & 0.429 [-0.111, 0.862] \\
+P5 & 56.2 & 0.353 [-0.116, 0.699] & 68.8 & 0.310 [-0.217, 0.750] \\
+P6 & 62.5 & 0.522 [0.300, 0.724] & 93.8 & 0.862 [0.556, 1.000] \\
+P7 & 43.8 & 0.178 [-0.077, 0.443] & 62.5 & 0.250 [-0.176, 0.709] \\
+P8 & 62.5 & 0.590 [0.267, 0.846] & 87.5 & 0.750 [0.355, 1.000] \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Reconstructed pooled four-level confusion matrix (row: coder 1; column: coder 2).}\begin{tabular}{lrrrrr}
+\toprule 
+Level & 0 & 1 & 2 & 3 & Total\\\midrule
+0 & 61 & 8 & 1 & 3 & 73 \\
+1 & 3 & 4 & 0 & 1 & 8 \\
+2 & 10 & 10 & 0 & 2 & 22 \\
+3 & 7 & 4 & 5 & 9 & 25 \\
+Total & 81 & 26 & 6 & 15 & 128 \\\bottomrule\end{tabular}\end{table}
+Evidence levels: 0 = absent after adequate inspection; 1 = sufficiently specified proposal; 2 = realized mechanism; 3 = mechanism exercised and assessed. Unavailable evidence is not absence; secondary evidence requires underlying-source traceability. Table~\ref{tab:mechanism_coding_requirements} clarifies the archived criteria by level without recoding.
+\begin{table}[!htbp]\centering
+\caption{Interpretation of archived mechanism criteria and level-specific evidence requirements.}
+\label{tab:mechanism_coding_requirements}
+\scriptsize\begin{tabular}{p{0.07\linewidth}p{0.43\linewidth}p{0.41\linewidth}}\toprule
+Code & Qualifying operational function & Implementation and evaluation evidence \\\midrule
+P1 & Executable schemas, interface contracts, semantic validation, or compatibility checks constraining interaction. & Implemented contract/schema checks; assessed conformance or violation handling. \\
+P2 & Placement, migration, scheduling, or coordination across edge, core, and cloud tiers. & Realized distributed coordination; assessed latency, freshness, synchronization, or continuity. \\
+P3 & Digital twin, co-simulation, or simulation loop linked to testing, prediction, validation, or adaptation of system behavior. & Realized decision-linked model; assessed prediction, feasibility, fidelity, or recovery. Standalone simulation is insufficient. \\
+P4 & Federated learning or distributed intelligence in which participant/update coordination shapes system behavior. & Realized federation/adaptation; assessed convergence, update integrity, provenance, or distributed performance. \\
+P5 & Explicit executable ordering, dependencies, state transitions, or multi-service workflow coordination. & Realized workflow logic; assessed execution, compensation, or recovery. \\
+P6 & Operationally specified oversight, handoff, override, contestability, reliance calibration, or responsibility allocation. & Realized authority or interaction mechanism; assessed intervention, reliance, handoff, or transfer. \\
+P7 & Runtime monitors, verifiers, safety guards, constraint checkers, or policy engines observing or constraining execution. & Realized monitor, guard, or policy engine; assessed checks, violations, blocking, or enforcement. \\
+P8 & Layered protection, containment, fallback, recovery, safe-mode transition, or preservation of essential function after disruption. & Realized protection/recovery logic; assessed fault, attack, or disturbance response. \\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{0.98\linewidth}\footnotesize
+\textit{Note}: A sufficiently specified qualifying function can support level 1; the final column illustrates levels 2 and 3. Level 3 requires evaluation of the mechanism itself. The broader archived P7 criterion and stricter gate interpretation are distinguished in Section S12. This interpretive clarification is not a retrospective recoding.
+\end{minipage}\end{table}
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Archived adjudication examples (not independently rechecked)}} \\
+\midrule
+Resolution counts & 47/54 match coder 2, three coder 1, four neither. The other 104 publications retain primary mechanism codes; independent agreement is not quantified for those codes. CSVs retain source locations and rationales. \\
+P3 & DOI \url{10.1145/3639477.3639740}: evaluated to absent (Isaac Sim test environment, pp.~1--12). \\
+P6 & DOI \url{10.1145/3715275.3732020}: implemented to proposed (regulatory requirement, pp.~1--7). \\
+P5 & DOI \url{10.1145/3589335.3651246}: implemented to evaluated (workflow demonstration, pp.~1--4). \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\section{Alternative classifications and interpretive limits}
+Restricted substitutions replace 16 historical sample codes while holding the other 104 fixed. A separate 32-publication stratified sample (seed 20261207) allocates complementary empirical/secondary 10/34 and 12/41, database empirical/secondary 9/28 and 1/1 (singleton certain). Computationally supported candidate classifications apply clarified rules for sensitivity analysis, rather than independent human coding or population estimation.
+\begin{table}[!htbp]\centering\caption{Exploratory evaluated proportions under restricted corpus substitutions.}\begin{tabular}{lrrrr}\toprule Category & Consensus & Coder 1 & Coder 2 & 32-study candidate\\\midrule
+All & 126/250 (50.4\%) & 136/265 (51.3\%) & 126/257 (49.0\%) & 134/290 (46.2\%) \\
+P1 & 13/23 (56.5\%) & 11/18 (61.1\%) & 13/24 (54.2\%) & 11/31 (35.5\%) \\
+P2 & 18/47 (38.3\%) & 20/50 (40.0\%) & 18/47 (38.3\%) & 20/44 (45.5\%) \\
+P3 & 21/45 (46.7\%) & 24/48 (50.0\%) & 21/45 (46.7\%) & 25/46 (54.3\%) \\
+P4 & 18/37 (48.6\%) & 18/39 (46.2\%) & 18/37 (48.6\%) & 19/35 (54.3\%) \\
+P5 & 14/22 (63.6\%) & 13/24 (54.2\%) & 14/23 (60.9\%) & 15/37 (40.5\%) \\
+P6 & 10/22 (45.5\%) & 13/23 (56.5\%) & 10/22 (45.5\%) & 10/27 (37.0\%) \\
+P7 & 13/20 (65.0\%) & 17/26 (65.4\%) & 13/22 (59.1\%) & 16/31 (51.6\%) \\
+P8 & 19/34 (55.9\%) & 20/37 (54.1\%) & 19/37 (51.4\%) & 18/39 (46.2\%) \\
+\bottomrule\end{tabular}\end{table}
+
+Clarified rules distinguish P3 decision-loop validation from standalone simulation, P4 distributed learning from nominal federation, P7 runtime policy from general assurance, and P8 disruption recovery from routine stopping.
+Table S10 denominators are nonzero assignments, not publications. Across 32 matched studies, exact/presence matches were 168/256 and 184/256; candidate/primary positives were 99/59, evaluated fractions 40/99 and 32/59. P2 no longer had the lowest evaluated proportion in the candidate scenario. All eight categories persist, supporting functional interpretation rather than comparative maturity rankings. Alternative classifications are evaluated separately from the primary analytical dataset to preserve comparability.
+\par\smallskip
+{\scriptsize
+\noindent\begin{tabular}{@{}lrrr@{}}
+\toprule
+\multicolumn{4}{@{}l@{}}{\textbf{Publication-level mechanism co-occurrence (\(N=120\))}}\\
+\midrule
+Combination & Archived consensus & Coder 1 substitution & Coder 2 substitution\\
+\midrule
+P2+P7 &9&12&9\\
+P3+P7 &10&13&10\\
+P5+P8 &9&11&10\\
+P6+P1+P7 &3&4&4\\
+\bottomrule
+\end{tabular}\par
+\smallskip\noindent\footnotesize
+\textit{Note}: Support counts publications with nonzero codes for every
+listed mechanism. Substitutions replace only the 16 historical sample
+records using recorded disagreements and reconstructed equal pairs;
+the other 104 remain fixed. These conditional counts establish retained
+co-occurrence, not joint implementation, causal synergy, maturity, or
+independent coding validation. Under the separate cumulative targeted recoding scenario (S14-F), the four counts are 9, 10, 10, and 3, respectively (recomputed from the consolidated study map). Historical substitution source: \path{protocol/mechanism_cooccurrence.csv}
+in the historical reproducibility records.
+\par}
+\FloatBarrier
+\section{Longitudinal mobility: executable model and additional results}
+\noindent\textit{Evidence navigation:} Supplement A, worksheets Mobility Evaluation.\par
+The experiment isolates coordination between delayed state information and physical command execution in a longitudinal following task. At each discrete step the lead speed follows the prescribed disturbance schedule, the edge observes a noisy separation estimate, and the cloud retains the newest arrived observation. The controller selects a state estimate and proposes a command; freshness, fallback and runtime gating modify this decision according to the configuration. The executed command updates ego speed and separation. Contact terminates the trajectory. Command compliance, separation exposure and contact are measured separately because they describe different obligations. Paired seeds allow configurations to be compared under matched exogenous disturbances. The experiment is a controlled kinematic illustration rather than a vehicle deployment evaluation.
+
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Nominal model and controller configuration}} \\
+\midrule
+Model scope & 1D kinematic point mass; excludes friction, actuator lag/saturation, steering, detailed vehicle and collision dynamics. \\
+Initial conditions & Seeds 1--100; 300 steps of 0.1 s; gap $U[20,24]$ m; ego/lead speed 14/15 m/s. \\
+Lead speed & 9 m/s at zero-based steps 65--82 and 195--212; otherwise increases by 0.35 m/s up to 15 m/s. \\
+Communication & Outages at steps 80--129 and 210--259; per planned step Gaussian gap error (SD 0.05 m), gamma latency (shape 2, scale 0.102 s). Edge gap $\max(0.1,g_t+\epsilon_t)$. \\
+State updates & Outside outages, packets carry edge gap and source step; delay $\max(1,\lceil\ell_t/\Delta t\rceil)$ steps. Retain newest arrived source step. Initial cloud gap = initial gap, source step $-99$; age above two steps is stale. \\
+Policy factors & F = freshness (holds on stale state); L = local fallback (local estimates during outages); R = runtime gate. Gate-only uses cloud state and noisy-edge gate; full uses local estimates for stale state or outages and gates positive commands. All thresholds use current ego speed. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+State update:
+\[
+ v_{t+1}=\max(0,v_t+a_t\Delta t),\qquad g^{\rm raw}_{t+1}=g_t+(v^{\rm lead}_t-v_{t+1})\Delta t.
+\]
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Outcome definitions and uncertainty}} \\
+\midrule
+Contact and exposure & Raw gap $\leq 0$ terminates run, reports zero gap. Unsafe acceleration: positive command below true pre-command threshold; exposure is action-independent. \\
+Motion and deadline & Speed post-update; jerk $|a_t-a_{t-1}|/\Delta t$ ($a_{-1}=0$). Deadline is diagnostic. \\
+Observation & Seed-matched exogenous draws include post-termination draws; active-step rates condition on observation. \\
+Recovery & Inclusive cycles from outage end to noncontact nonstale cloud/local fallback, before next outage or termination. Means condition on observed recovery; four outage ends unobserved in two F-only contact runs. \\
+Uncertainty & Zero contacts in 100 independent seed trials: two-sided exact upper bound 3.62\%, not field risk. Paired bootstrap (5,000 draws, seed 20261209) measures Monte Carlo variation. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\begin{table}[!htbp]\centering\caption{Alternative model replay: command-only violations and contact.}\begin{tabular}{lrrr}\toprule Configuration & Unsafe acceleration (\%) & Contact runs/100 & Mean minimum gap (m)\\\midrule
+Baseline & 0.3333 & 88 & 1.406 \\
+Freshness only & 0.0000 & 100 & 0.000 \\
+Fallback only & 1.6233 & 0 & 8.192 \\
+Gate only & 0.0167 & 88 & 1.406 \\
+Full & 0.0000 & 0 & 7.500 \\
+\bottomrule\end{tabular}\end{table}
+Table S11 replays a distinct controller with clipped gaps to expose command-only metric limitations; post-contact motion is uninterpretable. A bridge retaining earlier cloud selection/stale fallback with true-state measurement and termination gives baseline/full exposure 19.20/23.52\%, contacts 1/0, and unsafe acceleration 0.5344/0.0033\%. Neither is pooled with the unified model.
+\begin{table}[!htbp]\centering\caption{Factorial outcomes: contact runs out of 100 / active-step unsafe-gap exposure (\%). Six behavioral settings and two diagnostic-only variants. F = freshness, L = fallback, R = gate.}\scriptsize\setlength{\tabcolsep}{3pt}\begin{tabular}{lrrrrrrrr}\toprule
+Scenario & None & F & L & R & FL & FR & LR & FLR\\\midrule
+nominal & 0/16.71 & 2/43.41 & 0/21.07 & 0/16.71 & 0/23.77 & 2/43.39 & 0/21.04 & 0/23.77 \\
+latency low & 0/17.20 & 0/49.95 & 0/21.48 & 0/17.20 & 0/24.20 & 0/49.89 & 0/21.47 & 0/24.20 \\
+latency high & 0/16.85 & 23/38.92 & 0/21.82 & 0/16.86 & 0/23.18 & 23/39.04 & 0/21.71 & 0/23.18 \\
+outage short & 0/24.05 & 1/26.37 & 0/22.60 & 0/23.46 & 0/23.55 & 1/26.37 & 0/22.34 & 0/23.55 \\
+outage long & 0/15.74 & 3/53.14 & 0/21.17 & 0/15.74 & 0/23.66 & 3/53.16 & 0/21.16 & 0/23.66 \\
+compound & 0/18.52 & 100/25.74 & 0/25.46 & 0/18.41 & 0/21.61 & 100/25.82 & 0/25.15 & 0/21.38 \\
+\midrule
+deadline low & 0/16.71 & 2/43.41 & 0/21.07 & 0/16.71 & 0/23.77 & 2/43.39 & 0/21.04 & 0/23.77 \\
+deadline high & 0/16.71 & 2/43.41 & 0/21.07 & 0/16.71 & 0/23.77 & 2/43.39 & 0/21.04 & 0/23.77 \\
+\bottomrule\end{tabular}\end{table}
+The six behavior-distinct settings are nominal, two latency variants,
+two outage variants, and compound stress (high latency, 80-step outages,
+gap-error SD 0.50 m, lead braking speed 7 m/s). Two further variants change
+only the diagnostic deadline. The supplied reconstruction uses the documented settings
+with prior results known. Eight policies and 100 paired seeds per setting
+yield 4,800 behavioral-setting runs and 1,600 diagnostic-variant runs
+(6,400 regenerated executions: 3,500 historical settings, 2,900 additions). All 52,500 historical
+numerical/missing fields match within $10^{-12}$ absolute/relative tolerance.
+Matching the 1,600 deadline-variant records to nominal by policy and seed
+shows exact agreement in all 16 other outcome fields (including missing
+values); only deadline rate differs. These are not additional physical
+stress scenarios or independent seed replications. Scenarios are not pooled.
+To distinguish exposure severity from duration, the observed pre-command separation deficit (m$\cdot$s) is
+\[
+E_s=\Delta t\sum_{k=1}^{L_s}\max(0,d_{{\rm safe},k}-g_k).
+\] Since contacts truncate trajectories, a small $E_s$ need not be favorable. Define a separate planned-horizon adverse fraction
+\[
+J_s=\frac{\sum_{k=1}^{L_s}\mathbf{1}\{g_k<d_{{\rm safe},k}\ \mathrm{or}\ \mathrm{contact}_k\}+300-L_s}{300}
+\]
+for contact-terminated runs (otherwise $L_s=300$). It counts contact and subsequent unobserved steps as an absorbing failure, not estimated physical exposure. Under compound stress, F-only has 25.74\% active-step exposure, 21.06 m$\cdot$s deficit and 77.52\% planned-horizon adverse fraction, with 100 contacts; full has 21.38\%, 19.19 m$\cdot$s and 21.38\%, respectively, with zero contacts. These outcomes illustrate why exposure conditional on survival cannot be interpreted alone.
+
+For factor subset $U$, the paired seed contrast is
+\[
+e_{U,s}=\frac{1}{4}\sum_{x\in\{0,1\}^3}\left(\prod_{j\in U}(2x_j-1)\right)Y_s(x).
+\]
+It is the positive-sign minus negative-sign mean; the two-factor difference of simple effects is twice this contrast. Average by scenario; bootstrap whole seeds (5,000 draws, NumPy seed 20261211; descriptive, not simultaneous intervals).
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Factorial findings and scope}} \\
+\midrule
+F--L interaction on $J$ & Nominal $-12.39$ pp [$-13.45,-11.33$]; compound $-31.43$ pp [$-31.69,-31.18$]. \\
+Gate contribution & Full and FL coincide nominally (zero full-policy interventions); gate-only blocks 22 commands. Under compound stress, FLR versus FL changes exposure by $-0.23$ pp [$-0.36,-0.10$], with 54 interventions and residual unsafe acceleration. \\
+Interpretation & Gate blocks positive commands only; deadline variations change no other outcome. Zero observed contact is not zero risk. \\
+Artifacts & Full contrasts, traces, recovery and configuration archived; earlier full-minus-baseline intervals retain original bootstrap. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\FloatBarrier
+\section{Prospective human-authority and governance test specification}
+Prospective specification only: prespecify task, roles, eligible opportunities, perturbations, reference actions, budgets, fallback and observed criteria. Maintain an independent attempt register. Events require run/scenario/event/correlation IDs, monotonic timestamps, clock source, precision, alignment and integrity checks. Use privacy-preserving identifiers and applicable ethics approval/consent before human testing.
+\begin{table}[!htbp]\centering\caption{Illustrative prospective event records and independent checks.}\scriptsize\begin{tabular}{p{0.20\linewidth}p{0.36\linewidth}p{0.35\linewidth}}\toprule
+Event & Required fields beyond common identifiers & Independent check\\\midrule
+Handoff request & Delivery timestamp, recipient role, reason, eligible intervention, deadline & Request valid and delivered\\
+Acknowledgment and transfer & Acknowledgment and transfer timestamps, authority before/after, acceptance status & Authority changes only under declared rules\\
+Execution & Command, actor, time, outcome, fallback, linked state trace & First accepted human command executed; assess correctness and exposure separately\\
+Policy check & Attempt ID, actor role, policy ID/version, reference and recorded decision, reason & Decision agrees with prespecified independent reference\\
+Enforcement and audit & Execution disposition, evidence link, exception, reconstruction status & Allow/deny/escalate matches reference; verify linked records\\\bottomrule\end{tabular}\end{table}
+Illustrative handoff: delivery/acknowledgment/transfer/execution at 0/0.6/1.1/1.8 s meets a 2-s request budget if verified, not necessarily safety. Timeouts remain in the denominator, trigger fallback tests and are reported separately from conditional latency. For an illustrative authorization policy with a reference decision of denial, verified prevention is conformant; execution despite denial is nonconformant, and missing enforcement evidence leaves conformance unverified. Coverage uses all required attempts; reconstruction uses all selected cases (nonempty denominators). Verify escalation independently. S10 reports synthetic execution.
+\section{Minimum reporting and artifact organization}
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Minimum reporting checklist}} \\
+\midrule
+Context and interventions & Task, interfaces, mechanisms, baselines/interventions, untested obligations and validity threats. \\
+Perturbation and metrics & Types, distributions, intensities, durations, seeds; metrics, units, denominators, thresholds, windows and aggregation. \\
+Evidence and results & Required/observed artifacts, nominal/perturbed results and uncertainty; retain failed interventions and unverifiable records. \\
+Human authority/governance & Authority transitions, eligible opportunities, policy versions, independent references, timeout/escalation and reconstruction procedures. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Reproducibility companion}} \\
+\midrule
+Review inputs & Supplement A (Evidence Workbook) and historical source hash; citation crosswalk (120 publications: 84 identical keys, 36 DOI aliases); dashboard and source register distinguish appraisal, conditional classifications and source verification. \\
+Review diagnostics & Paired codes/inference flags, adjudication, confusion matrices, substitutions, screening samples/registers and reconciliation; later candidate assessments are diagnostic, not independent matrices or substitutions. \\
+Computational artifacts & Archived simulation and nominal traces; reconstructed factorial scripts, configurations, seed outputs and recovery; reconstructed synthetic fixtures and verification. \\
+Reproduction scope & Reliability and sampling scripts read primary codes and retrieval records. Earlier targeted diagnostic summaries are supplied as reported; original individual H/G assessment sheets are not included. Historical H/G scores are retained for methodological transparency only. Reproducibility does not validate recorded judgments. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\section{Worked interface-evidence record and scope of inference}
+Retrospective application to the nominal experiment: S5 point-mass model, 100 paired seeds, two outages and braking events per trajectory. Distributed state/local execution; no human takeover or institutional policy enforcement. Freshness, fallback and gate (P2/P8/P7); seed metrics, traces and recovery events. No ordinal codes assigned. Criteria are illustrative, not deployment thresholds.
+
+\begin{center}
+\scriptsize
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{4.0cm}}
+\toprule
+\textbf{Obligation} & \textbf{Illustrative criterion} & \textbf{Observed baseline / full} & \textbf{Scoped assessment}\\
+\midrule
+I2: state freshness & No observed stale-cloud execution & 54.38\% / 0\% & Supported in these full-policy runs; rule-driven outcome.\\
+I3: command compliance & No observed unsafe acceleration & 0.0667\% / 0\% & Supported in these runs; not evidence of physical safety.\\
+I3: separation exposure & No increase relative to paired baseline & 16.71\% / 23.77\% & Contradicted by observed mean increase of 7.06 percentage points.\\
+I3: modeled contact & No observed modeled contact & 0/100 / 0/100 & No observed contact; population risk remains unverified.\\
+I4 and governance & Effective takeover; correct policy enforcement & Not exercised & Unverified for a broader deployment claim.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The joint claim of improved command compliance without increased physical exposure is contradicted. Comparative utility and construct validity are objectives for prospective validation. Compare independent analysts applying the record versus a conventional checklist to unseen cases; assess omitted obligations, unsupported conclusions and agreement on criteria/artifacts against independent references.
+
+\FloatBarrier
+\section{Cross-domain transfer and applicability annotations}
+No new descriptor scores. Industrial and healthcare records are hypothetical, not plant/clinical or participant experiments. The common representation accommodates hazard definitions, authority structures and acceptance criteria specified for each operational context. Governance cuts across I1--I4; obligations outside them remain residual, not an empirically established fifth boundary.
+\begin{table}[!htbp]\centering\caption{Examples of interface-evidence records. Industrial and healthcare inputs are hypothetical counterexamples or missing-evidence cases, not findings.}\scriptsize\setlength{\tabcolsep}{4pt}\begin{tabular}{p{2.45cm}p{4.3cm}p{4.6cm}p{4.2cm}}\toprule
+Record & Context, interfaces and mechanisms & Claim, test and required artifacts & Criteria and scoped outcome\\\midrule
+Mobility & Distributed state/control, I2; P2/P8; H and institutional G not exercised & No stale cloud execution under outages/latency; seed results and command/state traces & Zero observed stale actions in full nominal and compound runs; supported only in tested trajectories (rule-driven).\\
+Industrial CPS & Hypothetical supervisory/local cell, I1/I4; P1/P6/P7 & Prohibit unauthorized configuration changes under expired credentials or stale policy; action register, reference decision, policy log and independent controller readback & Correct denial and verified non-execution. Hypothetical denial log followed by execution contradicts claim.\\
+Healthcare advisory & Hypothetical non-actuating decision support, I2/I4; P1/P5/P6/P7/P8 & Withhold stale-record recommendations pending refresh and clinician authorization; independent record-version reference, suppression log, review opportunities, approval and delivery trace & No stale release and verified approval. Hypothetical suppression log without delivery/approval evidence leaves claim unverified.\\\bottomrule\end{tabular}\end{table}
+Annotate applicability separately from evidence: applicable, justified non-applicability or undetermined. Advisory-only scope can exclude direct actuation without excluding downstream clinical hazards; archived $H=0$/$G=0$ cannot resolve applicability. Structured records preserve context, claim, task, disturbances, artifacts, metrics and criteria without recoding the corpus. These examples illustrate representational transfer across contexts; empirical cross-domain comparison is a subsequent validation objective.
+
+\FloatBarrier
+\section{Executable synthetic human-authority and governance metric checks}
+Deterministic synthetic fixtures separate opportunities/event chains and reference policy/observed enforcement. The evaluator checks actor, version, uniqueness, order and horizon by case ID; authenticated ingestion and live independent observation are out of scope. The 24 assertions in the supplied reconstructed cases passed; empty denominators and late delivery were also checked.
+
+For $N_O>0$, delivery coverage $C_H=N_H/N_O$ and end-to-end rate $R_O=\sum_j r_j/N_O$, where $r_j=1$ only for verified transfer and accepted human command within budget $b_O$ of opportunity onset. Request-relative rate $R_H$ and latency retain main-text definitions. Both budgets are illustrative 2 s; latency conditions on complete chains (including late completion). Missing/duplicate/inconsistent records do not establish success. Fallback and correctness are separate outcomes.
+\begin{table}[!htbp]\centering\caption{Synthetic event metric checks; counts over deliberately constructed cases, not estimated human or institutional performance.}\scriptsize
+\begin{tabular}{p{7.5cm}r l}\toprule Metric & Count & Interpretation\\\midrule
+Verified request delivery & 10/12 & Opportunity denominator\\
+Timely takeover after delivery & 3/10 & Request denominator\\
+Timely after delivery, over all opportunities & 3/12 & Includes missing delivery\\
+Timely from intervention opportunity onset & 1/12 & End-to-end budget\\
+Complete valid takeover chain & 4/12 & Conditional latency available\\
+Valid policy-check coverage & 8/12 & Attempt denominator\\
+Demonstrated policy conformance & 3/12 & Correct decision and enforcement\\
+Reconstructable policy cases & 7/12 & Valid check and readback\\\bottomrule\end{tabular}\end{table}
+Late delivery can meet the request budget but fail the opportunity budget. Denial followed by execution fails conformance; missing readback leaves enforcement unverified. Wrong actor/version fails valid coverage. Four valid chains have latencies 1.6, 2.8, 1.0 and 2.0 s. The companion supplies newly constructed fixtures, expected outcomes, evaluator and logs matching these aggregates, not the original event fixtures. Counts do not estimate human performance or institutional effectiveness.
+
+\section{Targeted screening diagnostics and appraisal reconciliation}
+\noindent\textit{Evidence navigation:} Supplement A, worksheets Screening; Analytical Synthesis; Appraisal and Reliability.\par
+
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Screening source checks}} \\
+\midrule
+Candidate records & All 16 matched retrieval records; publisher/repository abstracts or selected results, links and author-review questions archived. \\
+Contextual studies & Umair et al.~\cite{RevUmair2021}: CPS negotiation for acyclic topologies; Piekert et al.~\cite{RevPiekert2025}: empirical infrastructure human factors; Ahmadpanah~\cite{RevAhmadpanah2026}: predictive DT/LLM orchestration (abstract only). Not new inclusions or validations. \\
+Cutoff and provenance & The publisher confirms first online publication of A441
+on 29 March 2026 (DOI: 10.1186/s13033-026-00700-5), within the declared
+cutoff of 30 April 2026. The date criterion is satisfied; substantive eligibility and nonredundancy remain undetermined. All 84 complementary inclusions match
+the register; original citation seeds and chains are unavailable. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+All 120 recalculated item totals match the archive; eleven scores of nine were labeled moderate despite the stated high band 9--12. Table~\ref{tab:appraisal_reconciled} applies stated thresholds (not new appraisal); original labels and item judgments remain unchanged. The ceiling effect limits discrimination. Reporting completeness is not design validity or evidence strength; publications are not independent experiments and secondary evidence may overlap.
+\begin{table}[!htbp]\centering\caption{Reporting-completeness bands by primary evidence type, using stated thresholds (high 9--12, moderate 6--8, low 0--5).}\label{tab:appraisal_reconciled}\scriptsize
+\begin{tabular}{lrrrrr}\toprule Evidence type & $n$ & High & Moderate & Low & Mean total\\\midrule
+Experiment &32&32&0&0&10.97\\
+Simulation &26&24&0&2&10.96\\
+Conceptual/framework &22&19&3&0&9.55\\
+Narrative review &15&15&0&0&10.13\\
+Systematic review &11&11&0&0&11.45\\
+Case study &10&10&0&0&11.10\\
+Field deployment &3&3&0&0&12.00\\
+Dataset/benchmark &1&1&0&0&12.00\\\midrule
+Total &120&115&3&2&--\\\bottomrule\end{tabular}\end{table}
+Among 72 primary empirical publications, all four boundaries and eight mechanisms retain support across at least four streams each. This is conditional on primary codes, not source validation. The companion retains category keys, item distributions and 289 secondary/conceptual publication--category assignments for primary-evidence tracing (not distinct studies or confirmed duplicates).
+
+\section{Retrospective source assessment and deletion sensitivity}
+\noindent\textit{Evidence navigation:} Supplement A, worksheets Analytical Synthesis; Evidence Map.\par
+
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Targeted assessment design and interpretation}} \\
+\midrule
+Historical disagreements & 32 presence, 22 nonzero maturity (54 total); presence for P1/P5/P7: 8/10, 5/7, 6/9. Reconstructed agreement and asymmetric adjudication conditional (S3). \\
+Sampling & Eight of 39 eligible primary empirical publications selected randomly (seed 20261212); exclude prior 16/32 samples and four source anchors. DOI/SHA-256 identify full texts. \\
+Diagnostic comparison & Of 24 candidate judgments, 12 match primary binary codes; 12 newly positive. Post-comparison review under draft rules supports 18 (11 positive, seven negative); five new positives and one primary positive scope-dependent. \\
+Scope refinement & Table~\ref{tab:targeted_presence}: primary five, candidate 17, scope-refined 13 positive judgments. Stricter gate criterion excludes R02--P7/R08--P7, leaving 11. \\
+Interpretation & Computationally assisted diagnostic classifications are retained as sensitivity scenarios, not replacements for primary codes or independent human agreement. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\begin{table}[!htbp]\centering\caption{Targeted binary presence comparison: primary/candidate/scope-refined diagnostic classifications. * marks judgments requiring additional scope interpretation.}\label{tab:targeted_presence}\scriptsize
+\begin{tabular}{lccc}\toprule Study (DOI in audit companion) & P1 & P5 & P7\\\midrule
+R01 Resende et al. &0/1/1&1/1/1&0/1/1\\
+R02 Mohan et al. &0/0/0&0/1/0*&1/1/1*\\
+R03 Hu et al. &0/0/0&0/1/1&1/1/1\\
+R04 Wen et al. &0/1/0*&0/0/0&0/0/0\\
+R05 Tyburzy et al. &0/1/1&1/1/1&1/1/1\\
+R06 Guendouzi et al. &0/1/1&0/1/1&0/1/1\\
+R07 Attig et al. &0/1/0*&0/1/0*&0/0/0\\
+R08 Naz et al. &0/0/0&0/0/0&0/1/1*\\\bottomrule
+\end{tabular}\end{table}
+\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.75\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{Source-linked findings}} \\
+\midrule
+Seven supported new positives & R01 service representations/liveness; R03 controller coordination; R05 middleware messages; R06 formal communication, dependencies and guards. \\
+Scope-dependent cases & R02 manual review/periodic monitoring; R04 economic contracts; R07 game rules; R08 adopted safeguards. \\
+Evidence-type review & R01 archived field deployment: emulated testbed; R05 archived simulation: mockups/workshop. Codes and labels unchanged; not verified correction rates. \\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+Table~\ref{tab:deletion_retention} shows positive counts and single-stream deletion minima after excluding disjoint reassessment samples. All eight categories retain positive support under the specified deletions, conditional on the remaining primary classifications and evidence types. This supports retention within the analytical taxonomy; the analysis concerns category retention rather than prevalence or comparative maturity. Independent recoding and adjudication would address classification reliability separately.
+\begin{table}[!htbp]\centering\caption{Category retention after reassessment-sample deletion, restricted to primary empirical publications. Min. denotes minimum positive count after removing any single remaining stream.}\label{tab:deletion_retention}\scriptsize\begin{tabular}{lrrrrrrrr}\toprule Subset & P1 & P2 & P3 & P4 & P5 & P6 & P7 & P8\\\midrule 43 publications &5&15&13&13&8&10&9&10\\ Min. &2&11&6&8&6&3&5&7\\ 35 publications &5&14&11&12&6&8&6&8\\ Min. &2&10&5&8&5&3&3&6\\\bottomrule\end{tabular}\end{table}
+
+\FloatBarrier
+\section{Comparative Positioning of the Integrative Review}
+\label{sec:supplement_review_positioning}
+
+Table~\ref{tab:supplement_review_positioning} compares
+selected related reviews and frameworks according to
+their principal research contributions and relevance
+to the analytical functions of the present synthesis.
+The comparison identifies complementary contributions
+rather than ranking publications or assessing their
+overall methodological quality.
+
+\begin{table}[!htbp]
+\caption{Comparative scope of related reviews and frameworks
+and their relationship to the present integrative synthesis.}
+\label{tab:supplement_review_positioning}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+
+\begin{tabular}{
+@{}
+>{\raggedright\arraybackslash}p{0.16\linewidth}
+>{\raggedright\arraybackslash}p{0.27\linewidth}
+>{\raggedright\arraybackslash}p{0.11\linewidth}
+>{\raggedright\arraybackslash}p{0.40\linewidth}
+@{}
+}
+\toprule
+
+\textbf{Study} &
+\textbf{Principal contribution} &
+\textbf{Relevant RQs} &
+\textbf{Relationship to the present synthesis} \\
+
+\midrule
+
+Pasandideh et al.~\cite{9757168} &
+CPSS definitions, taxonomy, challenges, and opportunities &
+RQ1, RQ5 &
+Provides system classifications and socio-technical
+boundaries for evidence-oriented characterization. \\
+
+Zhang et al.~\cite{9860057} &
+Industrial CPS technologies, architectures, and engineering
+perspectives &
+RQ1, RQ3, RQ4 &
+Provides engineering foundations for operational coupling,
+distributed coordination, and runtime evaluation. \\
+
+Li et al.~\cite{10.1145/3555803} &
+Trustworthy-AI principles, technical practices, and lifecycle
+considerations &
+RQ4, RQ5 &
+Informs the translation of trustworthiness principles into
+operational assurance requirements and supporting evidence. \\
+
+Sobb et al.~\cite{s23177391} &
+Holistic characterization of cyber, physical, and social
+system dimensions &
+RQ1, RQ2, RQ5 &
+Provides socio-technical integration perspectives and
+cross-domain security challenges. \\
+
+Qu et al.~\cite{QU2024139} &
+CPSS meta-model integration, architecture mapping,
+and interoperability &
+RQ1, RQ3 &
+Informs system-boundary characterization and the specification
+of interoperable interfaces. \\
+
+X. Wang et al.~\cite{Wang2024} &
+Parallel intelligence, ACP, computational experiments,
+and parallel execution &
+RQ1, RQ3, RQ4, RQ5 &
+Provides a conceptual and operational foundation for
+integrating computational models with system execution. \\
+
+Oviedo et al.~\cite{OVIEDO2024100681} &
+ISO/IEC standards for AI engineering and quality management &
+RQ4, RQ5 &
+Informs process, product and data quality criteria relevant to claim-specific assurance. \\
+
+L. Wang et al.~\cite{Wang2024_Agents} &
+Construction, applications, and evaluation of LLM-based
+autonomous agents &
+RQ1, RQ3, RQ4 &
+Informs thinking functions, reasoning and planning,
+tool-mediated workflows, and agent evaluation. \\
+
+Schmutz et al.~\cite{SCHMUTZ2024101837} &
+Human--AI collaboration and teaming &
+RQ1, RQ4, RQ5 &
+Informs team coordination, trust and shared cognition; operational authority requires authority-specific evidence. \\
+
+Liao et al.~\cite{11175202} &
+Resilient coordination of CPS against malicious attacks &
+RQ2, RQ3, RQ4 &
+Informs interface-failure analysis, distributed resilience,
+and perturbation-aware coordination assessment. \\
+
+Quan et al.~\cite{11004836} &
+Federated learning architectures, CPS applications,
+and research challenges &
+RQ1, RQ3, RQ4, RQ5 &
+Informs distributed adaptation, coordination, privacy,
+and application-specific assurance obligations. \\
+
+\midrule
+
+\textbf{Present review} &
+\textbf{Interface-evidence synthesis for trustworthy
+orchestration} &
+\textbf{RQ1--RQ5} &
+Integrates evidence-oriented system characterization,
+four interface-failure boundaries, eight functional
+mechanisms, claim-specific evaluation, and a stakeholder
+research roadmap. \\
+
+\bottomrule
+\end{tabular}
+
+\par\smallskip
+\begin{minipage}{0.98\linewidth}
+\footnotesize
+\textit{Note}: RQ1 = design-space characterization;
+RQ2 = interface-failure analysis;
+RQ3 = orchestration mechanisms;
+RQ4 = evaluation and runtime assurance;
+RQ5 = research priorities and roadmap.
+The RQ associations are author-proposed mappings of selected
+conceptual or methodological relationships to the present review.
+They do not constitute exhaustive coverage ratings,
+comparative quality judgments, or claims of absence
+from the referenced publications.
+\end{minipage}
+\end{table}
+
+% Insert immediately before \bibliographystyle in the current supplement.
+% S14 uses only unnumbered tables; S1--S19 retain their existing numbering.
+% Current status: recorded decisions and diagnostic substitutions, not newly
+% verified independent human coding. Update provenance if author review occurs.
+\FloatBarrier
+\section{Targeted descriptor and mechanism reassessment}
+\noindent\textit{Evidence navigation:} Supplement A, worksheets Analytical Corpus; Evidence Map; Human and Governance; Analytical Synthesis.\par
+
+\label{sec:descriptor_reassessment}
+
+Study identifiers (e.g., S024) refer to the study register in Supplement A, worksheet ``Analytical Corpus''. Study-level classifications are in ``Evidence Map''; H/G assessments and scenario assignments are in ``Human and Governance''. Field-level sensitivity changes are in ``Analytical Synthesis''.
+
+A targeted reassessment examined the sensitivity of primary human-authority
+(\(H\)) and governance/evidence-completeness (\(G\)) classifications, and of
+mechanism presence and screening decisions. The historical 120-publication
+corpus is retained. Original H/G scores are preserved solely as historical diagnostic records; corpus-wide H/G distributions and associated empirical-subset gap claims are withdrawn from substantive interpretation. Alternative classifications are reported separately and do not constitute validated replacement scores.
+
+\noindent\textbf{Evidence-type sensitivity (retrospective, computationally assisted).}
+Targeted source inspection under the frozen research-design rule identified three proposed reclassifications: S024 (Schmutz et al., AI-teaming), experiment to narrative review; S031 (Oviedo et al., ISO/IEC quality standards), case study to narrative review; and S107 (Curcin et al., Learning Health Systems), field deployment to conceptual/framework. S048 (Yang et al., tensor-empowered federated learning) retains its empirical classification because it reports computational evaluations despite its survey framing (PDF pp.~26--27). With all archived construct, boundary, and mechanism scores held fixed, the three proposed changes yield 69 empirical and 51 secondary/conceptual publications. As a historical coding diagnostic only, in this conditional empirical subset, 42/69 have $H=0$ and 37/69 have $G=0$; any-support counts for I1--I4 are 47, 50, 50, and 26, and for P1--P8 are 14, 18, 23, 17, 14, 12, 15, and 17. All eight mechanisms remain represented in this scenario. These results isolate research-design classification effects; they do not establish the accuracy of the primary scores, complete independent recoding, or final author adjudication. Source-specific rationales and the study-level classifications and field-level sensitivity changes are documented in Supplement A.
+
+\subsection{Descriptor sampling and assessment provenance}
+{\scriptsize
+\noindent\begin{tabular}{@{}p{0.40\linewidth}rrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{\(H=0\)} & \multicolumn{2}{c}{\(G=0\)}\\
+\textbf{Primary stratum} & Population & Sample & Population & Sample\\
+\midrule
+Complementary, empirical & 16 & 3 & 13 & 3\\
+Complementary, secondary & 12 & 3 & 14 & 3\\
+Database, empirical & 26 & 6 & 25 & 6\\
+Database, secondary & 0 & 0 & 0 & 0\\
+\midrule
+Total &54&12&52&12\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+Two stratified draws without replacement used seed 20261214 and archived
+route/evidence-type strata. The 24 target selections included two overlapping
+publications. Four randomly drawn controls with both primary scores nonzero
+yielded 26 distinct publications and 52 descriptor judgments per assessment.
+Target membership was omitted from the initial review instrument. Both
+dimensions were assessed for each publication; target-zero results below use
+the original membership flags, not all zero scores encountered in the sample.
+The first assessment (A1) records computationally generated recommendations; the second records Author-2 assessments. The reassessment records contain 52 Author-2 adjudications. The diagnostic comparison does not establish newly
+verified independent human coding. The conditional substitution retains these
+recorded decisions except HG10-G, where the source-supported logging
+correction changes 1 to 2. It is used only to assess classification sensitivity.
+
+\subsection{Agreement and targeted-zero sensitivity}
+{\scriptsize
+\noindent\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Axis & Ordinal matches & Weighted $\kappa$ & Binary matches & Binary $\kappa$\\
+\midrule
+$H$ &19/26&0.567&20/26&0.549\\
+$G$ &22/26&0.652&23/26&0.339\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+These are descriptive comparisons of the two initial assessment records,
+using linear weights for ordinal scores and positive versus zero for binary
+presence. They are distinct from the archived 16-publication reliability
+assessment ($\kappa_w=0.875$ for $H$ and $1.000$ for $G$). Neither agreement
+nor a targeted reassessment establishes coding accuracy for the full corpus.
+
+{\scriptsize\noindent\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Axis & Assessment scenario & 0 & 1 & 2 & 3\\
+\midrule
+$H$ & Assessment 1 &9&3&0&0\\
+$H$ & Assessment 2 &6&5&1&0\\
+$H$ & Recorded Author-2 / proposed &5&6&1&0\\
+$G$ & Assessment 1 &1&4&0&7\\
+$G$ & Assessment 2 &0&3&0&9\\
+$G$ & Recorded Author-2 / proposed &1&3&0&8\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+Each row contains 12 prespecified zero judgments. In the proposed scenario,
+7/12 $H$ zeros and 11/12 $G$ zeros become positive. These are targeted
+classification changes, not estimated population error rates. Both upward and
+downward changes occur across the complete 26-publication sample, including
+positive controls. Under Table III, implemented human roles can qualify for
+$H=2$ without establishing evaluated authority; $G$ includes distinct technical
+assurance artifacts as well as governance controls. Generic performance
+assessment alone does not establish $G$. The technical-assurance interpretation
+of HG06-G and HG25-G remains scope-sensitive; neither establishes institutional
+policy enforcement. HG10-G has documented workflow logs (Li et al., DOI
+\url{10.1145/3589335.3651246}, Section 5, Figures 2--3); HG21-G has an evaluated
+prediction validator (Catak et al., DOI \url{10.1145/3527451}, Section 6.3.3,
+Tables 6--7). The cited examples and aggregate comparisons are retained in the companion.
+
+\subsection{Conditional corpus distributions}
+{\scriptsize\noindent\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Axis & Scenario &0&1&2&3&Total\\
+\midrule
+$H$ & Primary &54&27&10&29&120\\
+$H$ & Assessment 1 &50&32&10&28&120\\
+$H$ & Assessment 2 &46&35&11&28&120\\
+$H$ & Recorded Author-2 &45&36&11&28&120\\
+$H$ & Conditional substitution &45&36&11&28&120\\
+\midrule
+$G$ & Primary &52&9&51&8&120\\
+$G$ & Assessment 1 &41&18&40&21&120\\
+$G$ & Assessment 2 &40&16&40&24&120\\
+$G$ & Recorded Author-2 &41&17&40&22&120\\
+$G$ & Conditional substitution &41&16&41&22&120\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+Each substitution changes only the 26 matched publications; the other 94
+retain primary scores. The conditional scenario changes 34 of 52 assessed
+judgments (12 $H$, 22 $G$). The distributions demonstrate material sensitivity
+to source interpretation. They are not revised independently validated corpus
+estimates, and $G$ scores do not measure institutional governance alone. The separate cumulative scenario in S14-F increases the historical H-zero count from 54 to 56 and reduces H3 from 29 to 14, whereas the targeted conditional substitution reduces H-zero to 45 and G-zero from 52 to 41. These contrasting results motivate withdrawal of corpus-wide H/G interpretations, not selection of a preferred numerical scenario.
+
+\subsection{Mechanism-presence sensitivity}
+The two new assessment records agree on 19/24 binary judgments ($\kappa=0.595$)
+across eight publications. Primary, Assessment 1, and Assessment 2 positive
+counts are 5, 13, and 8, respectively. The broader interpretation includes
+specified monitoring, formal coordination and qualifying baseline safeguards;
+the strict gate interpretation requires action-linked intervention or
+authorization. Strict P7 has five versus two positives in the two records.
+Diagnostic alternatives do not replace the primary mechanism map.
+
+{\scriptsize\noindent\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Mechanism & Primary & A1 & A2 & A1 streams & A2 streams\\
+\midrule
+P1&23&26&24&9&9\\
+P2&47&47&47&8&8\\
+P3&45&45&45&8&8\\
+P4&37&37&37&9&9\\
+P5&22&24&23&8&8\\
+P6&22&22&22&6&6\\
+P7&20&23&21&7&7\\
+P8&34&34&34&9&9\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+Counts denote publications with nonzero mechanism presence in the 120-study map after substituting only the 24 targeted binary judgments. All eight categories remain represented across multiple archived research streams in both scenarios. These results supplement the restricted substitutions and deletion analyses in Sections S3--S4 and S12. Their interpretation is restricted to category retention and the sensitivity of observed mechanism presence; combination effectiveness and saturation are outside this analysis. For R01, the reported device emulation supports an experimental-testbed description rather than field deployment; R05 uses interface mockups and expert/controller assessment rather than operational simulation. The primary evidence-type labels are retained for the primary analysis.
+
+\subsection{Screening-candidate follow-up}
+{\scriptsize\noindent\begin{tabular}{@{}p{0.40\linewidth}p{0.55\linewidth}@{}}
+\toprule
+Aspect & Result / interpretation\\
+\midrule
+Candidate records & 16; all supplied full texts now available.\\
+Initial assessments & Computational A1: 16 unresolved; A2: 11 eligible, five ineligible.\\
+Exact record reconciliation & No exact DOI or normalized-title match against the 120-study register; A122, A231 and A460 match supporting-reference DOIs.\\
+Contribution review & 15 potential direct contributions; A364 remains a contextual candidate. Conceptual contributions are not excluded solely for lacking implementation.\\
+Substantive nonredundancy & Unresolved for all 16; potential topical comparators identify the limits of the nonredundancy assessment.\\
+Scope of inference & Stratum-weighted extrapolation of candidate flags gives approximately 489 potential candidates (3.54\% of 13,840 nonadvanced records), not confirmed eligible publications. No screening miss rate is established. The primary corpus remains a purposive non-probability sample.\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+All 16 candidates were identified after the analytical corpus was frozen. Candidate assessments are selection diagnostics, not additional corpus
+inclusions. The original 120-publication synthesis is not a claim of exhaustive
+coverage. Substantive eligibility and nonredundancy remain undetermined; potential
+extensions or contradictions therefore limit the scope of the synthesis.
+The source index records publication identities, PDF fingerprints and
+locations. The reassessment records distinguish primary classifications, individual assessments, recorded adjudications and conditional substitutions. Conditional alternatives are not finalized author decisions; the records do not establish assessor independence. The HG10-G judgment differs between the recorded and conditional scenarios (1 versus 2).
+\FloatBarrier
+
+\FloatBarrier
+\subsection{Cumulative targeted recoding sensitivity}
+\label{sec:cumulative_recoding}
+A subsequent computationally assisted, targeted reassessment generated 58 proposed field changes across 25 publications (five research-design classifications and 53 analytical scores). These are conditional alternatives, not independent author adjudications or exhaustive recoding. The five design changes comprise the three above, S021 (experiment to conceptual/framework) and S064 (conceptual/framework to simulation). The latter two offset in the empirical denominator. The sensitivity analysis retains the original codebook and archived results as its comparison reference, not as validated H/G findings. Unmodified and deferred fields retain their primary or preceding conditional values. Selection prioritized suspected inconsistencies; the results cannot estimate corpus-wide error rates or establish a corrected population distribution.
+
+{\scriptsize\noindent\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Full corpus} & \multicolumn{2}{c}{Empirical subset}\\
+Indicator & Primary & Conditional & Primary & Conditional\\
+\midrule
+Publications & 120 & 120 & 72 & 69\\
+H = 0 & 54 & 56 & 42 & 45\\
+H = 3 & 29 & 14 & 21 & 5\\
+G = 0 & 52 & 48 & 38 & 33\\
+G = 3 & 8 & 6 & 5 & 5\\
+I4 direct & 42 & 33 & 23 & 13\\
+P6 evaluated & 10 & 5 & 9 & 4\\
+I1 any support & 96 & 96 & 50 & 47\\
+I2 any support & 96 & 96 & 51 & 50\\
+I3 any support & 98 & 98 & 52 & 50\\
+I4 any support & 65 & 61 & 29 & 21\\
+P1 any support & 23 & 23 & 15 & 15\\
+P2 any support & 47 & 45 & 18 & 17\\
+P3 any support & 45 & 45 & 23 & 23\\
+P4 any support & 37 & 36 & 18 & 18\\
+P5 any support & 22 & 22 & 14 & 14\\
+P6 any support & 22 & 21 & 14 & 11\\
+P7 any support & 20 & 21 & 15 & 17\\
+P8 any support & 34 & 35 & 17 & 19\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+As a historical coding diagnostic only, the conditional empirical H3 count is 5/69 (7.2\%), compared with 21/72 (29.2\%) in the primary analysis. All four boundaries and eight mechanisms retain positive support; this demonstrates conditional category retention rather than validated effectiveness. The cumulative scenario is separate from the earlier zero-target and deletion diagnostics; their changes are not combined. The study-level classifications and field-level sensitivity changes in Supplement A support numerical reconstruction. All H/G counts in this subsection are historical or conditional methodological diagnostics, not substantive corpus findings. Independent author verification and additional source tracing remain necessary.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

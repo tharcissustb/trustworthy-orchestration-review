@@ -1,17 +1,16 @@
 {
   "title": "Trustworthy Orchestration of Intelligent Systems: Evidence and Reproducibility Companion",
-  "version": "2.0.0",
-  "date": "2026-12-17",
-  "manuscript_id": "SMCA-26-05-2881.R1",
-  "availability": "Version-specific companion supplied for review; no new public DOI or repository publication is asserted.",
+  "version": "2.1.0",
+  "date": "2026-12-22",
+  "manuscript_id": "SMCA-26-05-2881.R2",
+  "availability": "Prepared for versioned deposit; version-specific DOI assigned separately.",
   "historical_zenodo_concept_doi": "10.5281/zenodo.23201429",
   "historical_workbook_sha256": "c700fb1f490d9d59bc020449d1f3bddf8d2434603d323a35a181d9d69106d74d",
   "associated_documents": {
-    "clean_manuscript_sha256": "9715afb9ccf0b07884e1c12c09b796b445722435b9ad4e166e19f49ed5099412",
-    "supplementary_material_sha256": "832ccd43951edfb43da16a30cee22857c4b120f7149ed7af48914c3477b68fed",
-    "manuscript_source_sha256": "443dcaf5d3d3073c9e8df7dbb25cbc4c6e01f20c4ede98cbb039d80b70b08daf",
-    "supplement_source_sha256": "19ba3ee7e3649ffdf0a43f03e261e571cfab21b187b5d0d3ac41bd6335e87c8d",
-    "bibliography_sha256": "9f0c685ebd5f4afccee8a698b6894fb67e8d8ec91ddb034e1de369c52f5b8b84"
+    "bibliography_sha256": "e3355a8cb7cd463c05e09addf8b5cdd569ff9b062e6dbff08d153969305199cf",
+    "supplement_a_sha256": "0e532dc1e4e8f65cc162ad95d579afd605d141cb3628bc151da3ffd5f171c0d1",
+    "supplement_b_source_sha256": "f7b116ac629274970843c23641b6d217d443355e9c843e4e36cc4c2288eae9e8",
+    "supplement_b_pdf_sha256": "fe678c7500b02bbae661bf43c4299ae19cedb43f3d80d3dbaaa46f032868ac4e"
   },
   "checks": {
     "unique_publications": 120,
@@ -46,13 +45,16 @@
         -0.10000000000000006
       ]
     },
-    "expanded_factorial_packaging_check": "All seven frozen factorial output files match the preceding verified release byte-for-byte. Executable paths adapted to the directory structure. Full rerun in the relocated tree did not finish within the packaging execution limit."
+    "expanded_factorial_packaging_check": "Saved fresh rerun record matches stored verification exactly; not rerun during final packaging.",
+    "packaging_note": "Evidence, reliability, screening, mobility stored-output and 24 synthetic assertion checks passed on synchronized package. Reference numbering reconciled; 141 unique keys, 348 unique associations.",
+    "source_identities": 141,
+    "citation_associations": 348
   },
   "files": [
     {
       "path": "CITATION.cff",
       "bytes": 604,
-      "sha256": "6029d36f80349798666363c5ba9588ede415b7e44298e56a593ea26421f93920"
+      "sha256": "bd74e44fdb21890474c299fbfff2407281c32a2741420406ce3c7a726abd0edb"
     },
     {
       "path": "LICENSE",
@@ -61,18 +63,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 4732,
-      "sha256": "1ed898b727c71be669062b943e3cbadc2d2f5a811d5391b465b772c1fc1664e6"
+      "bytes": 6193,
+      "sha256": "e65d1a2a62d26ed18315ff33551e2d0c036dcd5a9985a262d90cd47b9292e16b"
     },
     {
       "path": "code/verify_evidence.py",
-      "bytes": 3148,
-      "sha256": "6d3a784233a223e860bfa22b62c4d29134961055edf18805aaf48cbc0d147931"
+      "bytes": 3147,
+      "sha256": "3cc9b0b1e2784c218376e0eba459ab4bd14aaa753d46d4870229023f5bee21c1"
     },
     {
       "path": "code/verify_release.py",
-      "bytes": 859,
-      "sha256": "5002001315836d4c94bdd8e11f941bd560dd7b28a95c21cf7c9d0ada008f0f4e"
+      "bytes": 948,
+      "sha256": "830c017b2d05ab15d66d2eba2f5b212154d12d6fc6ae63a78eb64c1df3fa3a8b"
     },
     {
       "path": "code/verify_reliability.py",
@@ -110,14 +112,14 @@
       "sha256": "8fdc07f72dcfc0c4e0272732fa9d7728fa0602058224d83535f018fbb62756fe"
     },
     {
-      "path": "outputs/TRUSTWORTHY_ORCHESTRATION_REVIEW_EVIDENCE_WORKBOOK.xlsx",
-      "bytes": 354153,
-      "sha256": "b19a26ee3ae07074de7e27cec973ab69958824bd982aa3e0c28a630f3438a7fc"
+      "path": "outputs/fresh_factorial_verification.json",
+      "bytes": 389,
+      "sha256": "15cabb079c9c9d9ba15a38b551b9980a5523c6ab7052c297191dcfaed52e6a6d"
     },
     {
       "path": "protocol/README.md",
-      "bytes": 4118,
-      "sha256": "87aa0399e7c6502bddd17f0061831d939a6f7dad24586fa6cd24fdfc1e5b2057"
+      "bytes": 4748,
+      "sha256": "275d89efa7b55eeb1dd1bc74195ed0159c1b3ea8754fd282b01101d178d0770c"
     },
     {
       "path": "protocol/additional_sensitivity_summary.csv",
@@ -133,6 +135,21 @@
       "path": "protocol/diagnostic_candidate_assessments.csv",
       "bytes": 155280,
       "sha256": "9ab60fd8900a50e38469d308e67fe396d22764f8994eaa41e41d89a965d16d2b"
+    },
+    {
+      "path": "protocol/hg_assessor_alternatives.csv",
+      "bytes": 2933,
+      "sha256": "fc051050fe94a7e2da98f8426a35faa3e71d30d1122d4297d5b4ed60b7b8c91e"
+    },
+    {
+      "path": "protocol/hg_recorded_assessments.csv",
+      "bytes": 21348,
+      "sha256": "e0fa3a47c63c32102902204c857f61012ff2d6c38bd658f8d7254f56f7c4b035"
+    },
+    {
+      "path": "protocol/hg_scenario_map.csv",
+      "bytes": 4489,
+      "sha256": "44a2ee5c98e71864734bbd850bc3906c85e867f0cc8cd6d9bb02f6fbfb512f45"
     },
     {
       "path": "protocol/mechanism_cooccurrence.csv",
@@ -176,8 +193,8 @@
     },
     {
       "path": "references/README.md",
-      "bytes": 674,
-      "sha256": "54db6529779ef61fade268a030a1911c0711af61961508a29910d40aa0d8e8b9"
+      "bytes": 1011,
+      "sha256": "35a07486a2baa648763d07e4212c108b5cbceee02a89bd5bd24b4e4bdd6d521e"
     },
     {
       "path": "references/citation_crosswalk.csv",
@@ -186,23 +203,48 @@
     },
     {
       "path": "references/citation_evidence.csv",
-      "bytes": 157816,
-      "sha256": "13a99dc57e3ca6f46dc715caaaf3714e59da631fdb680a2fd1196448f069f894"
+      "bytes": 157483,
+      "sha256": "b4397d9a9787d3ee4c3e01fd2cde701e3eeed05b7d296a2ed0e36885cef93fd2"
+    },
+    {
+      "path": "references/historical_citation_record.csv",
+      "bytes": 460,
+      "sha256": "5e7be70b7e88e2ab5522371006fb5471c0159fa67b734472502d601641760393"
+    },
+    {
+      "path": "references/historical_source_record.csv",
+      "bytes": 320,
+      "sha256": "9bc160cd0ef4f8c03cd377b388eb72b9156f989a4819062fea67bc8c29e4d860"
     },
     {
       "path": "references/references.bib",
-      "bytes": 189123,
-      "sha256": "9f0c685ebd5f4afccee8a698b6894fb67e8d8ec91ddb034e1de369c52f5b8b84"
+      "bytes": 189257,
+      "sha256": "e3355a8cb7cd463c05e09addf8b5cdd569ff9b062e6dbff08d153969305199cf"
     },
     {
       "path": "references/source_register.csv",
-      "bytes": 32494,
-      "sha256": "b6af0eb7f08f42e28dd1c6a1e50665d322ce3c7045c8a934c2835e88629102ba"
+      "bytes": 32265,
+      "sha256": "f7964ce36126c0d5a8318c24594551da010fcec311124bd6f928f142caab2933"
     },
     {
       "path": "requirements.txt",
       "bytes": 29,
       "sha256": "7e7b4c990605a5f7fe85702bf01bae0a62800c1b9b6b73c5a882fa4d1eab4f53"
+    },
+    {
+      "path": "supplements/Supplement_A_Evidence_Workbook.xlsx",
+      "bytes": 433989,
+      "sha256": "0e532dc1e4e8f65cc162ad95d579afd605d141cb3628bc151da3ffd5f171c0d1"
+    },
+    {
+      "path": "supplements/Supplement_B_Extended_Methods_and_Results.pdf",
+      "bytes": 1797015,
+      "sha256": "fe678c7500b02bbae661bf43c4299ae19cedb43f3d80d3dbaaa46f032868ac4e"
+    },
+    {
+      "path": "supplements/supplement_22.tex",
+      "bytes": 68463,
+      "sha256": "f7b116ac629274970843c23641b6d217d443355e9c843e4e36cc4c2288eae9e8"
     },
     {
       "path": "validation/HG_examples/case_results.json",
@@ -326,8 +368,8 @@
     },
     {
       "path": "validation/mobility/outputs/verification.txt",
-      "bytes": 231,
-      "sha256": "7fd4006850a8c783e17031ae8d9140f214c17f6026dcf455e4c99b8a72dbc3ab"
+      "bytes": 348,
+      "sha256": "39823ed6ebbbe2d6705d104a0fa918588dca59133cc37ac470443a6cb713152d"
     },
     {
       "path": "validation/mobility/replay_reconstructed.py",
@@ -346,8 +388,8 @@
     },
     {
       "path": "validation/mobility/verify.py",
-      "bytes": 4319,
-      "sha256": "05b485e065ab4bff667b490d89a04b692356a750683096e3df7a29493d3c7491"
+      "bytes": 4436,
+      "sha256": "88e7ba6f42b8799f8d24219605905e7ad2c5b678fc86521d7074eea5c3870d35"
     },
     {
       "path": "validation/reconstruct_factorial.py",
@@ -359,5 +401,15 @@
       "bytes": 5088,
       "sha256": "bdca606f7644970696e469622e71b4214cddc9b25055010b46ef5af7f4de102d"
     }
-  ]
+  ],
+  "open_exceptions": [
+    "PRISMA fingerprint not rechecked",
+    "Dev et al. first-online cutoff unresolved",
+    "Previously documented citation-support limitations remain; no fresh full-text certification."
+  ],
+  "release_blockers": [
+    "Confirm final manuscript alignment, author approval and version-specific DOI before journal resubmission."
+  ],
+  "supersedes": "2.0.0",
+  "supplement_a_internal_revision": "2.0.0"
 }

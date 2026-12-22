@@ -5,12 +5,12 @@ type: dataset
 authors:
   - family-names: Ndayipfukamiye
     given-names: Tharcisse
-  - family-names: Ding
-    given-names: Jianguo
   - family-names: Ning
     given-names: Huansheng
+  - family-names: Ding
+    given-names: Jianguo
 repository-code: "https://github.com/tharcissustb/trustworthy-orchestration-review"
-version: "2.0.0"
+version: "2.1.0"
 keywords:
   - trustworthy orchestration
   - cyber-physical-social-thinking systems

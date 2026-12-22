@@ -1,0 +1,2 @@
+association_id,document,key,section,doi,decision,verified_locator,decision_rationale,pdf_sha256,revised_status
+C054,manuscript.tex,tollmann2025role,Methodology,10.1186/s12889-025-21689-5,Supported as applied example,PDF p. 1 (abstract/methods),Applied integrative review for competency-model development; not technical evidence.,033f7df57e61e586d3274a47d43abf3ddc31bed9e5704635b1cf17f74e5d00be,Reframed explicitly as applied example; source not re-certified
